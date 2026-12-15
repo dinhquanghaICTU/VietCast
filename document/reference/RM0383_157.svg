@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 13.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="403.938px" height="226.5px" viewBox="0 0 403.938 226.5" enable-background="new 0 0 403.938 226.5" xml:space="preserve">
+<text transform="matrix(1 0 0 1 369.0354 224.7031)" font-family="'Helvetica'" font-size="6">MS31830V1</text>
+<line fill="none" stroke="#010101" stroke-width="0.5" x1="230.782" y1="77.879" x2="101.003" y2="77.879"/>
+<line fill="none" stroke="#010101" stroke-width="0.5" x1="230.782" y1="158.949" x2="102.658" y2="158.949"/>
+<text transform="matrix(1 0 0 1 45.5886 69.627)" fill="#010101" font-family="'Helvetica'" font-size="8">Temperature </text>
+<text transform="matrix(1 0 0 1 57.5925 79.2266)" fill="#010101" font-family="'Helvetica'" font-size="8">sensor</text>
+<text transform="matrix(1 0 0 1 178.6116 70.7461)" fill="#010101" font-family="'Helvetica'" font-size="8">V</text>
+<text transform="matrix(1 0 0 1 184.2278 72.835)" fill="#010101" font-family="'Helvetica'" font-size="8">SENSE</text>
+<polyline fill="#010101" points="131.098,43.822 133.762,43.822 133.546,44.614 131.675,51.022 131.098,53.038 130.521,51.022 
+	128.722,44.614 128.507,43.822 129.299,43.822 129.873,44.255 131.675,50.662 130.521,51.022 130.521,50.662 132.394,44.255 
+	133.546,44.614 132.97,45.046 131.098,45.046 "/>
+<rect x="129.299" y="43.822" fill="#010101" width="1.801" height="1.224"/>
+<polyline fill="#010101" points="131.098,44.398 132.97,44.398 131.098,50.806 129.299,44.398 "/>
+<rect x="130.81" y="25.03" fill="#010101" width="0.576" height="0.288"/>
+<rect x="130.81" y="25.318" fill="#010101" width="0.576" height="18.792"/>
+<text transform="matrix(1 0 0 1 91.4275 18.0586)" fill="#010101" font-family="'Helvetica'" font-size="8">TSVREFE control bit</text>
+<text transform="matrix(1 0 0 1 259.6907 126.8682)" fill="#010101" font-family="'Helvetica'" font-size="8">ADC1</text>
+<text transform="matrix(1 0 0 1 281.9817 130.6504)" fill="#010101" font-family="'Helvetica'" font-size="8"> </text>
+<text transform="matrix(-6.123234e-017 -1 1 -6.123234e-017 376.8645 154.6719)" fill="#010101" font-family="'Helvetica'" font-size="8">Address/data bus</text>
+<text transform="matrix(-6.123234e-017 -1 1 -6.123234e-017 375.7346 109.4922)" fill="#010101" font-family="'Helvetica'" font-size="8"> </text>
+<text transform="matrix(1 0 0 1 179.259 151.7461)" fill="#010101" font-family="'Helvetica'" font-size="8">V</text>
+<text transform="matrix(1 0 0 1 184.8035 153.8359)" fill="#010101" font-family="'Helvetica'" font-size="8">REFINT</text>
+<polyline fill="#010101" points="225.812,77.879 225.812,74.206 226.748,74.782 231.142,77.374 232.078,77.879 231.068,78.454 
+	226.679,80.974 225.812,81.479 225.812,80.398 226.101,79.894 230.492,77.374 231.068,78.454 230.492,78.454 226.101,75.862 
+	226.748,74.782 227.037,75.286 227.037,77.879 "/>
+<rect x="225.812" y="77.879" fill="#010101" width="1.229" height="2.52"/>
+<polyline fill="#010101" points="226.39,77.879 226.39,75.286 230.782,77.879 226.39,80.398 "/>
+<rect x="100.715" y="77.591" fill="#010101" width="0.288" height="0.576"/>
+<text transform="matrix(1 0 0 1 235.1331 78.1367)" fill="#010101" font-family="'Helvetica'" font-size="8">ADC1_IN16/</text>
+<text transform="matrix(1 0 0 1 235.1331 87.7363)" enable-background="new    "><tspan x="0" y="0" fill="#010101" font-family="'Helvetica'" font-size="8">ADC1_IN18</tspan><tspan x="42.68" y="-3" fill="#010101" font-family="'Helvetica'" font-size="8">(1)</tspan></text>
+<polyline fill="#010101" points="225.812,158.949 225.812,155.277 226.748,155.855 231.142,158.445 232.078,158.949 
+	231.068,159.525 226.679,162.047 225.812,162.551 225.812,161.471 226.101,160.966 230.492,158.445 231.068,159.525 
+	230.492,159.525 226.101,156.934 226.748,155.855 227.037,156.359 227.037,158.949 "/>
+<rect x="225.812" y="158.949" fill="#010101" width="1.229" height="2.521"/>
+<polyline fill="#010101" points="226.39,158.949 226.39,156.359 230.782,158.949 226.39,161.471 "/>
+<rect x="102.658" y="158.662" fill="#010101" width="0.285" height="0.576"/>
+<text transform="matrix(1 0 0 1 57.4001 156.2598)" fill="#010101" font-family="'Helvetica'" font-size="8">Internal</text>
+<text transform="matrix(1 0 0 1 49.4001 165.8594)" fill="#010101" font-family="'Helvetica'" font-size="8">power block</text>
+<rect x="38.405" y="38.892" fill="none" stroke="#010101" width="62.399" height="66"/>
+<rect x="39.55" y="125.523" fill="none" stroke="#010101" width="62.399" height="66"/>
+<rect x="232.564" y="44.532" fill="none" stroke="#010101" width="75.602" height="159.601"/>
+<rect x="367.209" y="66.674" fill="none" stroke="#010101" width="13.197" height="114"/>
+<polygon fill="#FFFFFF" stroke="#010101" points="140.326,174.674 119.927,201.074 119.927,39.074 140.326,64.274 "/>
+<polyline fill="none" stroke="#010101" stroke-width="0.5" points="307.209,119.475 357.611,119.475 357.611,115.874 
+	367.209,124.273 357.611,132.674 357.611,129.074 307.209,129.074 "/>
+<text transform="matrix(1 0 0 1 235.1331 163.1777)" fill="#010101" font-family="'Helvetica'" font-size="8">ADC1_IN17</text>
+<text transform="matrix(1 0 0 1 311.6702 112.1543)" fill="#010101" font-family="'Helvetica'" font-size="8">converted data</text>
+</svg>

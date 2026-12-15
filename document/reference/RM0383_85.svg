@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 13.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="396.851px"
+	 height="99.213px" viewBox="-65.956 2.502 396.851 99.213" enable-background="new -65.956 2.502 396.851 99.213"
+	 xml:space="preserve">
+<v:documentProperties  v:langID="1033" v:viewMarkup="false" v:metric="true"></v:documentProperties>
+<g>
+	<title>Page-1</title>
+	
+		<v:pageProperties  v:drawingUnits="24" v:shadowOffsetY="-8.50394" v:pageScale="0.0393701" v:drawingScale="0.0393701" v:shadowOffsetX="8.50394">
+		</v:pageProperties>
+	<g id="shape1-1" transform="translate(211.368,-0.72)">
+		<title>Sheet.1</title>
+		<desc>MS19594V1</desc>
+		<v:textBlock  v:tabSpace="42.5197" v:margins="rect(4,4,4,4)"></v:textBlock>
+		<v:textRect  height="15.6693" width="41.99" cy="98.1705" cx="20.9921"></v:textRect>
+		<text transform="matrix(1 0 0 1 79.8124 98.3025)" enable-background="new    " font-family="'ArialMT'" font-size="6">MS19594V1<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape3-4" transform="translate(22.329,-63.0822)">
+		<title>Rectangle</title>
+		<desc>0x8EAA</desc>
+		<v:userDefs>
+			<v:ud  v:nameU="visVersion" v:val="VT0(12):26"></v:ud>
+		</v:userDefs>
+		<v:textBlock  v:tabSpace="42.5197" v:margins="rect(4,4,4,4)"></v:textBlock>
+		<v:textRect  height="14.1732" width="76.54" cy="98.9185" cx="38.2677"></v:textRect>
+		
+			<rect x="-25" y="88.832" fill="#E8EEF7" stroke="#000000" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" width="76.535" height="14.173"/>
+		<text transform="matrix(1 0 0 1 -1.1901 98.3205)" enable-background="new    " font-family="'ArialMT'" font-size="8">0x8EAA<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape4-7" transform="translate(159.809,-63.0822)">
+		<title>Rectangle.4</title>
+		<desc>0x33XX</desc>
+		<v:userDefs>
+			<v:ud  v:nameU="visVersion" v:val="VT0(12):26"></v:ud>
+		</v:userDefs>
+		<v:textBlock  v:tabSpace="42.5197" v:margins="rect(4,4,4,4)"></v:textBlock>
+		<v:textRect  height="14.1732" width="76.54" cy="98.9185" cx="38.2677"></v:textRect>
+		
+			<rect x="-25" y="88.832" fill="#E8EEF7" stroke="#000000" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" width="76.535" height="14.173"/>
+		<text transform="matrix(1 0 0 1 -0.7399 98.3205)" enable-background="new    " font-family="'ArialMT'" font-size="8">0x33XX<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape5-10" transform="translate(10.2458,-75.7594)">
+		<title>Sheet.5</title>
+		<desc>First read to Data register</desc>
+		<v:textBlock  v:tabSpace="42.5197" v:margins="rect(4,4,4,4)"></v:textBlock>
+		<v:textRect  height="20" width="100.71" cy="96.0051" cx="50.351"></v:textRect>
+		<rect x="-25" y="83.005" fill="none" width="100.702" height="20"/>
+		<text transform="matrix(1 0 0 1 -21.0004 95.4098)" enable-background="new    " font-family="'ArialMT'" font-size="8">First read to Data register<v:paragraph></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape6-17" transform="translate(142.801,-75.7594)">
+		<title>Sheet.6</title>
+		<desc>Second read to Data register</desc>
+		<v:textBlock  v:tabSpace="42.5197" v:margins="rect(4,4,4,4)"></v:textBlock>
+		<v:textRect  height="20" width="112.05" cy="96.0051" cx="56.0202"></v:textRect>
+		<rect x="-25" y="83.005" fill="none" width="112.04" height="20"/>
+		<text transform="matrix(1 0 0 1 -21.0004 95.4098)" enable-background="new    " font-family="'ArialMT'" font-size="8">Second read to Data register<v:paragraph></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape7-22" transform="translate(98.8645,-70.1688)">
+		<title>Sheet.7</title>
+		<path fill="none" d=""/>
+		<g transform="scale(-4.5,-4.5) ">
+			<g id="lend4">
+				<path d="M29.46,99.77l6.479,3.24l-6.479,3.24V99.77"/>
+			</g>
+		</g>
+		<path d="M29.46,103.01"/>
+	</g>
+	<g id="shape8-28" transform="translate(155.42,-30.405)">
+		<title>Sheet.8</title>
+		<desc>Only the 8 MSB are sent to compare the 24 bits 8 LSBs have no...</desc>
+		<v:textBlock  v:tabSpace="42.5197" v:margins="rect(4,4,4,4)"></v:textBlock>
+		<v:textRect  height="20" width="97.94" cy="96.0051" cx="48.9663"></v:textRect>
+		<rect x="-25" y="83.005" fill="none" width="97.933" height="20"/>
+		<text transform="matrix(1 0 0 1 -21.0003 81.0105)" font-family="'ArialMT'" font-size="8">Only the 8 MSB are sent </text>
+		<text transform="matrix(1 0 0 1 -21.0003 90.6106)" font-family="'ArialMT'" font-size="8">to compare the </text>
+		<text transform="matrix(1 0 0 1 34.5856 90.6106)" font-family="'ArialMT'" font-size="8">24 bits</text>
+		<text transform="matrix(1 0 0 1 -21.0003 100.2102)" font-family="'ArialMT'" font-size="8">8 </text>
+		<text transform="matrix(1 0 0 1 -14.3284 100.2102)" font-family="'ArialMT'" font-size="8">LSBs have no meaning </text>
+		<text transform="matrix(1 0 0 1 -21.0003 109.8098)" font-family="'ArialMT'" font-size="8">and can be anything</text>
+		<v:paragraph></v:paragraph>
+		<v:tabList></v:tabList>
+		<v:newlineChar></v:newlineChar>
+	</g>
+</g>
+<line fill="none" stroke="#000000" stroke-width="0.5" x1="74.044" y1="33.169" x2="130.044" y2="33.169"/>
+</svg>

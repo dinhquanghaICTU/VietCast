@@ -1,4 +1,4 @@
-# STM32F411CEU6 Black Pill - HAL + FreeRTOS
+# STM32F411CEU6 Black Pill - StdPeriph v1.9.0 + FreeRTOS (Makefile)
 TARGET  := firmware
 BUILD   := build
 PREFIX  := arm-none-eabi-
@@ -7,20 +7,34 @@ AS := $(PREFIX)gcc -x assembler-with-cpp
 CP := $(PREFIX)objcopy
 SZ := $(PREFIX)size
 
-HAL := Drivers/STM32F4xx_HAL_Driver
-RTOS := Middlewares/Third_Party/FreeRTOS
-HAL_MODS := adc adc_ex cortex crc dma dma_ex exti flash flash_ex gpio i2c i2c_ex iwdg pwr pwr_ex rcc rcc_ex rtc rtc_ex spi tim tim_ex uart usart wwdg
+SPL  := Drivers/STM32F4xx_StdPeriph_Driver
+RTOS := third_party/RTOS
 
-C_SOURCES := $(wildcard Core/Src/*.c) \
-  $(HAL)/Src/stm32f4xx_hal.c $(foreach m,$(HAL_MODS),$(HAL)/Src/stm32f4xx_hal_$(m).c) \
-  $(RTOS)/tasks.c $(RTOS)/queue.c $(RTOS)/list.c $(RTOS)/timers.c $(RTOS)/event_groups.c $(RTOS)/stream_buffer.c \
+SPL_MODS := adc crc dbgmcu dma exti flash gpio i2c iwdg pwr rcc rtc sdio spi syscfg tim usart wwdg
+
+# Auto-discover user sources & inc directories in Core, hardware, middle, application
+USER_SRCS := $(shell find Core/Src hardware middle application -type f -name '*.c' 2>/dev/null)
+USER_INCS := $(addprefix -I,$(shell find hardware middle application -type d -name 'inc' 2>/dev/null))
+
+C_SOURCES := $(USER_SRCS) \
+  $(SPL)/src/misc.c \
+  $(foreach m,$(SPL_MODS),$(SPL)/src/stm32f4xx_$(m).c) \
+  $(RTOS)/tasks.c $(RTOS)/queue.c $(RTOS)/list.c $(RTOS)/timers.c \
+  $(RTOS)/event_groups.c $(RTOS)/stream_buffer.c \
   $(RTOS)/portable/GCC/ARM_CM4F/port.c $(RTOS)/portable/MemMang/heap_4.c
+
 ASM_SOURCES := Config/startup_stm32f411xe.s
 
-C_DEFS := -DUSE_HAL_DRIVER -DSTM32F411xE -DHSE_VALUE=25000000U
-C_INCLUDES := -ICore/Inc -I$(HAL)/Inc -I$(HAL)/Inc/Legacy \
-  -IDrivers/CMSIS_Device_F4/Include -IDrivers/CMSIS_Core/CMSIS/Core/Include \
-  -I$(RTOS)/include -I$(RTOS)/portable/GCC/ARM_CM4F
+C_DEFS := -DUSE_STDPERIPH_DRIVER -DSTM32F411xE -DHSE_VALUE=25000000
+
+C_INCLUDES := \
+  -ICore/Inc \
+  -I$(SPL)/inc \
+  -IDrivers/CMSIS/Device/ST/STM32F4xx/Include \
+  -IDrivers/CMSIS/Include \
+  -I$(RTOS)/include \
+  -I$(RTOS)/portable/GCC/ARM_CM4F \
+  $(USER_INCS)
 
 MCU := -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard
 OPT ?= -Og -g3
@@ -39,9 +53,11 @@ all: $(BUILD)/$(TARGET).elf $(BUILD)/$(TARGET).hex $(BUILD)/$(TARGET).bin
 objs: $(OBJECTS)
 
 $(BUILD)/%.o: %.c Makefile | $(BUILD)
-	$(CC) -c $(CFLAGS) -Wa,-a,-ad,-alms=$(BUILD)/$(notdir $(<:.c=.lst)) $< -o $@
+	@echo "CC  $<"
+	@$(CC) -c $(CFLAGS) $< -o $@
 $(BUILD)/%.o: %.s Makefile | $(BUILD)
-	$(AS) -c $(ASFLAGS) $< -o $@
+	@echo "AS  $<"
+	@$(AS) -c $(ASFLAGS) $< -o $@
 $(BUILD)/$(TARGET).elf: $(OBJECTS) Makefile $(LDSCRIPT)
 	$(CC) $(OBJECTS) $(LDFLAGS) -o $@
 	$(SZ) $@

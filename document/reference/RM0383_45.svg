@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 13.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="289.2px" height="84.02px" viewBox="0 0 289.2 84.02" enable-background="new 0 0 289.2 84.02" xml:space="preserve">
+<rect x="133.459" y="31.613" fill="#D9D9D9" width="87.42" height="29.523"/>
+<text transform="matrix(1 0 0 1 62.3394 13.8633)"><tspan x="0" y="0" font-family="'Helvetica'" font-size="8.0296">An</tspan><tspan x="9.836" y="0" font-family="'Helvetica'" font-size="8.0296">a</tspan><tspan x="14.357" y="0" font-family="'Helvetica'" font-size="8.0296">l</tspan><tspan x="16.115" y="0" font-family="'Helvetica'" font-size="8.0296">og</tspan><tspan x="25.06" y="0" font-family="'Helvetica'" font-size="8.0296"> </tspan><tspan x="27.292" y="0" font-family="'Helvetica'" font-size="8.0296">voltag</tspan><tspan x="48.764" y="0" font-family="'Helvetica'" font-size="8.0296">e</tspan></text>
+<text transform="matrix(1 0 0 1 57.6001 35.6572)"><tspan x="0" y="0" font-family="'Helvetica'" font-size="8.0296">Higher thres</tspan><tspan x="43.729" y="0" font-family="'Helvetica'" font-size="8.0296">h</tspan><tspan x="48.25" y="0" font-family="'Helvetica'" font-size="8.0296">old</tspan></text>
+<text transform="matrix(1 0 0 1 57.6001 61.7988)"><tspan x="0" y="0" font-family="'Helvetica'" font-size="8.0296">Lo</tspan><tspan x="8.929" y="0" font-family="'Helvetica'" font-size="8.0296">wer</tspan><tspan x="22.033" y="0" font-family="'Helvetica'" font-size="8.0296"> threshold</tspan></text>
+<text transform="matrix(1 0 0 1 153.019 49.8447)"><tspan x="0" y="0" font-family="'Helvetica-Bold'" font-size="8.0296">Guarde</tspan><tspan x="28.111" y="0" font-family="'Helvetica-Bold'" font-size="8.0296">d</tspan><tspan x="33.058" y="0" font-family="'Helvetica-Bold'" font-size="8.0296"> area</tspan></text>
+<polyline points="134.002,17.668 131.044,17.668 131.466,16.944 133.58,13.199 134.063,12.415 134.485,13.141 136.66,16.882 
+	137.142,17.668 136.176,17.668 135.753,17.426 133.58,13.684 134.485,13.141 134.485,13.684 132.373,17.426 131.466,16.944 
+	131.89,16.643 134.002,16.643 "/>
+<rect x="134.002" y="16.643" width="2.174" height="1.025"/>
+<polyline fill-rule="evenodd" clip-rule="evenodd" points="134.002,17.184 131.89,17.184 134.002,13.441 136.176,17.184 "/>
+<rect x="133.761" y="80.758" width="0.483" height="0.242"/>
+<rect x="133.761" y="17.426" width="0.483" height="63.332"/>
+<rect x="124.765" y="31.674" width="0.242" height="0.483"/>
+<rect x="125.007" y="31.674" width="95.631" height="0.483"/>
+<rect x="125.731" y="61.015" width="0.241" height="0.483"/>
+<rect x="125.973" y="61.015" width="95.57" height="0.483"/>
+<text transform="matrix(1 0 0 1 224.0181 34.0859)"><tspan x="0" y="0" font-family="'Helvetica-Bold'" font-size="8.0296">HT</tspan><tspan x="10.688" y="0" font-family="'Helvetica-Bold'" font-size="8.0296">R</tspan></text>
+<text transform="matrix(1 0 0 1 224.0181 63.5498)"><tspan x="0" y="0" font-family="'Helvetica-Bold'" font-size="8.0296">LT</tspan><tspan x="9.78" y="0" font-family="'Helvetica-Bold'" font-size="8.0296">R</tspan></text>
+<rect y="1.219" fill="none" width="289.2" height="82.801"/>
+<text transform="matrix(1 0 0 1 264.0005 81.6191)" font-family="'Helvetica'" font-size="6.4">ai16048</text>
+</svg>

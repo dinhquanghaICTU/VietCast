@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 13.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="412.441px" height="164.04px" viewBox="-5.408 0 412.441 164.04" enable-background="new -5.408 0 412.441 164.04"
+	 xml:space="preserve">
+<text transform="matrix(1 0 0 1 375.6736 160.6753)" font-family="'ArialMT'" font-size="6">ai17720</text>
+<text transform="matrix(1 0 0 1 81.446 77.6602)" font-family="'ArialMT'" font-size="8">Output </text>
+<text transform="matrix(1 0 0 1 84.5588 87.2603)" font-family="'ArialMT'" font-size="8">mode</text>
+<text transform="matrix(1 0 0 1 78.1135 96.8599)" font-family="'ArialMT'" font-size="8">controller</text>
+<text transform="matrix(1 0 0 1 24.4841 71.6396)" font-family="'ArialMT'" font-size="8">CNT &gt; CCR2</text>
+<text transform="matrix(1 0 0 1 24.4841 91.2603)" font-family="'ArialMT'" font-size="8">CNT = CCR2</text>
+<text transform="matrix(1 0 0 1 68.906 150.4751)" font-family="'ArialMT'" font-size="8">TIMx_CCMR1</text>
+<text transform="matrix(1 0 0 1 76.3845 135.4399)" font-family="'ArialMT'" font-size="8">OC2M[2:0]</text>
+<line fill="none" x1="269.546" y1="93.877" x2="270.026" y2="93.877"/>
+<text transform="matrix(1 0 0 1 278.8054 76.2988)" font-family="'ArialMT'" font-size="8">0</text>
+<text transform="matrix(1 0 0 1 278.8054 95.3774)" font-family="'ArialMT'" font-size="8">1</text>
+<text transform="matrix(1 0 0 1 271.7917 119.2466)" font-family="'ArialMT'" font-size="8">CC1P</text>
+<text transform="matrix(1 0 0 1 260.0505 133.2993)" font-family="'ArialMT'" font-size="8">TIMx_CCER</text>
+<text transform="matrix(1 0 0 1 319.0828 78.7939)" font-family="'ArialMT'" font-size="8">Output</text>
+<text transform="matrix(1 0 0 1 319.0789 88.3931)" font-family="'ArialMT'" font-size="8">enable</text>
+<text transform="matrix(1 0 0 1 320.6453 97.9946)" font-family="'ArialMT'" font-size="8">circuit</text>
+<text transform="matrix(1 0 0 1 355.2449 80.5801)" font-family="'ArialMT'" font-size="8">OC1</text>
+<text transform="matrix(1 0 0 1 320.4656 132.0181)" font-family="'ArialMT'" font-size="8">CC1E</text>
+<text transform="matrix(1 0 0 1 347.905 131.3813)" font-family="'ArialMT'" font-size="8">TIMx_CCER</text>
+<text transform="matrix(1 0 0 1 209.5837 17.5645)" font-family="'ArialMT'" font-size="8">To the master </text>
+<text transform="matrix(1 0 0 1 209.5837 27.1641)" font-family="'ArialMT'" font-size="8">mode controller</text>
+<text transform="matrix(1 0 0 1 138.4978 82.2188)" font-family="'ArialMT'" font-size="8">OC1_REF</text>
+<line fill="none" x1="96.086" y1="121.479" x2="96.565" y2="121.479"/>
+<rect x="373.442" y="81.582" fill="none" stroke="#231F20" stroke-width="0.5" width="4.898" height="5.536"/>
+<rect x="71.996" y="124.725" fill="none" stroke="#231F20" stroke-width="0.5" width="45.834" height="15.334"/>
+<polygon fill="none" stroke="#231F20" stroke-width="0.5" points="277.262,63.845 277.262,103.532 286.766,95.027 286.766,72.349 
+	"/>
+<rect x="74.311" y="63.232" fill="none" stroke="#231F20" stroke-width="0.5" width="42.333" height="40.667"/>
+<rect x="309.977" y="64.565" fill="none" stroke="#231F20" stroke-width="0.5" width="42.334" height="40.667"/>
+<rect x="268.978" y="108.899" fill="none" stroke="#231F20" stroke-width="0.5" width="25.667" height="13.332"/>
+<rect x="318.645" y="122.565" fill="none" stroke="#231F20" stroke-width="0.5" width="25.667" height="13.334"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="73.978" y1="73.899" x2="25.311" y2="73.899"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="74.311" y1="93.899" x2="24.978" y2="93.899"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="116.645" y1="84.566" x2="244.645" y2="84.566"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="286.645" y1="83.899" x2="309.978" y2="83.899"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="373.312" y1="84.565" x2="352.312" y2="84.565"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="94.645" y1="103.899" x2="94.645" y2="124.565"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="281.645" y1="99.899" x2="281.645" y2="108.899"/>
+<circle fill="none" stroke="#231F20" stroke-width="0.5" cx="267.812" cy="93.733" r="1.833"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="269.312" y1="93.566" x2="277.312" y2="93.566"/>
+<circle fill="#231F20" stroke="#231F20" stroke-width="0.5" cx="181.478" cy="84.067" r="1.833"/>
+<g>
+	<g>
+		<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="181.478,84.4 181.478,17.799 205.978,17.799 		"/>
+		<polygon fill="#231F20" points="205.542,19.299 208.132,17.804 205.542,16.308 		"/>
+	</g>
+</g>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="276.978,73.565 244.978,73.565 244.978,94.899 251.978,94.899 
+	"/>
+<g>
+	<g>
+		<line fill="none" stroke="#231F20" stroke-width="0.5" x1="331.645" y1="122.231" x2="331.645" y2="108.232"/>
+		<polygon fill="#231F20" points="333.145,108.668 331.65,106.079 330.154,108.668 		"/>
+	</g>
+</g>
+<g>
+	<polygon fill="none" stroke="#231F20" stroke-width="0.5" points="251.645,84.899 251.645,103.565 265.978,93.899 	"/>
+</g>
+</svg>

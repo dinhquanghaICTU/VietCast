@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 13.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="403.938px" height="226.771px" viewBox="-0.531 -13.5 403.938 226.771"
+	 enable-background="new -0.531 -13.5 403.938 226.771" xml:space="preserve">
+<text transform="matrix(1 0 0 1 366.7014 208.7234)" font-family="'ArialMT'" font-size="6">MS31099V1</text>
+<g>
+	<g>
+		<text transform="matrix(1 0 0 1 105.3845 21.6687)" font-family="'ArialMT'" font-size="8">TI2</text>
+		<rect x="186.206" y="36.969" width="0.479" height="0.24"/>
+		<rect x="177.805" y="129.01" width="0.24" height="0.479"/>
+		<rect x="185.905" y="120.909" width="0.24" height="0.479"/>
+		<rect x="137.305" y="169.508" width="0.24" height="0.48"/>
+		<rect x="137.545" y="169.508" width="8.34" height="0.48"/>
+		<rect x="145.405" y="169.748" width="0.48" height="0.24"/>
+		<text transform="matrix(1 0 0 1 87.5046 40.7488)" font-family="'ArialMT'" font-size="8">OC1REF</text>
+		<text transform="matrix(0 -1 1 0 65.9456 144.1892)" fill="#231F20" font-family="'ArialMT'" font-size="8">Counter</text>
+		<g>
+			<g>
+				<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="126.205,90.789 126.205,169.748 331.945,169.988 				"/>
+				<polygon fill="#231F20" points="331.505,171.488 334.098,169.995 331.509,168.497 				"/>
+				<polygon fill="#231F20" points="127.706,91.227 126.21,88.635 124.714,91.227 				"/>
+			</g>
+		</g>
+		<text transform="matrix(1 0 0 1 330.9651 181.988)" font-family="'ArialMT'" font-size="8">t</text>
+		<text transform="matrix(1 0 0 1 114.9246 169.5076)" font-family="'ArialMT'" font-size="8">0</text>
+		<text transform="matrix(1 0 0 1 83.7747 106.4226)" font-family="'ArialMT'" font-size="8">TIM1_ARR</text>
+		<text transform="matrix(1 0 0 1 79.7981 123.3425)" font-family="'ArialMT'" font-size="8">TIM1_CCR1</text>
+		<text transform="matrix(1 0 0 1 100.4651 55.9285)" font-family="'ArialMT'" font-size="8">OC1</text>
+		<text transform="matrix(1 0 0 1 153.4651 181.7576)" font-family="'ArialMT'" font-size="8">t</text>
+		<text transform="matrix(1 0 0 1 155.6877 184.4216)" font-family="'ArialMT'" font-size="4.664">DELAY</text>
+		<text transform="matrix(1 0 0 1 189.8044 181.9177)" font-family="'ArialMT'" font-size="8">t</text>
+		<text transform="matrix(1 0 0 1 192.0276 184.5818)" font-family="'ArialMT'" font-size="4.664">PULSE</text>
+	</g>
+</g>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="128.905,23.529 137.245,23.529 137.245,15.909 144.925,15.909 
+	144.925,23.529 333.802,23.529 "/>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="136.765,36.969 186.469,36.969 186.469,45.167 210.469,45.167 
+	210.469,37.208 333.846,37.208 "/>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="137.005,57.729 186.469,57.729 186.469,49.5 210.385,49.5 
+	210.385,58.209 333.846,58.209 "/>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="145.635,169.667 145.635,161.408 153.505,161.408 
+	153.505,153.309 162.085,153.309 162.085,145.209 170.185,145.209 170.185,137.588 177.805,137.588 177.805,129.01 185.905,129.01 
+	185.905,120.909 194.005,120.909 194.005,113.289 202.105,113.289 202.105,104.409 210.145,104.409 210.145,170.109 "/>
+<line fill="none" stroke="#000000" stroke-width="0.5" stroke-dasharray="2,2" x1="137.219" y1="30" x2="137.219" y2="172.75"/>
+<line fill="none" stroke="#000000" stroke-width="0.5" stroke-dasharray="2,2" x1="186.219" y1="29.25" x2="186.219" y2="172.5"/>
+<line fill="none" stroke="#000000" stroke-width="0.5" stroke-dasharray="2,2" x1="210.219" y1="30" x2="210.219" y2="173"/>
+<line fill="none" stroke="#9D9FA1" stroke-width="0.5" x1="126.219" y1="104.5" x2="201.969" y2="104.5"/>
+<g>
+	<g>
+		<line fill="none" stroke="#231F20" stroke-width="0.5" x1="141.719" y1="172.75" x2="181.969" y2="172.75"/>
+		<polygon fill="#231F20" points="181.531,174.25 184.122,172.755 181.531,171.259 		"/>
+		<polygon fill="#231F20" points="142.156,171.25 139.566,172.745 142.156,174.241 		"/>
+	</g>
+</g>
+<g>
+	<g>
+		<line fill="none" stroke="#231F20" stroke-width="0.5" x1="189.469" y1="172.75" x2="207.219" y2="172.75"/>
+		<polygon fill="#231F20" points="206.781,174.25 209.372,172.755 206.781,171.259 		"/>
+		<polygon fill="#231F20" points="189.906,171.25 187.316,172.745 189.906,174.241 		"/>
+	</g>
+</g>
+<rect x="1.802" y="-10.833" fill="none" width="399.333" height="221.333"/>
+</svg>

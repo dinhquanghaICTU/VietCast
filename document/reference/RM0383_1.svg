@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 13.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="372.283px" height="369.676px" viewBox="0 0 372.283 369.676" enable-background="new 0 0 372.283 369.676"
+	 xml:space="preserve">
+<text transform="matrix(1 0 0 1 43.051 71.75)" font-family="'Helvetica'" font-size="7.5">CCxIF</text>
+<polyline fill="none" stroke="#000000" stroke-width="1.75" points="68.563,6.378 73.347,6.378 76.536,22.323 89.292,22.323 
+	92.48,6.378 105.236,6.378 108.426,22.323 121.182,22.323 124.37,6.378 137.126,6.378 140.315,22.323 153.071,22.323 156.26,6.378 
+	169.016,6.378 172.205,22.323 184.961,22.323 188.149,6.378 200.905,6.378 204.095,22.323 216.851,22.323 220.04,6.378 
+	232.796,6.378 235.985,22.323 248.741,22.323 251.93,6.378 264.686,6.378 267.875,22.323 280.63,22.323 283.819,6.378 
+	296.575,6.378 299.764,22.323 312.52,22.323 315.711,6.378 328.467,6.378 331.654,22.323 344.41,22.323 347.599,6.378 358.76,6.378 
+	361.949,22.323 365.138,22.323 "/>
+<polyline fill="none" stroke="#000000" stroke-width="1.75" points="68.563,22.323 73.347,22.323 76.536,6.378 89.292,6.378 
+	92.48,22.323 105.236,22.323 108.425,6.378 121.181,6.378 124.37,22.323 137.126,22.323 140.315,6.378 153.071,6.378 156.26,22.323 
+	169.016,22.323 172.205,6.378 184.961,6.378 188.149,22.323 200.905,22.323 204.095,6.378 216.851,6.378 220.039,22.323 
+	232.795,22.323 235.984,6.378 248.74,6.378 251.929,22.323 264.685,22.323 267.874,6.378 280.63,6.378 283.818,22.323 
+	296.574,22.323 299.764,6.378 312.52,6.378 315.71,22.323 328.466,22.323 331.653,6.378 344.409,6.378 347.598,22.323 
+	358.76,22.323 361.949,6.378 365.138,6.378 "/>
+<text transform="matrix(1 0 0 1 81.3191 15.9434)" font-family="'Helvetica'" font-size="7.5">0</text>
+<text transform="matrix(1 0 0 1 97.2644 15.9434)" font-family="'Helvetica'" font-size="7.5">1</text>
+<text transform="matrix(1 0 0 1 113.2092 15.9434)" font-family="'Helvetica'" font-size="7.5">2</text>
+<text transform="matrix(1 0 0 1 129.1545 15.9434)" font-family="'Helvetica'" font-size="7.5">3</text>
+<text transform="matrix(1 0 0 1 145.0994 15.9434)" font-family="'Helvetica'" font-size="7.5">4</text>
+<text transform="matrix(1 0 0 1 161.0437 15.9434)" font-family="'Helvetica'" font-size="7.5">5</text>
+<text transform="matrix(1 0 0 1 176.9885 15.9434)" font-family="'Helvetica'" font-size="7.5">6</text>
+<text transform="matrix(1 0 0 1 192.9333 15.9434)" font-family="'Helvetica'" font-size="7.5">7</text>
+<text transform="matrix(1 0 0 1 208.9724 15.9434)" font-family="'Helvetica'" font-size="7.5">8</text>
+<text transform="matrix(1 0 0 1 224.7292 15.9434)" font-family="'Helvetica'" font-size="7.5">7</text>
+<text transform="matrix(1 0 0 1 240.4871 15.9434)" font-family="'Helvetica'" font-size="7.5">6</text>
+<text transform="matrix(1 0 0 1 256.2439 15.9434)" font-family="'Helvetica'" font-size="7.5">5</text>
+<text transform="matrix(1 0 0 1 272.0007 15.9434)" font-family="'Helvetica'" font-size="7.5">4</text>
+<text transform="matrix(1 0 0 1 287.7585 15.9434)" font-family="'Helvetica'" font-size="7.5">3</text>
+<text transform="matrix(1 0 0 1 303.5164 15.9434)" font-family="'Helvetica'" font-size="7.5">2</text>
+<text transform="matrix(1 0 0 1 319.2732 15.9434)" font-family="'Helvetica'" font-size="7.5">1</text>
+<text transform="matrix(1 0 0 1 335.03 15.9434)" font-family="'Helvetica'" font-size="7.5">0</text>
+<text transform="matrix(1 0 0 1 350.7878 15.9434)" font-family="'Helvetica'" font-size="7.5">1</text>
+<text transform="matrix(1 0 0 1 9.5671 15.9434)" font-family="'Helvetica'" font-size="7.5">Counter register</text>
+<polyline fill="none" stroke="#000000" stroke-width="1.75" points="68.563,41.457 140.315,41.457 140.315,57.402 267.875,57.402 
+	267.875,41.457 365.138,41.457 "/>
+<text transform="matrix(1 0 0 1 3.1892 54.2109)" font-family="'Helvetica'" font-size="7.5">CCRx = 4</text>
+<text transform="matrix(1 0 0 1 36.6746 44.6445)" font-family="'Helvetica'" font-size="7.5">OCxREF</text>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="76.536" y1="0" x2="76.536" y2="356.615"/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="140.315" y1="0" x2="140.315" y2="98.858"/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="205.152" y1="0" x2="205.152" y2="356.615"/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="220.039" y1="0" x2="220.039" y2="127.56"/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="331.654" y1="0" x2="331.654" y2="356.615"/>
+<text transform="matrix(1 0 0 1 89.2917 70.1563)" font-family="'Helvetica'" font-size="7.5">CMS=01</text>
+<text transform="matrix(1 0 0 1 89.2917 80.6563)" font-family="'Helvetica'" font-size="7.5">CMS=10</text>
+<text transform="matrix(1 0 0 1 89.2917 91.1563)" font-family="'Helvetica'" font-size="7.5">CMS=11</text>
+<polygon points="142.311,73.997 146.693,69.882 146.357,75.884 "/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="140.73" y1="81.979" x2="145.514" y2="72.412"/>
+<polygon points="141.896,87.688 146.278,83.573 145.942,89.575 "/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="140.315" y1="95.669" x2="145.099" y2="86.103"/>
+<polygon points="269.87,64.706 274.252,60.591 273.917,66.593 "/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="268.29" y1="72.687" x2="273.073" y2="63.12"/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="267.875" y1="0" x2="267.875" y2="98.858"/>
+<polygon points="269.87,87.028 274.252,82.914 273.917,88.915 "/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="268.29" y1="95.01" x2="273.073" y2="85.443"/>
+<text transform="matrix(1 0 0 1 41.4573 162.6367)" font-family="'Helvetica'" font-size="7.5">CCxIF</text>
+<polyline fill="none" stroke="#000000" stroke-width="1.75" points="68.563,108.426 188.152,108.426 188.152,124.37 220.039,124.37 
+	220.039,108.426 365.138,108.426 "/>
+<text transform="matrix(1 0 0 1 3.1892 121.1807)" font-family="'Helvetica'" font-size="7.5">CCRx = 7</text>
+<text transform="matrix(1 0 0 1 38.2683 111.6133)" font-family="'Helvetica'" font-size="7.5">OCxREF</text>
+<polyline fill="none" stroke="#000000" stroke-width="1.75" points="68.563,159.449 188.149,159.449 188.149,143.504 
+	365.138,143.504 "/>
+<text transform="matrix(1 0 0 1 84.5085 156.2578)" font-family="'Helvetica'" font-size="7.5">CMS=10 or 11</text>
+<line fill="none" stroke="#000000" stroke-width="1.75" x1="68.563" y1="178.583" x2="365.138" y2="178.583"/>
+<text transform="matrix(1 0 0 1 43.0505 208.877)" font-family="'Helvetica'" font-size="7.5">CCxIF</text>
+<text transform="matrix(1 0 0 1 3.1892 191.3379)" font-family="'Helvetica'" font-size="7.5">CCRx = 8</text>
+<text transform="matrix(1 0 0 1 35.0793 181.7695)" font-family="'Helvetica'" font-size="7.5">OCxREF</text>
+<text transform="matrix(1 0 0 1 89.2917 207.2813)" font-family="'Helvetica'" font-size="7.5">CMS=01</text>
+<text transform="matrix(1 0 0 1 89.2917 217.7813)" font-family="'Helvetica'" font-size="7.5">CMS=10</text>
+<text transform="matrix(1 0 0 1 89.2917 228.2813)" font-family="'Helvetica'" font-size="7.5">CMS=11</text>
+<text transform="matrix(1 0 0 1 68.5627 176.9883)" font-family="'Helvetica'" font-size="7.5">&apos;1&apos;</text>
+<polygon points="207.147,201.557 211.53,197.441 211.194,203.443 "/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="205.567" y1="209.538" x2="210.351" y2="199.971"/>
+<polygon points="206.732,222.561 211.114,218.445 210.779,224.447 "/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="205.152" y1="230.541" x2="209.936" y2="220.975"/>
+<line fill="none" stroke="#000000" stroke-width="1.75" x1="65.374" y1="237.689" x2="361.949" y2="237.689"/>
+<text transform="matrix(1 0 0 1 39.8625 267.9854)" font-family="'Helvetica'" font-size="7.5">CCxIF</text>
+<text transform="matrix(1 0 0 1 7.324219e-004 250.4453)" font-family="'Helvetica'" font-size="7.5">CCRx &gt; 8</text>
+<text transform="matrix(1 0 0 1 31.8909 240.8789)" font-family="'Helvetica'" font-size="7.5">OCxREF</text>
+<text transform="matrix(1 0 0 1 86.1028 266.3906)" font-family="'Helvetica'" font-size="7.5">CMS=01</text>
+<text transform="matrix(1 0 0 1 86.1028 276.8906)" font-family="'Helvetica'" font-size="7.5">CMS=10</text>
+<text transform="matrix(1 0 0 1 86.1028 287.3906)" font-family="'Helvetica'" font-size="7.5">CMS=11</text>
+<text transform="matrix(1 0 0 1 65.3743 236.0938)" font-family="'Helvetica'" font-size="7.5">&apos;1&apos;</text>
+<polygon points="207.147,260.663 211.53,256.549 211.194,262.551 "/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="205.567" y1="268.645" x2="210.351" y2="259.078"/>
+<polygon points="206.732,281.667 211.114,277.553 210.779,283.555 "/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="205.152" y1="289.648" x2="209.936" y2="280.081"/>
+<polygon points="207.147,271.438 211.53,267.324 211.194,273.327 "/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="205.567" y1="279.42" x2="210.351" y2="269.854"/>
+<line fill="none" stroke="#000000" stroke-width="1.75" x1="65.374" y1="297.62" x2="361.949" y2="297.62"/>
+<text transform="matrix(1 0 0 1 39.8625 327.9141)" font-family="'Helvetica'" font-size="7.5">CCxIF</text>
+<text transform="matrix(1 0 0 1 7.324219e-004 310.375)" font-family="'Helvetica'" font-size="7.5">CCRx = 0</text>
+<text transform="matrix(1 0 0 1 31.8909 300.8086)" font-family="'Helvetica'" font-size="7.5">OCxREF</text>
+<text transform="matrix(1 0 0 1 86.1028 326.3203)" font-family="'Helvetica'" font-size="7.5">CMS=01</text>
+<text transform="matrix(1 0 0 1 86.1028 336.8203)" font-family="'Helvetica'" font-size="7.5">CMS=10</text>
+<text transform="matrix(1 0 0 1 86.1028 347.3203)" font-family="'Helvetica'" font-size="7.5">CMS=11</text>
+<text transform="matrix(1 0 0 1 65.3743 296.0254)" font-family="'Helvetica'" font-size="7.5">&apos;0&apos;</text>
+<polygon points="78.116,333.625 82.498,329.51 82.163,335.512 "/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="76.536" y1="341.605" x2="81.319" y2="332.04"/>
+<polygon points="78.116,344.4 82.498,340.285 82.163,346.288 "/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="76.536" y1="352.382" x2="81.319" y2="342.814"/>
+<polygon points="333.234,333.075 337.616,328.961 337.28,334.962 "/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="331.654" y1="341.059" x2="336.437" y2="331.49"/>
+<polygon points="333.234,343.852 337.616,339.736 337.28,345.738 "/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="331.654" y1="351.833" x2="336.437" y2="342.266"/>
+<text transform="matrix(1 0 0 1 347.5984 368.3262)" font-family="'Helvetica'" font-size="6">ai14681b</text>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="188.152" y1="-193" x2="188.152" y2="163.615"/>
+</svg>

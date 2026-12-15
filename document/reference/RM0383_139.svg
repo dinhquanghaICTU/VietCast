@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 13.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="403.938px" height="275.232px" viewBox="0 14.346 403.938 275.232" enable-background="new 0 14.346 403.938 275.232"
+	 xml:space="preserve">
+<text id="SVGID_13_" transform="matrix(1 0 0 1 114.9539 248.5896)" fill="#010101" font-family="'ArialMT'" font-size="8">FF</text>
+<text id="SVGID_14_" transform="matrix(1 0 0 1 267.2063 248.5896)" fill="#010101" font-family="'ArialMT'" font-size="8">36</text>
+<text id="SVGID_16_" transform="matrix(1 0 0 1 368.0081 283.7722)" fill="#010101" font-family="'ArialMT'" font-size="6">MS31188V1</text>
+<g>
+	<text transform="matrix(1 0 0 1 59.0237 40.073)" fill="#231F20" font-family="'ArialMT'" font-size="8">CK_PSC</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 11.9998 100.3103)" fill="#231F20" font-family="'ArialMT'" font-size="8">Timerclock = CK_CNT</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 33.4163 122.7644)" fill="#231F20" font-family="'ArialMT'" font-size="8">Counter register</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 18.3914 183.9597)" fill="#231F20" font-family="'ArialMT'" font-size="8">Update event (UEV)</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 25.2756 152.5183)" fill="#231F20" font-family="'ArialMT'" font-size="8">Counter underflow</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 17.6702 211.1208)" fill="#231F20" font-family="'ArialMT'" font-size="8">Update interrupt flag</text>
+	<text transform="matrix(1 0 0 1 69.7205 219.7205)" fill="#231F20" font-family="'ArialMT'" font-size="8"> (UIF)</text>
+</g>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="97.922,151.154 230.925,151.154 230.925,134.15 239.427,134.15 
+	239.427,151.154 378.429,151.154 "/>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="97.922,182.154 230.925,182.154 230.925,165.15 239.427,165.15 
+	239.427,182.154 378.429,182.154 "/>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="97.922,214.154 230.925,214.154 230.925,197.15 378.927,197.15 
+	"/>
+<line fill="none" stroke="#000000" stroke-width="0.5" stroke-dasharray="2,2" x1="143.969" y1="39.579" x2="143.969" y2="129.015"/>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="98.054,235.86 156.441,235.86 159.275,252.87 379.288,252.87 "/>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="98.054,252.87 156.441,252.87 159.275,235.86 379.288,235.86 "/>
+<line fill="none" stroke="#000000" stroke-width="0.5" stroke-dasharray="2,2" x1="126.75" y1="37.579" x2="126.75" y2="78.452"/>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="96.733,40.285 108.74,40.285 108.74,23.281 118.243,23.281 
+	118.243,40.285 126.746,40.285 126.746,23.281 135.249,23.281 135.249,40.285 143.752,40.285 143.752,23.281 153.255,23.281 
+	153.255,40.285 161.758,40.285 161.758,23.281 170.261,23.281 170.261,40.285 178.763,40.285 178.763,23.281 188.267,23.281 
+	188.267,40.285 196.769,40.285 196.769,23.281 205.273,23.281 205.273,40.285 212.775,40.285 212.775,23.281 222.278,23.281 
+	222.278,40.285 230.782,40.285 230.782,23.281 239.286,23.281 239.286,40.285 247.788,40.285 247.788,23.281 256.29,23.281 
+	256.29,40.285 264.792,40.285 264.792,23.281 273.296,23.281 273.296,40.285 281.8,40.285 281.8,23.281 290.302,23.281 
+	290.302,40.285 299.805,40.285 299.805,23.281 309.307,23.281 309.307,40.285 316.811,40.285 316.811,23.281 326.315,23.281 
+	326.315,40.285 334.818,40.285 334.818,23.281 343.321,23.281 343.321,40.285 352.821,40.285 352.821,23.281 361.245,23.281 
+	361.245,40.285 369.751,40.285 369.751,23.281 378.255,23.281 378.255,40.285 "/>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="97.249,97.285 143.752,97.285 143.752,80.281 153.255,80.281 
+	153.255,97.285 161.758,97.285 161.758,80.281 170.261,80.281 170.261,97.285 178.763,97.285 178.763,80.281 188.267,80.281 
+	188.267,97.285 196.769,97.285 196.769,80.281 205.273,80.281 205.273,97.285 212.775,97.285 212.775,80.281 222.278,80.281 
+	222.278,97.285 230.782,97.285 230.782,80.281 239.286,80.281 239.286,97.285 247.788,97.285 247.788,80.281 256.29,80.281 
+	256.29,97.285 264.792,97.285 264.792,80.281 273.296,80.281 273.296,97.285 281.8,97.285 281.8,80.281 290.302,80.281 
+	290.302,97.285 299.805,97.285 299.805,80.281 309.307,80.281 309.307,97.285 316.811,97.285 316.811,80.281 326.315,80.281 
+	326.315,97.285 334.818,97.285 334.818,80.281 343.321,80.281 343.321,97.285 352.821,97.285 352.821,80.281 361.245,80.281 
+	361.245,97.285 369.751,97.285 369.751,80.281 378.255,80.281 378.255,97.285 "/>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="96.922,67.154 126.925,67.154 126.925,50.15 378.927,50.15 "/>
+<text transform="matrix(1 0 0 1 219.2971 121.3767)" fill="#231F20" font-family="'ArialMT'" font-size="8">00</text>
+<text transform="matrix(1 0 0 1 185.5647 121.3767)" fill="#231F20" font-family="'ArialMT'" font-size="8">02</text>
+<text transform="matrix(1 0 0 1 166.9065 121.3767)" fill="#231F20" font-family="'ArialMT'" font-size="8">03</text>
+<text transform="matrix(1 0 0 1 149.5706 121.3767)" fill="#231F20" font-family="'ArialMT'" font-size="8">04</text>
+<text transform="matrix(1 0 0 1 119.1682 121.3767)" fill="#231F20" font-family="'ArialMT'" font-size="8">05</text>
+<text transform="matrix(1 0 0 1 341.7268 121.3767)" fill="#231F20" font-family="'ArialMT'" font-size="8">30</text>
+<text transform="matrix(1 0 0 1 358.2854 121.3767)" fill="#231F20" font-family="'ArialMT'" font-size="8">2F</text>
+<text transform="matrix(1 0 0 1 306.842 121.3767)" fill="#231F20" font-family="'ArialMT'" font-size="8">32</text>
+<text transform="matrix(1 0 0 1 288.2209 121.3767)" fill="#231F20" font-family="'ArialMT'" font-size="8">33</text>
+<text transform="matrix(1 0 0 1 271.1252 121.3767)" fill="#231F20" font-family="'ArialMT'" font-size="8">34</text>
+<text transform="matrix(1 0 0 1 254.6995 121.3767)" fill="#231F20" font-family="'ArialMT'" font-size="8">35</text>
+<text transform="matrix(1 0 0 1 237.8792 121.3767)" fill="#231F20" font-family="'ArialMT'" font-size="8">36</text>
+<text transform="matrix(1 0 0 1 324.8948 121.3767)" fill="#231F20" font-family="'ArialMT'" font-size="8">31</text>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="96.303,110.331 142.326,110.331 145.161,127.339 
+	160.334,127.339 163.168,110.331 178.176,110.331 181.01,127.339 196.184,127.339 199.02,110.331 213.191,110.331 216.029,127.339 
+	231.201,127.339 234.035,110.331 248.214,110.331 251.053,127.339 265.734,127.339 268.57,110.331 "/>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="96.303,127.339 142.326,127.339 145.161,110.331 
+	160.334,110.331 163.168,127.339 178.176,127.339 181.01,110.331 196.184,110.331 199.02,127.339 213.191,127.339 216.029,110.331 
+	231.201,110.331 234.035,127.339 248.214,127.339 251.053,110.331 265.734,110.331 268.57,127.339 "/>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="268.303,110.331 282.326,110.331 285.162,127.339 
+	300.333,127.339 303.167,110.331 318.178,110.331 321.01,127.339 335.184,127.339 338.02,110.331 352.191,110.331 355.029,127.339 
+	369.198,127.339 372.032,110.331 379.214,110.331 "/>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="268.303,127.339 282.326,127.339 285.162,110.331 
+	300.333,110.331 303.167,127.339 318.178,127.339 321.01,110.331 335.184,110.331 338.02,127.339 352.191,127.339 355.029,110.331 
+	369.198,110.331 372.032,127.339 379.214,127.339 "/>
+<text transform="matrix(1 0 0 1 202.4788 121.3767)" font-family="'ArialMT'" font-size="8">01</text>
+<g>
+	<text transform="matrix(1 0 0 1 74.0237 69.406)" fill="#231F20" font-family="'ArialMT'" font-size="8">CEN</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 20.4539 242.9597)" fill="#231F20" font-family="'ArialMT'" font-size="8">Auto-reload preload</text>
+	<text transform="matrix(1 0 0 1 64.0496 252.5603)" fill="#231F20" font-family="'ArialMT'" font-size="8">register</text>
+</g>
+<text transform="matrix(1 0 0 1 53.0496 276.9998)" font-family="'ArialMT'" font-size="8">Write a new value in TIMx_ARR</text>
+<g>
+	<g>
+		<line fill="none" stroke="#231F20" stroke-width="0.5" x1="137.469" y1="267.579" x2="154.764" y2="249.921"/>
+		<polygon fill="#231F20" points="155.14,250.62 155.526,249.147 154.084,249.542 		"/>
+	</g>
+</g>
+<line fill="none" stroke="#000000" stroke-width="0.5" stroke-dasharray="2,2" x1="230.969" y1="37.116" x2="230.969" y2="228.082"/>
+</svg>

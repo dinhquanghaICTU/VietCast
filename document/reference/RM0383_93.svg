@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 13.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="403.938px" height="195.471px" viewBox="-24.78 0 403.938 195.471" enable-background="new -24.78 0 403.938 195.471"
+	 xml:space="preserve">
+<text transform="matrix(1 0 0 1 39.0198 58.2708)" font-family="'Helvetica'" font-size="7.5037">STM32 MCU</text>
+<rect x="273.249" y="184.642" width="12.161" height="0.521"/>
+<rect x="276.226" y="187.748" width="6.21" height="0.517"/>
+<rect x="274.802" y="186.194" width="9.444" height="0.521"/>
+<rect x="278.036" y="189.299" width="2.978" height="0.518"/>
+<rect x="190.45" y="45.952" width="0.517" height="9.056"/>
+<text transform="matrix(1 0 0 1 183.3743 63.8459)" font-family="'Helvetica'" font-size="6">S</text>
+<text transform="matrix(1 0 0 1 187.4539 63.8459)" font-family="'Helvetica'" font-size="6">T</text>
+<text transform="matrix(1 0 0 1 191.054 63.8459)" font-family="'Helvetica'" font-size="6">MPS2141STR</text>
+<text transform="matrix(1 0 0 1 183.3743 72.8459)" font-family="'Helvetica'" font-size="6">C</text>
+<text transform="matrix(1 0 0 1 187.7415 72.8459)" font-family="'Helvetica'" font-size="6">u</text>
+<text transform="matrix(1 0 0 1 191.2532 72.8459)" font-family="'Helvetica'" font-size="6">r</text>
+<text transform="matrix(1 0 0 1 193.1614 72.8459)" font-family="'Helvetica'" font-size="6">r</text>
+<text transform="matrix(1 0 0 1 195.2083 72.8459)" font-family="'Helvetica'" font-size="6">e</text>
+<text transform="matrix(1 0 0 1 198.5789 72.8459)" font-family="'Helvetica'" font-size="6">n</text>
+<text transform="matrix(1 0 0 1 202.0872 72.8459)" font-family="'Helvetica'" font-size="6">t</text>
+<text transform="matrix(1 0 0 1 203.7034 72.8459)" font-family="'Helvetica'" font-size="6">-</text>
+<text transform="matrix(1 0 0 1 205.7864 72.8459)" font-family="'Helvetica'" font-size="6">l</text>
+<text transform="matrix(1 0 0 1 207.1506 72.8459)" font-family="'Helvetica'" font-size="6">i</text>
+<text transform="matrix(1 0 0 1 208.4739 72.8459)" font-family="'Helvetica'" font-size="6">m</text>
+<text transform="matrix(1 0 0 1 213.5911 72.8459)" font-family="'Helvetica'" font-size="6">i</text>
+<text transform="matrix(1 0 0 1 214.9114 72.8459)" font-family="'Helvetica'" font-size="6">t</text>
+<text transform="matrix(1 0 0 1 216.5247 72.8459)" font-family="'Helvetica'" font-size="6">e</text>
+<text transform="matrix(1 0 0 1 220.0325 72.8459)" font-family="'Helvetica'" font-size="6">d</text>
+<text transform="matrix(1 0 0 1 223.4045 72.8459)" font-family="'Helvetica'" font-size="6"> </text>
+<text transform="matrix(1 0 0 1 183.3743 80.8811)" font-family="'Helvetica'" font-size="6">p</text>
+<text transform="matrix(1 0 0 1 186.5188 80.8811)" font-family="'Helvetica'" font-size="6">o</text>
+<text transform="matrix(1 0 0 1 189.8792 80.8811)" font-family="'Helvetica'" font-size="6">w</text>
+<text transform="matrix(1 0 0 1 194.1282 80.8811)" font-family="'Helvetica'" font-size="6">e</text>
+<text transform="matrix(1 0 0 1 197.4871 80.8811)" font-family="'Helvetica'" font-size="6">r</text>
+<text transform="matrix(1 0 0 1 199.5325 80.8811)" font-family="'Helvetica'" font-size="6"> </text>
+<text transform="matrix(1 0 0 1 201.2864 80.8811)" font-family="'Helvetica'" font-size="6">d</text>
+<text transform="matrix(1 0 0 1 204.6741 80.8811)" font-family="'Helvetica'" font-size="6">i</text>
+<text transform="matrix(1 0 0 1 205.9954 80.8811)" font-family="'Helvetica'" font-size="6">s</text>
+<text transform="matrix(1 0 0 1 209.0657 80.8811)" font-family="'Helvetica'" font-size="6">t</text>
+<text transform="matrix(1 0 0 1 210.6799 80.8811)" font-family="'Helvetica'" font-size="6">r</text>
+<text transform="matrix(1 0 0 1 212.8704 80.8811)" font-family="'Helvetica'" font-size="6">i</text>
+<text transform="matrix(1 0 0 1 214.1907 80.8811)" font-family="'Helvetica'" font-size="6">b</text>
+<text transform="matrix(1 0 0 1 217.4124 80.8811)" font-family="'Helvetica'" font-size="6">u</text>
+<text transform="matrix(1 0 0 1 220.7708 80.8811)" font-family="'Helvetica'" font-size="6">t</text>
+<text transform="matrix(1 0 0 1 222.5247 80.8811)" font-family="'Helvetica'" font-size="6">i</text>
+<text transform="matrix(1 0 0 1 223.845 80.8811)" font-family="'Helvetica'" font-size="6">o</text>
+<text transform="matrix(1 0 0 1 227.2034 80.8811)" font-family="'Helvetica'" font-size="6">n</text>
+<text transform="matrix(1 0 0 1 230.7161 80.8811)" font-family="'Helvetica'" font-size="6"> </text>
+<text transform="matrix(1 0 0 1 183.3743 89.7209)" font-family="'Helvetica'" font-size="6">s</text>
+<text transform="matrix(1 0 0 1 186.4583 89.7209)" font-family="'Helvetica'" font-size="6">w</text>
+<text transform="matrix(1 0 0 1 190.845 89.7209)" font-family="'Helvetica'" font-size="6">i</text>
+<text transform="matrix(1 0 0 1 192.1643 89.7209)" font-family="'Helvetica'" font-size="6">tc</text>
+<text transform="matrix(1 0 0 1 196.9993 89.7209)" font-family="'Helvetica'" font-size="6">h</text>
+<text transform="matrix(1 0 0 1 201.3743 86.3459)" font-family="'Helvetica'" font-size="4.2694">(</text>
+<text transform="matrix(1 0 0 1 202.7952 86.3459)" font-family="'Helvetica'" font-size="4.2694">2</text>
+<text transform="matrix(1 0 0 1 205.2532 86.3459)" font-family="'Helvetica'" font-size="4.2694">)</text>
+<text transform="matrix(1 0 0 1 200.1497 47.1155)" font-family="'Helvetica'" font-size="6.4688">V</text>
+<text transform="matrix(1 0 0 1 204.4202 48.7971)" font-family="'Helvetica'" font-size="5.175">D</text>
+<text transform="matrix(1 0 0 1 208.1702 48.7971)" font-family="'Helvetica'" font-size="5.175">D</text>
+<text transform="matrix(1 0 0 1 276.095 111.803)" font-family="'Helvetica'" font-size="5.3044">V</text>
+<text transform="matrix(1 0 0 1 279.7122 111.803)" font-family="'Helvetica'" font-size="5.3044">B</text>
+<text transform="matrix(1 0 0 1 283.2083 111.803)" font-family="'Helvetica'" font-size="5.3044">U</text>
+<text transform="matrix(1 0 0 1 287.0833 111.803)" font-family="'Helvetica'" font-size="5.3044">S</text>
+<text transform="matrix(1 0 0 1 285.1497 142.3352)" font-family="'Helvetica'" font-size="5.3044">DP</text>
+<text transform="matrix(1 0 0 1 281.6575 172.9963)" font-family="'Helvetica'" font-size="5.3044">V</text>
+<text transform="matrix(1 0 0 1 285.2786 174.2913)" font-family="'Helvetica'" font-size="4.2694">SS</text>
+<text transform="matrix(1 0 0 1 110.4695 117.0452)" font-family="'Helvetica'" font-size="7.5">P</text>
+<text transform="matrix(1 0 0 1 114.6829 117.0452)" font-family="'Helvetica'" font-size="7.5">A</text>
+<text transform="matrix(1 0 0 1 119.6248 117.0452)" font-family="'Helvetica'" font-size="7.5">9</text>
+<text transform="matrix(1 0 0 1 106.2698 147.5784)" font-family="'Helvetica'" font-size="7.5">P</text>
+<text transform="matrix(1 0 0 1 110.4832 147.5784)" font-family="'Helvetica'" font-size="7.5">A</text>
+<text transform="matrix(1 0 0 1 115.4246 147.5784)" font-family="'Helvetica'" font-size="7.5">1</text>
+<text transform="matrix(1 0 0 1 119.6248 147.5784)" font-family="'Helvetica'" font-size="7.5">2</text>
+<text transform="matrix(1 0 0 1 106.2698 132.3118)" font-family="'Helvetica'" font-size="7.5">P</text>
+<text transform="matrix(1 0 0 1 110.4832 132.3118)" font-family="'Helvetica'" font-size="7.5">A</text>
+<text transform="matrix(1 0 0 1 115.4246 132.3118)" font-family="'Helvetica'" font-size="7.5">1</text>
+<text transform="matrix(1 0 0 1 119.6248 132.3118)" font-family="'Helvetica'" font-size="7.5">1</text>
+<polyline points="130.291,116.203 130.291,118.143 129.514,117.755 127.314,116.591 126.409,116.203 127.314,115.685 
+	129.514,114.392 130.291,113.875 130.291,114.909 130.031,115.297 127.832,116.591 127.314,115.685 127.832,115.685 130.031,116.85 
+	129.514,117.755 129.255,117.367 129.255,116.203 "/>
+<rect x="129.255" y="114.909" width="1.036" height="1.294"/>
+<polyline points="129.772,116.203 129.772,117.367 127.573,116.203 129.772,114.909 "/>
+<polyline points="290.974,116.203 290.974,114.003 291.749,114.521 293.82,115.814 294.467,116.332 293.82,116.72 291.749,117.884 
+	290.974,118.272 290.974,117.367 291.232,116.979 293.303,115.814 293.82,116.72 293.303,116.72 291.232,115.427 291.749,114.521 
+	292.009,114.909 292.009,116.203 "/>
+<rect x="290.974" y="116.203" width="1.034" height="1.164"/>
+<polyline points="291.491,116.203 291.491,114.909 293.561,116.203 291.491,117.367 "/>
+<rect x="130.291" y="115.944" width="160.555" height="0.521"/>
+<text transform="matrix(0 -1 1 0 304.2981 185.1497)" font-family="'Helvetica'" font-size="7.5">U</text>
+<text transform="matrix(0 -1 1 0 304.2981 179.7649)" font-family="'Helvetica'" font-size="7.5">S</text>
+<text transform="matrix(0 -1 1 0 304.2981 174.6643)" font-family="'Helvetica'" font-size="7.5">B</text>
+<text transform="matrix(0 -1 1 0 304.2981 169.6926)" font-family="'Helvetica'" font-size="7.5"> </text>
+<text transform="matrix(0 -1 1 0 304.2981 170.011)" font-family="'Helvetica'" font-size="7.5">m</text>
+<text transform="matrix(0 -1 1 0 304.2981 163.8225)" font-family="'Helvetica'" font-size="7.5">i</text>
+<text transform="matrix(0 -1 1 0 304.2981 162.1506)" font-family="'Helvetica'" font-size="7.5">c</text>
+<text transform="matrix(0 -1 1 0 304.2981 158.3713)" font-family="'Helvetica'" font-size="7.5">r</text>
+<text transform="matrix(0 -1 1 0 304.2981 156.0842)" font-family="'Helvetica'" font-size="7.5">o</text>
+<text transform="matrix(0 -1 1 0 304.2981 151.8459)" font-family="'Helvetica'" font-size="7.5">-</text>
+<text transform="matrix(0 -1 1 0 304.2981 149.304)" font-family="'Helvetica'" font-size="7.5">AB</text>
+<text transform="matrix(0 -1 1 0 304.2981 139.3137)" font-family="'Helvetica'" font-size="7.5"> </text>
+<text transform="matrix(0 -1 1 0 304.2971 138.0959)" font-family="'Helvetica'" font-size="7.5">c</text>
+<text transform="matrix(0 -1 1 0 304.2971 134.3518)" font-family="'Helvetica'" font-size="7.5">o</text>
+<text transform="matrix(0 -1 1 0 304.2971 130.303)" font-family="'Helvetica'" font-size="7.5">nnect</text>
+<text transform="matrix(0 -1 1 0 304.2971 111.8831)" font-family="'Helvetica'" font-size="7.5">o</text>
+<text transform="matrix(0 -1 1 0 304.2971 107.8323)" font-family="'Helvetica'" font-size="7.5">r</text>
+<polyline points="130.291,131.469 130.291,133.41 129.514,133.021 127.314,131.857 126.279,131.469 127.314,130.952 
+	129.514,129.787 130.291,129.399 130.291,130.304 130.031,130.692 127.832,131.857 127.314,130.952 127.832,130.952 
+	130.031,132.115 129.514,133.021 129.255,132.633 129.255,131.469 "/>
+<rect x="129.255" y="130.304" width="1.036" height="1.165"/>
+<polyline points="129.772,131.469 129.772,132.633 127.573,131.469 129.772,130.304 "/>
+<polyline points="290.974,131.469 290.974,129.529 291.749,129.917 293.82,131.081 294.467,131.599 293.82,131.986 291.749,133.151 
+	290.974,133.539 290.974,132.633 291.232,132.245 293.303,131.081 293.82,131.986 293.303,131.986 291.232,130.822 291.749,129.917 
+	292.009,130.304 292.009,131.469 "/>
+<rect x="290.974" y="131.469" width="1.034" height="1.164"/>
+<polyline points="291.491,131.469 291.491,130.304 293.561,131.469 291.491,132.633 "/>
+<rect x="130.291" y="131.209" width="160.555" height="0.519"/>
+<polyline points="130.291,146.735 130.291,148.935 129.514,148.417 127.314,147.124 126.538,146.606 127.314,146.218 
+	129.514,145.053 130.291,144.666 130.291,145.571 130.031,145.959 127.832,147.124 127.314,146.218 127.832,146.218 
+	130.031,147.511 129.514,148.417 129.255,148.029 129.255,146.735 "/>
+<rect x="129.255" y="145.571" width="1.036" height="1.165"/>
+<polyline points="129.772,146.735 129.772,148.029 127.573,146.735 129.772,145.571 "/>
+<polyline points="290.974,146.735 290.974,144.794 291.749,145.182 293.82,146.347 294.597,146.735 293.82,147.252 291.749,148.546 
+	290.974,149.063 290.974,148.029 291.232,147.641 293.303,146.347 293.82,147.252 293.303,147.252 291.232,146.088 291.749,145.182 
+	292.009,145.571 292.009,146.735 "/>
+<rect x="290.974" y="146.735" width="1.034" height="1.293"/>
+<polyline points="291.491,146.735 291.491,145.571 293.561,146.735 291.491,148.029 "/>
+<rect x="130.291" y="146.476" width="160.555" height="0.521"/>
+<text transform="matrix(1 0 0 1 285.2786 127.0686)" font-family="'Helvetica'" font-size="5.3044">DM</text>
+<rect x="184.628" y="45.693" width="12.161" height="0.521"/>
+<polyline points="174.795,64.194 174.795,62.253 175.571,62.642 177.642,63.806 178.417,64.194 177.642,64.711 175.571,66.005 
+	174.795,66.522 174.795,65.488 175.054,65.1 177.123,63.806 177.642,64.711 177.123,64.711 175.054,63.547 175.571,62.642 
+	175.83,63.03 175.83,64.194 "/>
+<rect x="174.795" y="64.194" width="1.035" height="1.294"/>
+<polyline points="175.312,64.194 175.312,63.03 177.383,64.194 175.312,65.488 "/>
+<rect x="126.538" y="63.935" width="48.257" height="0.521"/>
+<polyline points="130.291,85.67 130.291,87.61 129.514,87.223 127.314,86.058 126.409,85.67 127.314,85.153 129.514,83.859 
+	130.291,83.341 130.291,84.376 130.031,84.765 127.832,86.058 127.314,85.153 127.832,85.153 130.031,86.317 129.514,87.223 
+	129.255,86.834 129.255,85.67 "/>
+<rect x="129.255" y="84.376" width="1.036" height="1.294"/>
+<polyline points="129.772,85.67 129.772,86.834 127.573,85.67 129.772,84.376 "/>
+<rect x="130.291" y="85.411" width="48.255" height="0.517"/>
+<polyline points="260.312,76.485 260.312,74.285 261.089,74.803 263.288,76.096 264.063,76.614 263.288,77.002 261.089,78.167 
+	260.312,78.554 260.312,77.649 260.571,77.26 262.77,76.096 263.288,77.002 262.77,77.002 260.571,75.708 261.089,74.803 
+	261.347,75.191 261.347,76.485 "/>
+<rect x="260.312" y="76.485" width="1.035" height="1.164"/>
+<polyline points="260.829,76.485 260.829,75.191 263.029,76.485 260.829,77.649 "/>
+<rect x="236.507" y="76.225" width="23.806" height="0.521"/>
+<polyline points="264.063,112.451 266.004,112.451 265.616,113.227 264.451,115.427 264.063,116.461 263.546,115.427 
+	262.382,113.227 261.994,112.451 262.899,112.451 263.288,112.709 264.451,114.909 263.546,115.427 263.546,114.909 
+	264.711,112.709 265.616,113.227 265.229,113.485 264.063,113.485 "/>
+<rect x="262.899" y="112.451" width="1.164" height="1.028"/>
+<polyline points="264.063,112.968 265.229,112.968 264.063,115.167 262.899,112.968 "/>
+<rect x="263.806" y="76.485" width="0.521" height="35.973"/>
+<text transform="matrix(1 0 0 1 86.8748 86.5139)" font-family="'Helvetica'" font-size="7.5">G</text>
+<text transform="matrix(1 0 0 1 92.9041 86.5139)" font-family="'Helvetica'" font-size="7.5">P</text>
+<text transform="matrix(1 0 0 1 97.8479 86.5139)" font-family="'Helvetica'" font-size="7.5">I</text>
+<text transform="matrix(1 0 0 1 100.0374 86.5139)" font-family="'Helvetica'" font-size="7.5">O</text>
+<text transform="matrix(1 0 0 1 105.887 86.5139)" font-family="'Helvetica'" font-size="7.5">+</text>
+<text transform="matrix(1 0 0 1 110.4617 86.5139)" font-family="'Helvetica'" font-size="7.5">I</text>
+<text transform="matrix(1 0 0 1 112.4788 86.5139)" font-family="'Helvetica'" font-size="7.5">R</text>
+<text transform="matrix(1 0 0 1 117.9617 86.5139)" font-family="'Helvetica'" font-size="7.5">Q</text>
+<text transform="matrix(1 0 0 1 104.8069 66.8479)" font-family="'Helvetica'" font-size="7.5">G</text>
+<text transform="matrix(1 0 0 1 110.657 66.8479)" font-family="'Helvetica'" font-size="7.5">P</text>
+<text transform="matrix(1 0 0 1 115.7708 66.8479)" font-family="'Helvetica'" font-size="7.5">I</text>
+<text transform="matrix(1 0 0 1 117.9617 66.8479)" font-family="'Helvetica'" font-size="7.5">O</text>
+<text transform="matrix(1 0 0 1 163.1497 59.9231)" font-family="'Helvetica'" font-size="5.3044">E</text>
+<text transform="matrix(1 0 0 1 166.7664 59.9231)" font-family="'Helvetica'" font-size="5.3044">N</text>
+<text transform="matrix(1 0 0 1 144.908 81.2698)" font-family="'Helvetica'" font-size="5.3044">O</text>
+<text transform="matrix(1 0 0 1 149.1736 81.2698)" font-family="'Helvetica'" font-size="5.3044">v</text>
+<text transform="matrix(1 0 0 1 151.6331 81.2698)" font-family="'Helvetica'" font-size="5.3044">e</text>
+<text transform="matrix(1 0 0 1 154.7371 81.2698)" font-family="'Helvetica'" font-size="5.3044">r</text>
+<text transform="matrix(1 0 0 1 156.4246 81.2698)" font-family="'Helvetica'" font-size="5.3044">c</text>
+<text transform="matrix(1 0 0 1 159.1375 81.2698)" font-family="'Helvetica'" font-size="5.3044">u</text>
+<text transform="matrix(1 0 0 1 162.1155 81.2698)" font-family="'Helvetica'" font-size="5.3044">rren</text>
+<text transform="matrix(1 0 0 1 171.6746 81.2698)" font-family="'Helvetica'" font-size="5.3044">t</text>
+<text transform="matrix(1 0 0 1 239.6116 72.343)" font-family="'Helvetica'" font-size="5.3044">5 </text>
+<text transform="matrix(1 0 0 1 244.0872 72.343)" font-family="'Helvetica'" font-size="5.3044">V</text>
+<text transform="matrix(1 0 0 1 247.7063 72.343)" font-family="'Helvetica'" font-size="5.3044"> </text>
+<text transform="matrix(1 0 0 1 249.1321 72.343)" font-family="'Helvetica'" font-size="5.3044">P</text>
+<text transform="matrix(1 0 0 1 252.7493 72.343)" font-family="'Helvetica'" font-size="5.3044">w</text>
+<text transform="matrix(1 0 0 1 256.6282 72.343)" font-family="'Helvetica'" font-size="5.3044">r</text>
+<rect x="111.014" y="12.314" width="0.517" height="9.188"/>
+<text transform="matrix(1 0 0 1 181.5208 19.9709)" font-family="'Helvetica'" font-size="6.4688">5 </text>
+<text transform="matrix(1 0 0 1 186.9539 19.9709)" font-family="'Helvetica'" font-size="6.4688">V</text>
+<text transform="matrix(1 0 0 1 191.2288 19.9709)" font-family="'Helvetica'" font-size="6.4688"> </text>
+<text transform="matrix(1 0 0 1 193.0364 19.9709)" font-family="'Helvetica'" font-size="6.4688">to</text>
+<text transform="matrix(1 0 0 1 198.4666 19.9709)" font-family="'Helvetica'" font-size="6.4688"> </text>
+<text transform="matrix(1 0 0 1 200.1497 19.9709)" font-family="'Helvetica'" font-size="6.4688">V</text>
+<text transform="matrix(1 0 0 1 203.6243 21.5959)" font-family="'Helvetica'" font-size="5.175">D</text>
+<text transform="matrix(1 0 0 1 207.3782 21.5959)" font-family="'Helvetica'" font-size="5.175">D</text>
+<text transform="matrix(1 0 0 1 181.5208 28.9709)" font-family="'Helvetica'" font-size="6">v</text>
+<text transform="matrix(1 0 0 1 184.033 28.9709)" font-family="'Helvetica'" font-size="6">o</text>
+<text transform="matrix(1 0 0 1 187.3958 28.9709)" font-family="'Helvetica'" font-size="6">l</text>
+<text transform="matrix(1 0 0 1 188.8518 28.9709)" font-family="'Helvetica'" font-size="6">t</text>
+<text transform="matrix(1 0 0 1 190.4661 28.9709)" font-family="'Helvetica'" font-size="6">ag</text>
+<text transform="matrix(1 0 0 1 197.1985 28.9709)" font-family="'Helvetica'" font-size="6">e</text>
+<text transform="matrix(1 0 0 1 200.7083 28.9709)" font-family="'Helvetica'" font-size="6"> </text>
+<text transform="matrix(1 0 0 1 202.3206 28.9709)" font-family="'Helvetica'" font-size="6">regu</text>
+<text transform="matrix(1 0 0 1 214.4485 28.9709)" font-family="'Helvetica'" font-size="6">l</text>
+<text transform="matrix(1 0 0 1 215.9075 28.9709)" font-family="'Helvetica'" font-size="6">a</text>
+<text transform="matrix(1 0 0 1 219.2708 28.9709)" font-family="'Helvetica'" font-size="6">t</text>
+<text transform="matrix(1 0 0 1 220.887 28.9709)" font-family="'Helvetica'" font-size="6">o</text>
+<text transform="matrix(1 0 0 1 224.2502 28.9709)" font-family="'Helvetica'" font-size="6">r</text>
+<text transform="matrix(1 0 0 1 105.9788 8.7209)" font-family="'Helvetica'" font-size="6.4688">V</text>
+<text transform="matrix(1 0 0 1 110.2498 10.2727)" font-family="'Helvetica'" font-size="5.175">D</text>
+<text transform="matrix(1 0 0 1 114.0027 10.2727)" font-family="'Helvetica'" font-size="5.175">D</text>
+<rect x="105.191" y="12.056" width="12.162" height="0.517"/>
+<rect x="111.272" y="21.241" width="67.273" height="0.519"/>
+<rect x="111.014" y="21.5" width="0.517" height="24.452"/>
+<polyline points="240.259,21.5 240.259,23.441 239.482,23.053 237.413,21.888 236.636,21.5 237.413,20.983 239.482,19.688 
+	240.259,19.171 240.259,20.207 239.999,20.595 237.931,21.888 237.413,20.983 237.931,20.983 239.999,22.147 239.482,23.053 
+	239.224,22.665 239.224,21.5 "/>
+<rect x="239.224" y="20.207" width="1.034" height="1.294"/>
+<polyline points="239.741,21.5 239.741,22.665 237.671,21.5 239.741,20.207 "/>
+<polyline points="130.291,162.001 130.291,164.201 129.514,163.683 127.314,162.39 126.538,161.873 127.314,161.484 
+	129.514,160.319 130.291,159.931 130.291,160.837 130.031,161.225 127.832,162.39 127.314,161.484 127.832,161.484 130.031,162.778 
+	129.514,163.683 129.255,163.295 129.255,162.001 "/>
+<rect x="129.255" y="160.837" width="1.036" height="1.164"/>
+<polyline points="129.772,162.001 129.772,163.295 127.573,162.001 129.772,160.837 "/>
+<rect x="130.291" y="161.743" width="164.307" height="0.518"/>
+<text transform="matrix(1 0 0 1 285.6663 157.6018)" font-family="'Helvetica'" font-size="5.3044">I</text>
+<text transform="matrix(1 0 0 1 287.2161 157.6018)" font-family="'Helvetica'" font-size="5.3044">D</text>
+<text transform="matrix(1 0 0 1 106.2698 162.8459)" font-family="'Helvetica'" font-size="7.5">P</text>
+<text transform="matrix(1 0 0 1 110.4832 162.8459)" font-family="'Helvetica'" font-size="7.5">A</text>
+<text transform="matrix(1 0 0 1 115.4246 162.8459)" font-family="'Helvetica'" font-size="7.5">1</text>
+<text transform="matrix(1 0 0 1 119.6248 162.8459)" font-family="'Helvetica'" font-size="7.5">0</text>
+<rect x="16.311" y="148.288" width="0.259" height="0.518"/>
+<rect x="16.569" y="148.288" width="9.314" height="0.518"/>
+<rect x="16.311" y="157.474" width="0.259" height="0.517"/>
+<rect x="16.569" y="157.474" width="9.314" height="0.517"/>
+<rect x="19.545" y="151.393" width="3.364" height="0.521"/>
+<rect x="22.391" y="151.651" width="0.521" height="3.364"/>
+<rect x="19.286" y="154.498" width="3.358" height="0.518"/>
+<rect x="19.286" y="151.393" width="0.519" height="3.364"/>
+<rect x="20.839" y="148.546" width="0.519" height="0.259"/>
+<rect x="20.839" y="157.474" width="0.519" height="0.258"/>
+<text transform="matrix(1 0 0 1 37.1248 142.2083)" font-family="'Helvetica'" font-size="7.5">O</text>
+<text transform="matrix(1 0 0 1 42.9749 142.2083)" font-family="'Helvetica'" font-size="7.5">S</text>
+<text transform="matrix(1 0 0 1 48.0901 142.2083)" font-family="'Helvetica'" font-size="7.5">C</text>
+<text transform="matrix(1 0 0 1 53.5706 142.2083)" font-family="'Helvetica'" font-size="7.5">_</text>
+<text transform="matrix(1 0 0 1 57.7708 142.2083)" font-family="'Helvetica'" font-size="7.5">I</text>
+<text transform="matrix(1 0 0 1 59.7903 142.2083)" font-family="'Helvetica'" font-size="7.5">N</text>
+<text transform="matrix(1 0 0 1 37.1248 168.4709)" font-family="'Helvetica'" font-size="7.5">O</text>
+<text transform="matrix(1 0 0 1 42.9749 168.4709)" font-family="'Helvetica'" font-size="7.5">S</text>
+<text transform="matrix(1 0 0 1 48.0901 168.4709)" font-family="'Helvetica'" font-size="7.5">C</text>
+<text transform="matrix(1 0 0 1 53.5706 168.4709)" font-family="'Helvetica'" font-size="7.5">_</text>
+<text transform="matrix(1 0 0 1 57.7708 168.4709)" font-family="'Helvetica'" font-size="7.5">O</text>
+<text transform="matrix(1 0 0 1 63.6204 168.4709)" font-family="'Helvetica'" font-size="7.5">U</text>
+<text transform="matrix(1 0 0 1 69.1038 168.4709)" font-family="'Helvetica'" font-size="7.5">T</text>
+<text transform="matrix(1 0 0 1 345.3694 193.7209)" font-family="'Helvetica'" font-size="6">MS19904V4</text>
+<rect x="33.751" y="45.846" fill="none" stroke="#000000" stroke-width="1.75" width="93.375" height="138.375"/>
+<rect x="177.751" y="6.471" fill="none" stroke="#000000" stroke-width="1.75" width="58.5" height="30.375"/>
+<rect x="178.876" y="54.846" fill="none" stroke="#000000" stroke-width="1.75" width="57.375" height="40.5"/>
+<rect x="294.751" y="102.096" fill="none" stroke="#000000" stroke-width="1.75" width="16.876" height="85.5"/>
+<polyline fill="none" stroke="#000000" stroke-width="0.75" points="279.071,184.901 279.071,177.526 294.597,177.526 "/>
+<polyline fill="none" stroke="#000000" stroke-width="0.75" points="264.063,115.167 264.063,21.5 237.671,21.5 "/>
+<polyline fill="none" stroke="#000000" stroke-width="0.75" points="33.751,139.749 21.097,139.749 21.097,148.546 "/>
+<polyline fill="none" stroke="#000000" stroke-width="0.75" points="33.751,167.177 21.097,167.177 21.097,157.732 "/>
+<rect x="0.001" y="0.846" fill="none" width="354.376" height="194.625"/>
+</svg>

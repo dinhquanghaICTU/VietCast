@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 13.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="403.938px" height="206.18px" viewBox="0 0 403.938 206.18" enable-background="new 0 0 403.938 206.18"
+	 xml:space="preserve">
+<g>
+	<text transform="matrix(1 0 0 1 47.2595 35.7131)" fill="#010101" font-family="'Helvetica'" font-size="8.6293">STM32 MCU</text>
+	<rect x="314.397" y="179.494" fill="#010101" width="14.06" height="0.596"/>
+	<rect x="317.895" y="182.992" fill="#010101" width="6.99" height="0.594"/>
+	<rect x="316.184" y="181.281" fill="#010101" width="10.859" height="0.596"/>
+	<rect x="319.903" y="184.777" fill="#010101" width="3.421" height="0.598"/>
+	<text transform="matrix(1 0 0 1 317.7444 95.7288)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">V</text>
+	<text transform="matrix(1 0 0 1 321.9045 95.7288)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">B</text>
+	<text transform="matrix(1 0 0 1 325.9983 95.7288)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">US</text>
+	<text transform="matrix(1 0 0 1 328.0823 130.842)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">D</text>
+	<text transform="matrix(1 0 0 1 332.5491 128.387)" fill="#010101" font-family="'Helvetica'" font-size="4.9098">+</text>
+	<text transform="matrix(1 0 0 1 324.0647 166.0295)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">V</text>
+	<text transform="matrix(1 0 0 1 328.2327 167.5139)" fill="#010101" font-family="'Helvetica'" font-size="4.9098">S</text>
+	<text transform="matrix(1 0 0 1 331.5745 167.5139)" fill="#010101" font-family="'Helvetica'" font-size="4.9098">S</text>
+	<text transform="matrix(1 0 0 1 153.8606 78.0999)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">P</text>
+	<text transform="matrix(1 0 0 1 157.2864 78.0999)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">A</text>
+	<text transform="matrix(1 0 0 1 161.3801 78.0999)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">8</text>
+	<text transform="matrix(1 0 0 1 153.8606 130.842)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">P</text>
+	<text transform="matrix(1 0 0 1 157.2864 130.842)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">A</text>
+	<text transform="matrix(1 0 0 1 161.3801 130.842)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">1</text>
+	<text transform="matrix(1 0 0 1 164.8762 130.842)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">2</text>
+	<text transform="matrix(1 0 0 1 153.8606 111.8723)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">P</text>
+	<text transform="matrix(1 0 0 1 157.2864 111.8723)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">A</text>
+	<text transform="matrix(1 0 0 1 161.3801 111.8723)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">1</text>
+	<text transform="matrix(1 0 0 1 164.8762 111.8723)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">1</text>
+	<polyline fill="#010101" points="149.92,100.715 149.92,103.244 148.953,102.65 146.572,101.234 145.605,100.715 146.572,100.121 
+		148.953,98.707 149.92,98.113 149.92,99.303 149.622,99.822 147.243,101.234 146.572,100.121 147.243,100.121 149.622,101.533 
+		148.953,102.65 148.655,102.127 148.655,100.715 	"/>
+	<rect x="148.655" y="99.303" fill="#010101" width="1.269" height="1.412"/>
+	<polyline fill="#010101" points="149.324,100.715 149.324,102.127 146.944,100.715 149.324,99.303 	"/>
+	<polyline fill="#010101" points="334.704,100.715 334.704,98.26 335.599,98.781 338.054,100.197 339.096,100.715 338.054,101.311 
+		335.599,102.725 334.704,103.244 334.704,102.127 335.005,101.605 337.458,100.197 338.054,101.311 337.458,101.311 
+		335.005,99.896 335.599,98.781 335.971,99.303 335.971,100.715 	"/>
+	<rect x="334.704" y="100.715" fill="#010101" width="1.27" height="1.414"/>
+	<polyline fill="#010101" points="335.303,100.715 335.303,99.303 337.756,100.715 335.303,102.127 	"/>
+	<rect x="149.995" y="100.418" fill="#010101" width="184.708" height="0.594"/>
+	<text transform="matrix(0 -1 1 0 350.0305 177.6331)" fill="#010101" font-family="'Helvetica'" font-size="7.439">USB</text>
+	<text transform="matrix(0 -1 1 0 350.0305 162.4065)" fill="#010101" font-family="'Helvetica'" font-size="7.439"> </text>
+	<text transform="matrix(0 -1 1 0 350.0305 160.301)" fill="#010101" font-family="'Helvetica-Bold'" font-size="7.439">mic</text>
+	<text transform="matrix(0 -1 1 0 350.0305 147.5022)" fill="#010101" font-family="'Helvetica-Bold'" font-size="7.439">r</text>
+	<text transform="matrix(0 -1 1 0 350.0305 144.7444)" fill="#010101" font-family="'Helvetica-Bold'" font-size="7.439">o</text>
+	<text transform="matrix(0 -1 1 0 350.0305 140.2092)" fill="#010101" font-family="'Helvetica-Bold'" font-size="7.439">-</text>
+	<text transform="matrix(0 -1 1 0 350.0305 137.676)" fill="#010101" font-family="'Helvetica-Bold'" font-size="7.439">AB</text>
+	<text transform="matrix(0 -1 1 0 350.0305 126.9514)" fill="#010101" font-family="'Helvetica-Bold'" font-size="7.439"> </text>
+	<text transform="matrix(0 -1 1 0 350.0305 124.8909)" fill="#010101" font-family="'Helvetica'" font-size="7.439">c</text>
+	<text transform="matrix(0 -1 1 0 350.0305 121.2053)" fill="#010101" font-family="'Helvetica'" font-size="7.439">o</text>
+	<text transform="matrix(0 -1 1 0 350.0305 117.0374)" fill="#010101" font-family="'Helvetica'" font-size="7.439">n</text>
+	<text transform="matrix(0 -1 1 0 350.0305 112.9319)" fill="#010101" font-family="'Helvetica'" font-size="7.439">n</text>
+	<text transform="matrix(0 -1 1 0 350.0305 108.7659)" fill="#010101" font-family="'Helvetica'" font-size="7.439">e</text>
+	<text transform="matrix(0 -1 1 0 350.0305 104.6584)" fill="#010101" font-family="'Helvetica'" font-size="7.439">c</text>
+	<text transform="matrix(0 -1 1 0 350.0305 100.9397)" fill="#010101" font-family="'Helvetica'" font-size="7.439">t</text>
+	<text transform="matrix(0 -1 1 0 350.0305 98.8635)" fill="#010101" font-family="'Helvetica'" font-size="7.439">o</text>
+	<text transform="matrix(0 -1 1 0 350.0305 94.7073)" fill="#010101" font-family="'Helvetica'" font-size="7.439">r</text>
+	<polyline fill="#010101" points="135.859,118.271 135.859,120.801 134.893,120.203 132.513,118.793 131.545,118.271 
+		132.588,117.676 134.968,116.336 135.859,115.816 135.859,116.934 135.563,117.451 133.182,118.793 132.588,117.676 
+		133.182,117.676 135.563,119.09 134.893,120.203 134.596,119.686 134.596,118.271 	"/>
+	<rect x="134.596" y="116.934" fill="#010101" width="1.264" height="1.338"/>
+	<polyline fill="#010101" points="135.264,118.271 135.264,119.686 132.885,118.271 135.264,116.934 	"/>
+	<polyline fill="#010101" points="334.704,118.271 334.704,115.891 335.599,116.412 338.054,117.75 339.096,118.271 
+		338.054,118.867 335.599,120.281 334.704,120.801 334.704,119.686 335.005,119.164 337.458,117.75 338.054,118.867 
+		337.458,118.867 335.005,117.527 335.599,116.412 335.971,116.934 335.971,118.271 	"/>
+	<rect x="334.704" y="118.271" fill="#010101" width="1.27" height="1.414"/>
+	<polyline fill="#010101" points="335.303,118.271 335.303,116.934 337.756,118.271 335.303,119.686 	"/>
+	<rect x="135.935" y="117.973" fill="#010101" width="198.771" height="0.6"/>
+	<polyline fill="#010101" points="135.859,135.902 135.859,138.432 134.893,137.838 132.513,136.422 131.545,135.902 
+		132.513,135.309 134.893,133.893 135.859,133.299 135.859,134.49 135.563,135.01 133.182,136.422 132.513,135.309 133.182,135.309 
+		135.563,136.721 134.893,137.838 134.596,137.314 134.596,135.902 	"/>
+	<rect x="134.596" y="134.49" fill="#010101" width="1.264" height="1.412"/>
+	<polyline fill="#010101" points="135.264,135.902 135.264,137.314 132.885,135.902 135.264,134.49 	"/>
+	<polyline fill="#010101" points="334.704,135.902 334.704,133.447 335.599,133.969 338.054,135.381 339.096,135.902 
+		338.054,136.498 335.599,137.91 334.704,138.432 334.704,137.314 335.005,136.793 337.458,135.381 338.054,136.498 
+		337.458,136.498 335.005,135.082 335.599,133.969 335.971,134.49 335.971,135.902 	"/>
+	<rect x="334.704" y="135.902" fill="#010101" width="1.27" height="1.414"/>
+	<polyline fill="#010101" points="335.303,135.902 335.303,134.49 337.756,135.902 335.303,137.314 	"/>
+	<rect x="135.935" y="135.604" fill="#010101" width="198.771" height="0.6"/>
+	<text transform="matrix(1 0 0 1 328.2327 113.2854)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">D</text>
+	<text transform="matrix(1 0 0 1 332.6936 110.8303)" fill="#010101" font-family="'Helvetica'" font-size="4.9098">-</text>
+	<text transform="matrix(1 0 0 1 328.6038 148.3987)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">ID</text>
+	<rect x="100.004" y="100.418" fill="#010101" width="31.914" height="0.594"/>
+	<rect x="131.322" y="100.715" fill="#010101" width="0.599" height="53.043"/>
+	<rect x="99.706" y="153.16" fill="#010101" width="31.916" height="0.596"/>
+	<rect x="99.706" y="100.418" fill="#010101" width="0.598" height="53.041"/>
+	<rect x="47.261" y="100.418" fill="#010101" width="31.914" height="0.594"/>
+	<rect x="78.58" y="100.715" fill="#010101" width="0.595" height="53.043"/>
+	<rect x="46.965" y="153.16" fill="#010101" width="31.912" height="0.596"/>
+	<rect x="46.965" y="100.418" fill="#010101" width="0.595" height="53.041"/>
+	<polyline fill="#010101" points="83.191,114.773 83.191,117.23 82.299,116.711 79.845,115.295 78.803,114.773 79.845,114.18 
+		82.299,112.766 83.191,112.246 83.191,113.361 82.894,113.883 80.439,115.295 79.845,114.18 80.439,114.18 82.894,115.594 
+		82.299,116.711 81.928,116.189 81.928,114.773 	"/>
+	<rect x="81.928" y="113.361" fill="#010101" width="1.264" height="1.412"/>
+	<polyline fill="#010101" points="82.596,114.773 82.596,116.189 80.142,114.773 82.596,113.361 	"/>
+	<rect x="83.191" y="114.477" fill="#010101" width="16.813" height="0.602"/>
+	<polyline fill="#010101" points="190.611,83.158 190.611,80.703 191.504,81.227 193.96,82.638 195,83.158 193.96,83.756 
+		191.504,85.168 190.611,85.688 190.611,84.572 190.91,84.053 193.364,82.638 193.96,83.756 193.364,83.756 190.91,82.34 
+		191.504,81.227 191.877,81.746 191.877,83.158 	"/>
+	<rect x="190.611" y="83.158" fill="#010101" width="1.271" height="1.414"/>
+	<polyline fill="#010101" points="191.209,83.158 191.209,81.746 193.662,83.158 191.209,84.572 	"/>
+	<text transform="matrix(1 0 0 1 50.7546 148.3987)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">TI</text>
+	<text transform="matrix(1 0 0 1 56.2561 148.3987)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">M</text>
+	<text transform="matrix(1 0 0 1 61.3928 148.3987)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">2</text>
+	<text transform="matrix(1 0 0 1 58.9387 115.4436)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">ITR</text>
+	
+		<text transform="matrix(1 0 0 1 68.886 115.4436)" fill="#010101" font-family="'Helvetica'" font-size="6.1744" letter-spacing="25">1</text>
+	<text transform="matrix(1 0 0 1 103.4753 115.4436)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">S</text>
+	<text transform="matrix(1 0 0 1 107.5925 115.4436)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">O</text>
+	<text transform="matrix(1 0 0 1 112.427 115.4436)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">F </text>
+	<text transform="matrix(1 0 0 1 103.4983 122.8831)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">pu</text>
+	<text transform="matrix(1 0 0 1 110.3259 122.8831)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">l</text>
+	<text transform="matrix(1 0 0 1 111.7346 122.8831)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">s</text>
+	<text transform="matrix(1 0 0 1 114.802 122.8831)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">e</text>
+	<text transform="matrix(1 0 0 1 103.4983 147.0598)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">S</text>
+	<text transform="matrix(1 0 0 1 107.6052 147.0598)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">O</text>
+	<text transform="matrix(1 0 0 1 112.4387 147.0598)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">F</text>
+	<text transform="matrix(1 0 0 1 116.2302 147.0598)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">ge</text>
+	<text transform="matrix(1 0 0 1 123.071 147.0598)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">n</text>
+	<polyline fill="#010101" points="149.92,153.457 149.92,155.99 148.953,155.391 146.572,153.979 145.605,153.457 146.572,152.865 
+		148.953,151.448 149.92,150.855 149.92,152.045 149.622,152.566 147.243,153.979 146.572,152.865 147.243,152.865 149.622,154.277 
+		148.953,155.391 148.655,154.871 148.655,153.457 	"/>
+	<rect x="148.655" y="152.045" fill="#010101" width="1.269" height="1.414"/>
+	<polyline fill="#010101" points="149.324,153.457 149.324,154.871 146.944,153.457 149.324,152.045 	"/>
+	<polyline fill="#010101" points="334.704,153.457 334.704,151.002 335.599,151.523 338.054,152.938 339.096,153.457 
+		338.054,154.053 335.599,155.467 334.704,155.99 334.704,154.871 335.005,154.352 337.458,152.938 338.054,154.053 
+		337.458,154.053 335.005,152.639 335.599,151.523 335.971,152.045 335.971,153.457 	"/>
+	<rect x="334.704" y="153.457" fill="#010101" width="1.27" height="1.414"/>
+	<polyline fill="#010101" points="335.303,153.457 335.303,152.045 337.756,153.457 335.303,154.871 	"/>
+	<rect x="149.995" y="153.16" fill="#010101" width="184.708" height="0.596"/>
+	<text transform="matrix(1 0 0 1 153.8606 95.7288)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">P</text>
+	<text transform="matrix(1 0 0 1 157.2864 95.7288)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">A</text>
+	<text transform="matrix(1 0 0 1 161.3801 95.7288)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">9</text>
+	<text transform="matrix(1 0 0 1 153.8606 148.3987)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">P</text>
+	<text transform="matrix(1 0 0 1 157.2864 148.3987)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">A</text>
+	<text transform="matrix(1 0 0 1 161.3801 148.3987)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">1</text>
+	<text transform="matrix(1 0 0 1 164.8762 148.3987)" fill="#010101" font-family="'Helvetica'" font-size="6.1744">0</text>
+	<text transform="matrix(1 0 0 1 205.4143 74.3811)" fill="#010101" font-family="'Helvetica'" font-size="7.439">S</text>
+	<text transform="matrix(1 0 0 1 210.3303 74.3811)" fill="#010101" font-family="'Helvetica'" font-size="7.439">OF p</text>
+	<text transform="matrix(1 0 0 1 226.8987 74.3811)" fill="#010101" font-family="'Helvetica'" font-size="7.439">u</text>
+	<text transform="matrix(1 0 0 1 230.9963 74.3811)" fill="#010101" font-family="'Helvetica'" font-size="7.439">lse o</text>
+	<text transform="matrix(1 0 0 1 246.7463 74.3811)" fill="#010101" font-family="'Helvetica'" font-size="7.439">u</text>
+	<text transform="matrix(1 0 0 1 250.844 74.3811)" fill="#010101" font-family="'Helvetica'" font-size="7.439">t</text>
+	<text transform="matrix(1 0 0 1 252.9202 74.3811)" fill="#010101" font-family="'Helvetica'" font-size="7.439">p</text>
+	<text transform="matrix(1 0 0 1 257.012 74.3811)" fill="#010101" font-family="'Helvetica'" font-size="7.439">ut,</text>
+	<text transform="matrix(1 0 0 1 265.3069 74.3811)" fill="#010101" font-family="'Helvetica'" font-size="7.439"> </text>
+	<text transform="matrix(1 0 0 1 267.3147 74.3811)" fill="#010101" font-family="'Helvetica'" font-size="7.439">to</text>
+	<text transform="matrix(1 0 0 1 273.5354 74.3811)" fill="#010101" font-family="'Helvetica'" font-size="7.439"> </text>
+	<text transform="matrix(1 0 0 1 205.4143 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439">e</text>
+	<text transform="matrix(1 0 0 1 209.2834 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439">x</text>
+	<text transform="matrix(1 0 0 1 213.0022 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439">te</text>
+	<text transform="matrix(1 0 0 1 219.2366 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439">r</text>
+	<text transform="matrix(1 0 0 1 221.8323 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439">na</text>
+	<text transform="matrix(1 0 0 1 230.1331 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439">l</text>
+	<text transform="matrix(1 0 0 1 231.7776 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439"> </text>
+	<text transform="matrix(1 0 0 1 233.8538 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439">a</text>
+	<text transform="matrix(1 0 0 1 237.9514 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439">u</text>
+	<text transform="matrix(1 0 0 1 242.1116 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439">d</text>
+	<text transform="matrix(1 0 0 1 246.2092 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439">i</text>
+	<text transform="matrix(1 0 0 1 247.8538 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439">o</text>
+	<text transform="matrix(1 0 0 1 252.0042 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439"> </text>
+	<text transform="matrix(1 0 0 1 254.0803 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439">c</text>
+	<text transform="matrix(1 0 0 1 257.8147 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439">o</text>
+	<text transform="matrix(1 0 0 1 261.9045 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439">nt</text>
+	<text transform="matrix(1 0 0 1 268.1389 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439">r</text>
+	<text transform="matrix(1 0 0 1 270.594 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439">o</text>
+	<text transform="matrix(1 0 0 1 274.762 83.01)" fill="#010101" font-family="'Helvetica'" font-size="7.439">l</text>
+	<polyline fill="none" stroke="#010101" stroke-width="0.75" points="338.945,171.313 320.798,171.313 320.798,179.793 	"/>
+	<polyline fill="none" stroke="#010101" stroke-width="0.75" points="193.662,83.158 89.44,83.158 89.44,114.773 	"/>
+	<rect x="40.294" y="20.091" fill="none" stroke="#010101" stroke-width="1.75" width="105.375" height="158.625"/>
+	<rect x="338.792" y="86.467" fill="none" stroke="#010101" stroke-width="1.75" width="17.25" height="94.5"/>
+</g>
+<text transform="matrix(1 0 0 1 360.1702 199.5452)" fill="#010101" font-family="'Helvetica'" font-size="6">MS19907V3</text>
+</svg>

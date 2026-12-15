@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 13.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="403.938px" height="129.776px" viewBox="0 0 403.938 129.776" enable-background="new 0 0 403.938 129.776"
+	 xml:space="preserve">
+<rect x="200.818" y="15.634" fill="none" stroke="#010101" stroke-width="1.75" width="70.5" height="97.875"/>
+<polygon fill="none" stroke="#010101" stroke-width="1.75" points="160.318,108.706 151.693,114.259 151.693,73.009 160.318,80.004 
+	"/>
+<line fill="none" stroke="#010101" stroke-width="0.75" x1="201.599" y1="86.382" x2="160.142" y2="86.382"/>
+<line fill="none" stroke="#010101" stroke-width="0.75" x1="152.17" y1="78.809" x2="83.605" y2="78.809"/>
+<line fill="none" stroke="#010101" stroke-width="0.75" x1="152.17" y1="87.447" x2="80.724" y2="87.447"/>
+<line fill="none" stroke="#010101" stroke-width="0.75" x1="152.17" y1="96.482" x2="80.724" y2="96.482"/>
+<line fill="none" stroke="#010101" stroke-width="0.75" x1="152.17" y1="105.516" x2="80.724" y2="105.516"/>
+<polyline fill="none" stroke="#010101" stroke-width="0.75" points="176.087,72.032 156.953,72.032 156.953,76.817 "/>
+<text transform="matrix(1 0 0 1 228.124 26.1548)" fill="#010101" font-family="'Helvetica'" font-size="8">TIM5</text>
+<text transform="matrix(1 0 0 1 204.7871 89.5708)" fill="#010101" font-family="'Helvetica'" font-size="8">TI4</text>
+<text transform="matrix(1 0 0 1 144.1963 68.8423)" fill="#010101" font-family="'Helvetica'" font-size="8">TI4_RMP[1:0]</text>
+<text transform="matrix(1 0 0 1 55.0371 81.5981)" fill="#010101" font-family="'Helvetica'" font-size="8">GPIO</text>
+<text transform="matrix(1 0 0 1 15.2954 89.5708)" fill="#010101" font-family="'Helvetica'" font-size="8">RTC_WakeUp_IT</text>
+<text transform="matrix(1 0 0 1 59.6201 99.1372)" fill="#010101" font-family="'Helvetica'" font-size="8">LSE</text>
+<text transform="matrix(1 0 0 1 62.5371 108.7056)" fill="#010101" font-family="'Helvetica'" font-size="8">LSI</text>
+<rect x="78.823" y="76.417" fill="none" stroke="#010101" stroke-width="0.75" width="4.781" height="4.783"/>
+<text transform="matrix(1 0 0 1 369.6963 124.8901)" fill="#010101" font-family="'Helvetica'" font-size="6">ai17741V2</text>
+</svg>

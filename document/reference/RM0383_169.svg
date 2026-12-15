@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 13.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="403.938px" height="220.232px" viewBox="4.5 -45 403.938 220.232" enable-background="new 4.5 -45 403.938 220.232"
+	 xml:space="preserve">
+<text transform="matrix(1 0 0 1 371.1858 170.9414)" font-family="'ArialMT'" font-size="6">MS33110V1</text>
+<g>
+	<polyline fill="none" stroke="#000000" stroke-width="0.5" points="260.633,63.225 294.649,63.225 294.649,46.217 328.666,46.217 
+		328.666,63.225 	"/>
+	<polyline fill="none" stroke="#000000" stroke-width="0.5" points="328.666,63.225 362.682,63.225 362.682,46.217 396.698,46.217 
+		396.698,63.225 	"/>
+	<polyline fill="none" stroke="#000000" stroke-width="0.5" points="147.248,63.225 158.586,63.225 158.586,46.217 192.602,46.217 
+		192.602,63.225 	"/>
+	<polyline fill="none" stroke="#000000" stroke-width="0.5" points="192.602,63.225 226.617,63.225 226.617,46.217 260.633,46.217 
+		260.633,63.225 	"/>
+</g>
+<line fill="none" stroke="#000000" stroke-width="0.5" stroke-dasharray="2,2" x1="294.651" y1="-27.484" x2="294.651" y2="131.256"/>
+<polyline fill="none" stroke="#000000" stroke-width="0.5" points="147.248,-7.642 246.461,-7.642 246.461,-24.649 283.311,-24.649 
+	283.311,-7.642 396.698,-7.642 "/>
+<polyline fill="none" stroke="#000000" stroke-width="0.5" points="147.248,23.54 246.461,23.54 246.461,6.532 396.698,6.532 "/>
+<line fill="none" stroke="#000000" stroke-width="0.5" stroke-dasharray="2,2" x1="362.682" y1="-27.484" x2="362.682" y2="131.256"/>
+<polyline fill="none" stroke="#000000" stroke-width="0.5" points="147.248,100.075 294.651,100.075 294.651,83.067 300.319,83.067 
+	300.319,100.075 362.682,100.075 362.682,83.067 368.35,83.067 368.35,100.075 396.698,100.075 "/>
+<polyline fill="none" stroke="#000000" stroke-width="0.5" points="147.248,114.248 294.651,114.248 300.319,131.256 
+	362.682,131.256 368.35,114.248 396.698,114.248 "/>
+<polyline fill="none" stroke="#000000" stroke-width="0.5" points="147.248,131.256 294.651,131.256 300.319,114.248 
+	362.682,114.248 368.35,131.256 396.698,131.256 "/>
+<text transform="matrix(1 0 0 1 198.2722 125.5864)" font-family="'ArialMT'" font-size="8">34</text>
+<text transform="matrix(1 0 0 1 328.6663 125.5864)" font-family="'ArialMT'" font-size="8">35</text>
+<text transform="matrix(1 0 0 1 379.6897 125.5864)" font-family="'ArialMT'" font-size="8">36</text>
+<text transform="matrix(1 0 0 1 130.2405 153.9326)" font-family="'ArialMT'" font-size="8">TIF</text>
+<line fill="none" stroke="#000000" stroke-width="0.5" stroke-dasharray="2,2" x1="246.461" y1="-27.484" x2="246.461" y2="165.271"/>
+<polyline fill="none" stroke="#000000" stroke-width="0.5" points="147.248,159.603 246.461,159.603 246.461,142.595 
+	396.698,142.595 "/>
+<text transform="matrix(1 0 0 1 84.8865 125.5864)" font-family="'ArialMT'" font-size="8">Counter register</text>
+<text transform="matrix(1 0 0 1 11.1853 97.2402)" font-family="'ArialMT'" font-size="8">Counter clock = CK_CNT = CK_PSC</text>
+<text transform="matrix(1 0 0 1 124.571 57.5552)" font-family="'ArialMT'" font-size="8">ETR</text>
+<text transform="matrix(1 0 0 1 90.5554 17.8701)" font-family="'ArialMT'" font-size="8">CEN/CNT_EN</text>
+<text transform="matrix(1 0 0 1 130.2405 -13.311)" font-family="'ArialMT'" font-size="8">TI1</text>
+</svg>

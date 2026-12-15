@@ -1,0 +1,1048 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 13.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg version="1.0" id="Layer_1" xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="403.938px"
+	 height="354.33px" viewBox="0 0 403.938 354.33" enable-background="new 0 0 403.938 354.33" xml:space="preserve">
+<pattern  x="-0.531" y="290.437" width="64" height="64" patternUnits="userSpaceOnUse" id="ptrn8-7" viewBox="0 -64.006 64 64" overflow="visible">
+	<g>
+		<polygon fill="none" points="0,-0.006 64,-0.006 64,-64.006 0,-64.006 		"/>
+		
+			<image overflow="visible" enable-background="new    " width="8" height="8" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAACXBIWXMAAAFiAAABYgFfJ9BTAAAA
+GXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAACVJREFUeNpiZGBg+P//PwMYMDIy
+wtlMEBZQCK4CwmYclDoAAgwAUO0wAQ5AzVwAAAAASUVORK5CYII=" transform="matrix(7.9998 0 0 -7.9998 0.0029 0)">
+		</image>
+	</g>
+</pattern>
+<v:documentProperties  v:metric="true" v:langID="1033">
+	<v:userDefs>
+		<v:ud  v:val="VT0(1):26" v:nameU="msvNoAutoConnect"></v:ud>
+	</v:userDefs>
+</v:documentProperties>
+<g>
+	<title>Layer_1</title>
+	
+		<v:pageProperties  v:shadowOffsetY="-8.99999" v:shadowOffsetX="8.99999" v:drawingUnits="24" v:pageScale="0.0393701" v:drawingScale="0.0393701">
+		</v:pageProperties>
+	<g id="shape1-1" transform="translate(362.835,-3.64705)">
+		<title>Sheet.1</title>
+		<desc>MS31882V1</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="34.02" height="6.87971" cx="17.0073" cy="350.891"></v:textRect>
+		<rect x="0" y="347.451" fill="none" width="34.016" height="6.88"/>
+		
+			<text transform="matrix(1 0 0 1 9.460449e-004 352.6903)" enable-background="new    " font-family="'ArialMT'" font-size="5.9999">MS19822V2<v:paragraph></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape2-4" transform="translate(58.7461,-316.656)">
+		<title>Sheet.2</title>
+		<pattern  id="SVGID_1_" xlink:href="#ptrn8-7" patternTransform="matrix(0.0938 0 0 -0.0938 -7282.7534 -8324.3594)">
+		</pattern>
+		<path fill="url(#SVGID_1_)" d="M1.08,354.33H0H1.08z"/>
+	</g>
+	<g id="shape3-8" transform="translate(58.7461,-193.514)">
+		<title>Sheet.3</title>
+		<pattern  id="SVGID_2_" xlink:href="#ptrn8-7" patternTransform="matrix(0.0938 0 0 -0.0938 -7282.7534 -8447.501)">
+		</pattern>
+		<path fill="url(#SVGID_2_)" d="M1.08,354.33H0H1.08z"/>
+	</g>
+	<g id="shape9-23" transform="translate(81.0575,-283.73)">
+		<title>Sheet.9</title>
+		<desc>Bit0</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="19.23" height="10.8938" cx="9.60959" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="19.22" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.4401 350.6804)" enable-background="new    " font-family="'ArialMT'" font-size="5.9999">Bit0<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape10-26" transform="translate(101.407,-283.73)">
+		<title>Sheet.10</title>
+		<desc>Bit1</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="19.23" height="10.8938" cx="9.60959" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="19.22" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.4402 350.6804)" enable-background="new    " font-family="'ArialMT'" font-size="5.9999">Bit1<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape11-29" transform="translate(121.756,-283.73)">
+		<title>Sheet.11</title>
+		<desc>Bit2</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="19.23" height="10.8938" cx="9.60959" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="19.22" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.4403 350.6804)" enable-background="new    " font-family="'ArialMT'" font-size="5.9999">Bit2<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape12-32" transform="translate(142.104,-283.73)">
+		<title>Sheet.12</title>
+		<desc>Bit3</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="19.23" height="10.8938" cx="9.60959" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="19.22" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.4404 350.6804)" enable-background="new    " font-family="'ArialMT'" font-size="5.9999">Bit3<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape13-35" transform="translate(161.325,-283.73)">
+		<title>Sheet.13</title>
+		<desc>Bit4</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="19.23" height="10.8938" cx="9.60959" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="19.22" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.4401 350.6804)" enable-background="new    " font-family="'ArialMT'" font-size="5.9999">Bit4<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape14-38" transform="translate(182.802,-283.73)">
+		<title>Sheet.14</title>
+		<desc>Bit5</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="19.23" height="10.8938" cx="9.60959" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="19.22" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.4402 350.6804)" enable-background="new    " font-family="'ArialMT'" font-size="5.9999">Bit5<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape15-41" transform="translate(203.151,-283.73)">
+		<title>Sheet.15</title>
+		<desc>Bit6</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="19.23" height="10.8938" cx="9.60959" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="19.22" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.4408 350.6804)" enable-background="new    " font-family="'ArialMT'" font-size="5.9999">Bit6<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape16-44" transform="translate(223.5,-283.73)">
+		<title>Sheet.16</title>
+		<desc>Bit7</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="19.23" height="10.8938" cx="9.60959" cy="348.885"></v:textRect>
+		<rect y="343.441" fill="none" width="19.221" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.4404 350.6804)" enable-background="new    " font-family="'ArialMT'" font-size="5.9999">Bit7<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape17-47" transform="translate(243.849,-283.73)">
+		<title>Sheet.17</title>
+		<desc>Bit8</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="19.23" height="10.8938" cx="9.60959" cy="348.885"></v:textRect>
+		<rect x="0.001" y="343.441" fill="none" width="19.22" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.4401 350.6804)" enable-background="new    " font-family="'ArialMT'" font-size="5.9999">Bit8<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape18-50" transform="translate(59.5802,-285.09)">
+		<title>Sheet.18</title>
+		<desc>Start bit</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="22.79" height="10.8938" cx="11.3926" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="22.79" height="10.891"/>
+		<text transform="matrix(1 0 0 1 5.0604 347.0902)" font-family="'ArialMT'" font-size="5.9999">Start</text>
+		<text transform="matrix(1 0 0 1 8.2201 354.2904)" font-family="'ArialMT'" font-size="5.9999">bit</text>
+		<v:paragraph  v:horizAlign="1"></v:paragraph>
+		<v:tabList></v:tabList>
+		<v:newlineChar></v:newlineChar>
+	</g>
+	<g id="shape19-54" transform="translate(261.778,-285.09)">
+		<title>Sheet.19</title>
+		<desc>Stop bit</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="21.65" height="10.8938" cx="10.8195" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="21.64" height="10.891"/>
+		<text transform="matrix(1 0 0 1 4.6497 347.0902)" font-family="'ArialMT'" font-size="5.9999">Stop</text>
+		<text transform="matrix(1 0 0 1 7.6497 354.2904)" font-family="'ArialMT'" font-size="5.9999">bit</text>
+		<v:paragraph  v:horizAlign="1"></v:paragraph>
+		<v:tabList></v:tabList>
+		<v:newlineChar></v:newlineChar>
+	</g>
+	<g id="shape20-58" transform="translate(283.417,-288.122)">
+		<title>Sheet.20</title>
+		<desc>Next Start bit</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="22.31" height="10.8938" cx="11.1534" cy="348.885"></v:textRect>
+		<rect x="0.001" y="343.441" fill="none" width="22.309" height="10.891"/>
+		<text transform="matrix(1 0 0 1 4.9805 343.4904)" font-family="'ArialMT'" font-size="5.9999">Next</text>
+		<text transform="matrix(1 0 0 1 4.8203 350.6896)" font-family="'ArialMT'" font-size="5.9999">Start </text>
+		<text transform="matrix(1 0 0 1 7.9805 357.8898)" font-family="'ArialMT'" font-size="5.9999">bit</text>
+		<v:paragraph  v:horizAlign="1"></v:paragraph>
+		<v:tabList></v:tabList>
+		<v:newlineChar></v:newlineChar>
+	</g>
+	<g id="shape21-63" transform="translate(131.12,-229.027)">
+		<title>Sheet.21</title>
+		<desc>Idle frame</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="52.32" height="12.4502" cx="26.1546" cy="348.107"></v:textRect>
+		<rect x="0" y="341.881" fill="none" width="52.31" height="12.45"/>
+		<text transform="matrix(1 0 0 1 8.3702 350.5106)" enable-background="new    " font-family="'ArialMT'" font-size="8">Idle frame<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape22-66" transform="translate(77.3616,-327.707)">
+		<title>Sheet.22</title>
+		<desc>9-bit word length (M = 01), 1 Stop bit</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="181.9" height="12.4502" cx="90.9475" cy="348.107"></v:textRect>
+		<rect x="0" y="341.881" fill="none" width="181.9" height="12.45"/>
+		<text transform="matrix(1 0 0 1 13.8401 350.5099)" font-family="'Arial-BoldMT'" font-size="8">9-bit word length (M</text>
+		<text transform="matrix(1 0 0 1 89.8283 350.5099)" font-family="'Arial-BoldMT'" font-size="8"> </text>
+		<text transform="matrix(1 0 0 1 92.051 350.5099)" font-family="'Arial-BoldMT'" font-size="8">bit is set</text>
+		<text transform="matrix(1 0 0 1 124.5041 350.5099)" font-family="'Arial-BoldMT'" font-size="8">)</text>
+		<text transform="matrix(1 0 0 1 127.1677 350.5099)" font-family="'Arial-BoldMT'" font-size="8">, 1 Stop bit</text>
+		<v:paragraph  v:horizAlign="1"></v:paragraph>
+		<v:tabList></v:tabList>
+	</g>
+	<g id="shape23-72" transform="translate(235.937,-307.495)">
+		<title>Sheet.23</title>
+		<desc>Possible Parity bit</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="36.89" height="10.8938" cx="18.4419" cy="348.885"></v:textRect>
+		<rect x="0.001" y="343.44" fill="none" width="36.89" height="10.891"/>
+		<text transform="matrix(1 0 0 1 7.1001 343.4902)" font-family="'ArialMT'" font-size="5.9999">Possible</text>
+		<text transform="matrix(1 0 0 1 10.77 350.6904)" font-family="'ArialMT'" font-size="5.9999">Parity</text>
+		<text transform="matrix(1 0 0 1 15.27 357.8896)" font-family="'ArialMT'" font-size="5.9999">bit</text>
+		<v:paragraph  v:horizAlign="1"></v:paragraph>
+		<v:tabList></v:tabList>
+		<v:newlineChar></v:newlineChar>
+	</g>
+	<g id="shape25-79" transform="translate(59.8263,-193.514)">
+		<title>Sheet.25</title>
+		<path d="M0,354.33v-1.3V354.33z"/>
+	</g>
+	<g id="shape27-83" transform="translate(127.879,-210.257)">
+		<title>Sheet.27</title>
+		<desc>Break frame</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="62.09" height="12.4502" cx="31.0402" cy="348.107"></v:textRect>
+		<rect x="0" y="341.881" fill="none" width="62.08" height="12.45"/>
+		<text transform="matrix(1 0 0 1 9.2602 350.5101)" enable-background="new    " font-family="'ArialMT'" font-size="8">Break frame<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape30-90" transform="translate(127.879,-305.506)">
+		<title>Sheet.30</title>
+		<desc>Data frame</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="57.13" height="12.4502" cx="28.5621" cy="348.107"></v:textRect>
+		<rect x="0" y="341.881" fill="none" width="57.13" height="12.45"/>
+		<text transform="matrix(1 0 0 1 8.7802 350.51)" enable-background="new    " font-family="'ArialMT'" font-size="8">Data frame<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape31-93" transform="translate(303.693,-307.56)">
+		<title>Sheet.31</title>
+		<desc>Next data frame</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="81.55" height="12.4502" cx="40.7705" cy="348.107"></v:textRect>
+		<rect x="0" y="341.88" fill="none" width="81.54" height="12.45"/>
+		<text transform="matrix(1 0 0 1 12.3109 350.5103)" enable-background="new    " font-family="'ArialMT'" font-size="8">Next data frame<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape37-106" transform="translate(7.46645,-259.654)">
+		<title>Sheet.37</title>
+		<desc>Clock</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="24.99" height="10.8938" cx="12.4904" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="24.98" height="10.89"/>
+		<text transform="matrix(1 0 0 1 2.4901 351.28)" enable-background="new    " font-family="'ArialMT'" font-size="8">Clock<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape38-109" transform="translate(157.689,-183.346)">
+		<title>Sheet.38</title>
+		<desc>** LBCL bit controls last data clock pulse</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="173.21" height="10.8938" cx="86.6039" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="173.21" height="10.89"/>
+		<text transform="matrix(1 0 0 1 14.7905 351.2797)" enable-background="new    " font-family="'ArialMT'" font-size="8">** LBCL bit controls last data clock pulse<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape61-154" transform="translate(252.216,-259.654)">
+		<title>Sheet.61</title>
+		<desc>**</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="12.76" height="10.8938" cx="6.37902" cy="348.885"></v:textRect>
+		<rect x="0.001" y="343.441" fill="none" width="10.76" height="10.89"/>
+		<text transform="matrix(1 0 0 1 1.2703 351.28)" enable-background="new    " font-family="'ArialMT'" font-size="8">**<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="group62-157" transform="translate(413.908,37.6719) rotate(90)">
+		<title>Sheet.62</title>
+		<g id="shape63-158">
+			<title>Sheet.63</title>
+			<path fill="none" d="M0,354.33h131.74H0z"/>
+		</g>
+		<g id="shape64-160">
+			<title>Sheet.64</title>
+			<path fill="none" d="M0,354.33h131.74H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" stroke-dasharray="3.5,2.5" d="
+				M0,354.33h131.74"/>
+		</g>
+	</g>
+	<g id="group65-163" transform="translate(637.746,38.3586) rotate(90)">
+		<title>Sheet.65</title>
+		<g id="shape66-164">
+			<title>Sheet.66</title>
+			<path fill="none" d="M0,354.33h131.74H0z"/>
+		</g>
+		<g id="shape67-166">
+			<title>Sheet.67</title>
+			<path fill="none" d="M0,354.33h131.74H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" stroke-dasharray="3.5,2.5" d="
+				M0,354.33h131.74"/>
+		</g>
+	</g>
+	<g id="group68-169" transform="translate(79.929,-282.056)">
+		<title>Sheet.68</title>
+		<g id="shape69-170">
+			<title>Sheet.69</title>
+			<path fill="none" d="M0,354.329h183.14H0z"/>
+		</g>
+		<g id="shape70-172">
+			<title>Sheet.70</title>
+			<path fill="none" d="M0,354.329h183.14H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,354.329h183.14"/>
+		</g>
+	</g>
+	<g id="group71-175" transform="translate(283.417,-282.056)">
+		<title>Sheet.71</title>
+		<g id="shape72-176">
+			<title>Sheet.72</title>
+			<path fill="none" d="M0.001,337.37v16.96h20.35v-16.96h27.13H0.001z"/>
+		</g>
+		<g id="shape73-178">
+			<title>Sheet.73</title>
+			<path fill="none" d="M0.001,337.37v16.96h20.35v-16.96h27.13H0.001z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0.001,337.37v16.96h20.35v-16.96h27.13"/>
+		</g>
+	</g>
+	<g id="group74-181" transform="translate(330.898,426.602) rotate(180)">
+		<title>Sheet.74</title>
+		<g id="shape75-182">
+			<title>Sheet.75</title>
+			<path fill="none" d="M0,354.33H27.13H0z"/>
+		</g>
+		<g id="shape76-184">
+			<title>Sheet.76</title>
+			<path fill="none" d="M0,354.33H27.13H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,354.33H27.13"/>
+		</g>
+	</g>
+	<g id="group77-187" transform="translate(79.929,-299.013)">
+		<title>Sheet.77</title>
+		<g id="shape78-188">
+			<title>Sheet.78</title>
+			<path fill="none" d="M0,354.329h183.14H0z"/>
+		</g>
+		<g id="shape79-190">
+			<title>Sheet.79</title>
+			<path fill="none" d="M0,354.329h183.14H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,354.329h183.14"/>
+		</g>
+	</g>
+	<g id="group80-193" transform="translate(39.9096,-282.056)">
+		<title>Sheet.80</title>
+		<g id="shape81-194">
+			<title>Sheet.81</title>
+			<path fill="none" d="M0,337.37h19.67v16.96h20.35v-16.96h20.35v16.96h20.35v-16.96h20.35v16.96h20.35v-16.96h22.04v16.96h20.01
+				v-16.96h19.67v16.96h19.67v-16.96h20.351v16.96L0,337.37z"/>
+		</g>
+		<g id="shape82-196">
+			<title>Sheet.82</title>
+			<path fill="none" d="M0,337.37h19.67v16.96h20.35v-16.96h20.35v16.96h20.35v-16.96h20.35v16.96h20.35v-16.96h22.04v16.96h20.01
+				v-16.96h19.67v16.96h19.67v-16.96h20.351v16.96L0,337.37z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,337.37h19.67v16.96h20.35v-16.96h20.35v16.96h20.35v-16.96h20.35v16.96h20.35v-16.96h22.04v16.96h20.01v-16.96h19.67v16.96
+				h19.67v-16.96h20.351v16.96"/>
+		</g>
+	</g>
+	<g id="group83-199" transform="translate(263.068,-299.013)">
+		<title>Sheet.83</title>
+		<g id="shape84-200">
+			<title>Sheet.84</title>
+			<path fill="none" d="M0,354.329H20.69H0z"/>
+		</g>
+		<g id="shape85-202">
+			<title>Sheet.85</title>
+			<path fill="none" d="M0,354.329H20.69H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,354.329H20.69"/>
+		</g>
+	</g>
+	<g id="group88-209" transform="translate(41.6293,-255.941)">
+		<title>Sheet.88</title>
+		<g id="shape89-210">
+			<title>Sheet.89</title>
+			<path fill="none" d="M11,354.33h34.42V336.7h10v16.95h10.36V336.7h10.35v16.95h10.36V336.7h10.35v16.95h9.36V336.7h11.21v16.95
+				h11.19V336.7h10v16.95h10.01V336.7h10.36v16.95h9.01v-17.63h11.03v17.63h10.351V336.7h10.689v16.95h21.02L11,354.33z"/>
+		</g>
+		<g id="shape90-212">
+			<title>Sheet.90</title>
+			<path fill="none" d="M11,354.33h34.42V336.7h10v16.95h10.36V336.7h10.35v16.95h10.36V336.7h10.35v16.95h9.36V336.7h11.21v16.95
+				h11.19V336.7h10v16.95h10.01V336.7h10.36v16.95h9.01v-17.63h11.03v17.63h10.351V336.7h10.689v16.95h21.02L11,354.33z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,354.33h45.42V336.7h10v16.95h10.36V336.7h10.35v16.95h10.36V336.7h10.35v16.95h9.36V336.7h11.21v16.95h11.19V336.7h10v16.95
+				h10.01V336.7h10.36v16.95h9.01v-17.63h11.03v17.63h10.351V336.7h10.689v16.95h10.02"/>
+		</g>
+	</g>
+	<g id="group91-215" transform="translate(254.59,-256.619)">
+		<title>Sheet.91</title>
+		<g id="shape92-216">
+			<title>Sheet.92</title>
+			<path fill="none" d="M-2,354.33v-16.96h9.84v16.96H-2z"/>
+		</g>
+		<g id="shape93-218">
+			<title>Sheet.93</title>
+			<path fill="none" d="M-2,354.33v-16.96h9.84v16.96H-2z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" stroke-dasharray="0.5,1" d="
+				M-2,354.33v-16.96h9.84v16.96"/>
+		</g>
+	</g>
+	<g id="shape94-221" transform="translate(283.417,-234.218)">
+		<title>Sheet.94</title>
+		<desc>Start bit</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="22.79" height="10.8938" cx="11.3926" cy="348.885"></v:textRect>
+		<rect x="0.001" y="343.441" fill="none" width="22.789" height="10.89"/>
+		<text transform="matrix(1 0 0 1 5.0596 347.0901)" font-family="'ArialMT'" font-size="5.9999">Start</text>
+		<text transform="matrix(1 0 0 1 8.2197 354.2903)" font-family="'ArialMT'" font-size="5.9999">bit</text>
+		<v:paragraph  v:horizAlign="1"></v:paragraph>
+		<v:tabList></v:tabList>
+		<v:newlineChar></v:newlineChar>
+	</g>
+	<g id="group95-225" transform="translate(39.2313,-231.183)">
+		<title>Sheet.95</title>
+		<g id="shape96-226">
+			<title>Sheet.96</title>
+			<path fill="none" d="M0,354.329h20.35v-16.96h223.84v16.96h20.35v-16.96h27.13L0,354.329z"/>
+		</g>
+		<g id="shape97-228">
+			<title>Sheet.97</title>
+			<path fill="none" d="M0,354.329h20.35v-16.96h223.84v16.96h20.35v-16.96h27.13L0,354.329z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,354.329h20.35v-16.96h223.84v16.96h20.35v-16.96h27.13"/>
+		</g>
+	</g>
+	<g id="group98-231" transform="translate(39.2313,-248.141)">
+		<title>Sheet.98</title>
+		<g id="shape99-232">
+			<title>Sheet.99</title>
+			<path fill="none" d="M0,354.329h20.35H0z"/>
+		</g>
+		<g id="shape100-234">
+			<title>Sheet.100</title>
+			<path fill="none" d="M0,354.329h20.35H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,354.329h20.35"/>
+		</g>
+	</g>
+	<g id="group101-237" transform="translate(303.766,-231.183)">
+		<title>Sheet.101</title>
+		<g id="shape102-238">
+			<title>Sheet.102</title>
+			<path fill="none" d="M0,354.329H27.13H0z"/>
+		</g>
+		<g id="shape103-240">
+			<title>Sheet.103</title>
+			<path fill="none" d="M0,354.329H27.13H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,354.329H27.13"/>
+		</g>
+	</g>
+	<g id="group104-243" transform="translate(39.2313,-205.747)">
+		<title>Sheet.104</title>
+		<g id="shape105-244">
+			<title>Sheet.105</title>
+			<path fill="none" d="M0,354.33h20.35H0z"/>
+		</g>
+		<g id="shape106-246">
+			<title>Sheet.106</title>
+			<path fill="none" d="M0,354.33h20.35H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,354.33h20.35"/>
+		</g>
+	</g>
+	<g id="group107-249" transform="translate(39.2313,-205.747)">
+		<title>Sheet.107</title>
+		<g id="shape108-250">
+			<title>Sheet.108</title>
+			<path fill="none" d="M0,337.37h20.35v16.96h223.84v-16.96h20.35v16.96h20.34v-16.96h6.79H0z"/>
+		</g>
+		<g id="shape109-252">
+			<title>Sheet.109</title>
+			<path fill="none" d="M0,337.37h20.35v16.96h223.84v-16.96h20.35v16.96h20.34v-16.96h6.79H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,337.37h20.35v16.96h223.84v-16.96h20.35v16.96h20.34v-16.96h6.79"/>
+		</g>
+	</g>
+	<g id="shape110-255" transform="translate(303.194,-208.795)">
+		<title>Sheet.110</title>
+		<desc>Start bit</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="22.79" height="10.8938" cx="11.3926" cy="348.885"></v:textRect>
+		<rect x="0" y="343.44" fill="none" width="22.79" height="10.891"/>
+		<text transform="matrix(1 0 0 1 5.0599 347.0899)" font-family="'ArialMT'" font-size="5.9999">Start</text>
+		<text transform="matrix(1 0 0 1 8.2201 354.2901)" font-family="'ArialMT'" font-size="5.9999">bit</text>
+		<v:paragraph  v:horizAlign="1"></v:paragraph>
+		<v:tabList></v:tabList>
+		<v:newlineChar></v:newlineChar>
+	</g>
+	<g id="shape111-259" transform="translate(283.084,-208.795)">
+		<title>Sheet.111</title>
+		<desc>Stop bit</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="21.65" height="10.8938" cx="10.8195" cy="348.885"></v:textRect>
+		<rect x="0" y="343.44" fill="none" width="21.641" height="10.891"/>
+		<text transform="matrix(1 0 0 1 4.6504 347.0899)" font-family="'ArialMT'" font-size="5.9999">Stop</text>
+		<text transform="matrix(1 0 0 1 7.6504 354.2901)" font-family="'ArialMT'" font-size="5.9999">bit</text>
+		<v:paragraph  v:horizAlign="1"></v:paragraph>
+		<v:tabList></v:tabList>
+		<v:newlineChar></v:newlineChar>
+	</g>
+	<g id="group112-263" transform="translate(310.549,-205.747)">
+		<title>Sheet.112</title>
+		<g id="shape113-264">
+			<title>Sheet.113</title>
+			<path fill="none" d="M0,354.33H20.35H0z"/>
+		</g>
+		<g id="shape114-266">
+			<title>Sheet.114</title>
+			<path fill="none" d="M0,354.33H20.35H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,354.33H20.35"/>
+		</g>
+	</g>
+	<g id="shape115-269" transform="translate(59.0225,-149.866)">
+		<title>Sheet.115</title>
+		<pattern  id="SVGID_3_" xlink:href="#ptrn8-7" patternTransform="matrix(0.0938 0 0 -0.0938 -7282.4771 -8491.1494)">
+		</pattern>
+		<path fill="url(#SVGID_3_)" d="M1.081,354.33H0H1.081z"/>
+	</g>
+	<g id="shape116-272" transform="translate(59.0225,-26.7227)">
+		<title>Sheet.116</title>
+		<pattern  id="SVGID_4_" xlink:href="#ptrn8-7" patternTransform="matrix(0.0938 0 0 -0.0938 -7282.4771 -8614.293)">
+		</pattern>
+		<path fill="url(#SVGID_4_)" d="M1.081,354.33"/>
+	</g>
+	<g id="shape122-287" transform="translate(81.3339,-116.939)">
+		<title>Sheet.122</title>
+		<desc>Bit0</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="19.23" height="10.8938" cx="9.60959" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="19.22" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.4405 350.6802)" enable-background="new    " font-family="'ArialMT'" font-size="5.9999">Bit0<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape123-290" transform="translate(101.683,-116.939)">
+		<title>Sheet.123</title>
+		<desc>Bit1</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="19.23" height="10.8938" cx="9.60959" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="19.22" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.44 350.6802)" enable-background="new    " font-family="'ArialMT'" font-size="5.9999">Bit1<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape124-293" transform="translate(122.032,-116.939)">
+		<title>Sheet.124</title>
+		<desc>Bit2</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="19.23" height="10.8938" cx="9.60959" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="19.22" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.4402 350.6802)" enable-background="new    " font-family="'ArialMT'" font-size="5.9999">Bit2<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape125-296" transform="translate(142.381,-116.939)">
+		<title>Sheet.125</title>
+		<desc>Bit3</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="19.23" height="10.8938" cx="9.60959" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="19.22" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.4403 350.6802)" enable-background="new    " font-family="'ArialMT'" font-size="5.9999">Bit3<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape126-299" transform="translate(161.601,-116.939)">
+		<title>Sheet.126</title>
+		<desc>Bit4</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="19.23" height="10.8938" cx="9.60959" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="19.22" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.4405 350.6802)" enable-background="new    " font-family="'ArialMT'" font-size="5.9999">Bit4<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape127-302" transform="translate(183.078,-116.939)">
+		<title>Sheet.127</title>
+		<desc>Bit5</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="19.23" height="10.8938" cx="9.60959" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="19.22" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.4401 350.6802)" enable-background="new    " font-family="'ArialMT'" font-size="5.9999">Bit5<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape128-305" transform="translate(203.427,-116.939)">
+		<title>Sheet.128</title>
+		<desc>Bit6</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="19.23" height="10.8938" cx="9.60959" cy="348.885"></v:textRect>
+		<rect x="0.001" y="343.441" fill="none" width="19.22" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.4402 350.6802)" enable-background="new    " font-family="'ArialMT'" font-size="5.9999">Bit6<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape129-308" transform="translate(223.776,-116.939)">
+		<title>Sheet.129</title>
+		<desc>Bit7</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="19.23" height="10.8938" cx="9.60959" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="19.22" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.4408 350.6802)" enable-background="new    " font-family="'ArialMT'" font-size="5.9999">Bit7<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape130-311" transform="translate(59.8565,-118.3)">
+		<title>Sheet.130</title>
+		<desc>Start bit</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="22.79" height="10.8938" cx="11.3926" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="22.79" height="10.891"/>
+		<text transform="matrix(1 0 0 1 5.0605 347.09)" font-family="'ArialMT'" font-size="5.9999">Start</text>
+		<text transform="matrix(1 0 0 1 8.2202 354.2902)" font-family="'ArialMT'" font-size="5.9999">bit</text>
+		<v:paragraph  v:horizAlign="1"></v:paragraph>
+		<v:tabList></v:tabList>
+		<v:newlineChar></v:newlineChar>
+	</g>
+	<g id="shape131-315" transform="translate(243.78,-116.666)">
+		<title>Sheet.131</title>
+		<desc>Stop bit</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="21.65" height="10.8938" cx="10.8195" cy="348.885"></v:textRect>
+		<rect x="0" y="343.44" fill="none" width="21.64" height="10.891"/>
+		<text transform="matrix(1 0 0 1 4.6497 347.0898)" font-family="'ArialMT'" font-size="5.9999">Stop</text>
+		<text transform="matrix(1 0 0 1 7.6497 354.29)" font-family="'ArialMT'" font-size="5.9999">bit</text>
+		<v:paragraph  v:horizAlign="1"></v:paragraph>
+		<v:tabList></v:tabList>
+		<v:newlineChar></v:newlineChar>
+	</g>
+	<g id="shape132-319" transform="translate(262.388,-119.055)">
+		<title>Sheet.132</title>
+		<desc>Next Start bit</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="22.31" height="10.8938" cx="11.1534" cy="348.885"></v:textRect>
+		<rect x="0.001" y="343.441" fill="none" width="22.31" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.9802 343.4896)" font-family="'ArialMT'" font-size="5.9999">Next</text>
+		<text transform="matrix(1 0 0 1 4.821 350.6898)" font-family="'ArialMT'" font-size="5.9999">Start </text>
+		<text transform="matrix(1 0 0 1 7.9802 357.89)" font-family="'ArialMT'" font-size="5.9999">bit</text>
+		<v:paragraph  v:horizAlign="1"></v:paragraph>
+		<v:tabList></v:tabList>
+		<v:newlineChar></v:newlineChar>
+	</g>
+	<g id="shape133-324" transform="translate(131.396,-62.2367)">
+		<title>Sheet.133</title>
+		<desc>Idle frame</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="52.32" height="12.4502" cx="26.1546" cy="348.107"></v:textRect>
+		<rect x="0" y="341.881" fill="none" width="52.31" height="12.449"/>
+		<text transform="matrix(1 0 0 1 8.3701 350.5101)" enable-background="new    " font-family="'ArialMT'" font-size="8">Idle frame<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape134-327" transform="translate(77.6379,-160.918)">
+		<title>Sheet.134</title>
+		<desc>8-bit word length (M = 00), 1 Stop bit</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="181.9" height="12.4502" cx="90.9475" cy="348.107"></v:textRect>
+		<rect x="0" y="341.881" fill="none" width="181.9" height="12.45"/>
+		<text transform="matrix(1 0 0 1 8.9505 350.5098)" font-family="'Arial-BoldMT'" font-size="8">8-bit word length (M </text>
+		<text transform="matrix(1 0 0 1 87.1609 350.5098)" font-family="'Arial-BoldMT'" font-size="8"> </text>
+		<text transform="matrix(1 0 0 1 89.3836 350.5098)" font-family="'Arial-BoldMT'" font-size="8">bit is reset</text>
+		<text transform="matrix(1 0 0 1 129.3992 350.5098)" font-family="'Arial-BoldMT'" font-size="8">), 1 Stop bit</text>
+		<v:paragraph  v:horizAlign="1"></v:paragraph>
+		<v:tabList></v:tabList>
+	</g>
+	<g id="shape135-332" transform="translate(216.811,-139.346)">
+		<title>Sheet.135</title>
+		<desc>Possible Parity bit</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="36.89" height="10.8938" cx="18.4419" cy="348.885"></v:textRect>
+		<rect x="0.001" y="343.441" fill="none" width="36.89" height="10.89"/>
+		<text transform="matrix(1 0 0 1 7.1001 343.4896)" font-family="'ArialMT'" font-size="5.9999">Possible</text>
+		<text transform="matrix(1 0 0 1 10.7701 350.6898)" font-family="'ArialMT'" font-size="5.9999">Parity</text>
+		<text transform="matrix(1 0 0 1 15.2701 357.89)" font-family="'ArialMT'" font-size="5.9999">bit</text>
+		<v:paragraph  v:horizAlign="1"></v:paragraph>
+		<v:tabList></v:tabList>
+		<v:newlineChar></v:newlineChar>
+	</g>
+	<g id="shape137-339" transform="translate(60.1027,-26.7227)">
+		<title>Sheet.137</title>
+		<path d="M0,354.33v-1.301V354.33z"/>
+	</g>
+	<g id="shape139-343" transform="translate(128.156,-43.4665)">
+		<title>Sheet.139</title>
+		<desc>Break frame</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="62.09" height="12.4502" cx="31.0402" cy="348.107"></v:textRect>
+		<rect x="0" y="341.881" fill="none" width="62.08" height="12.45"/>
+		<text transform="matrix(1 0 0 1 9.2605 350.5104)" enable-background="new    " font-family="'ArialMT'" font-size="8">Break frame<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape140-346" transform="translate(128.156,-136.37)">
+		<title>Sheet.140</title>
+		<desc>Data frame</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="57.13" height="12.4502" cx="28.5621" cy="348.107"></v:textRect>
+		<rect x="0" y="341.881" fill="none" width="57.13" height="12.45"/>
+		<text transform="matrix(1 0 0 1 8.7805 350.5096)" enable-background="new    " font-family="'ArialMT'" font-size="8">Data frame<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape141-349" transform="translate(277.795,-136.37)">
+		<title>Sheet.141</title>
+		<desc>Next data frame</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="81.55" height="12.4502" cx="40.7705" cy="348.107"></v:textRect>
+		<rect x="0" y="341.881" fill="none" width="81.54" height="12.45"/>
+		<text transform="matrix(1 0 0 1 12.3105 350.5096)" enable-background="new    " font-family="'ArialMT'" font-size="8">Next data frame<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape146-360" transform="translate(7.74275,-92.8633)">
+		<title>Sheet.146</title>
+		<desc>Clock</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="24.99" height="10.8938" cx="12.4904" cy="348.885"></v:textRect>
+		<rect x="0" y="343.44" fill="none" width="24.98" height="10.891"/>
+		<text transform="matrix(1 0 0 1 2.4902 351.2803)" enable-background="new    " font-family="'ArialMT'" font-size="8">Clock<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape147-363" transform="translate(157.966,-16.555)">
+		<title>Sheet.147</title>
+		<desc>** LBCL bit controls last data clock pulse</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="173.21" height="10.8938" cx="86.6039" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="173.21" height="10.89"/>
+		<text transform="matrix(1 0 0 1 14.7903 351.2796)" enable-background="new    " font-family="'ArialMT'" font-size="8">** LBCL bit controls last data clock pulse<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="shape161-392" transform="translate(279.384,-88.9425)">
+		<title>Sheet.161</title>
+		<path fill="#FFFFFF" d="M0.001,353.029h1.08v1.301h-1.08V353.029z"/>
+	</g>
+	<g id="shape170-410" transform="translate(229.461,-92.3742)">
+		<title>Sheet.170</title>
+		<desc>**</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="12.76" height="10.8938" cx="6.37902" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="12.76" height="10.891"/>
+		<text transform="matrix(1 0 0 1 3.2704 351.2805)" enable-background="new    " font-family="'ArialMT'" font-size="8">**<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+	</g>
+	<g id="group171-413" transform="translate(414.184,204.462) rotate(90)">
+		<title>Sheet.171</title>
+		<g id="shape172-414">
+			<title>Sheet.172</title>
+			<path fill="none" d="M0,354.329h131.74H0z"/>
+		</g>
+		<g id="shape173-416">
+			<title>Sheet.173</title>
+			<path fill="none" d="M0,354.329h131.74H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" stroke-dasharray="3.5,2.5" d="
+				M0,354.329h131.74"/>
+		</g>
+	</g>
+	<g id="group174-419" transform="translate(617.953,205.149) rotate(90)">
+		<title>Sheet.174</title>
+		<g id="shape175-420">
+			<title>Sheet.175</title>
+			<path fill="none" d="M-0.001,354.33h131.74H-0.001z"/>
+		</g>
+		<g id="shape176-422">
+			<title>Sheet.176</title>
+			<path fill="none" d="M-0.001,354.33h131.74H-0.001z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" stroke-dasharray="3.5,2.5" d="
+				M-0.001,354.33h131.74"/>
+		</g>
+	</g>
+	<g id="group177-425" transform="translate(79.4221,-113.384)">
+		<title>Sheet.177</title>
+		<g id="shape178-426">
+			<title>Sheet.178</title>
+			<path fill="none" d="M0,354.329h163.57H0z"/>
+		</g>
+		<g id="shape179-428">
+			<title>Sheet.179</title>
+			<path fill="none" d="M0,354.329h163.57H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,354.329h163.57"/>
+		</g>
+	</g>
+	<g id="group180-431" transform="translate(80.2053,-130.341)">
+		<title>Sheet.180</title>
+		<g id="shape181-432">
+			<title>Sheet.181</title>
+			<path fill="none" d="M0,354.329h183.14H0z"/>
+		</g>
+		<g id="shape182-434">
+			<title>Sheet.182</title>
+			<path fill="none" d="M0,354.329h183.14H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,354.329h183.14"/>
+		</g>
+	</g>
+	<g id="group183-437" transform="translate(40.1859,-113.384)">
+		<title>Sheet.183</title>
+		<g id="shape184-438">
+			<title>Sheet.184</title>
+			<path fill="none" d="M0,337.369h19.67v16.96h20.35v-16.96h20.35v16.96h20.35v-16.96h20.35v16.96h20.35v-16.96h22.04v16.96h20.01
+				v-16.96h19.67v16.96h19.67v-16.96h20.35v16.96h20.351V337.89h36.26L0,337.369z"/>
+		</g>
+		<g id="shape185-440">
+			<title>Sheet.185</title>
+			<path fill="none" d="M0,337.369h19.67v16.96h20.35v-16.96h20.35v16.96h20.35v-16.96h20.35v16.96h20.35v-16.96h22.04v16.96h20.01
+				v-16.96h19.67v16.96h19.67v-16.96h20.35v16.96h20.351V337.89h36.26L0,337.369z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,337.369h19.67v16.96h20.35v-16.96h20.35v16.96h20.35v-16.96h20.35v16.96h20.35v-16.96h22.04v16.96h20.01v-16.96h19.67v16.96
+				h19.67v-16.96h20.35v16.96h20.351V337.89h36.26"/>
+		</g>
+	</g>
+	<g id="group188-447" transform="translate(231.835,-89.3394)">
+		<title>Sheet.188</title>
+		<g id="shape189-448">
+			<title>Sheet.189</title>
+			<path fill="none" d="M0.001,354.33v-16.96h9.84v16.96H0.001z"/>
+		</g>
+		<g id="shape190-450">
+			<title>Sheet.190</title>
+			<path fill="none" d="M0.001,354.33v-16.96h9.84v16.96H0.001z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" stroke-dasharray="0.5,1" d="
+				M0.001,354.33v-16.96h9.84v16.96"/>
+		</g>
+	</g>
+	<g id="shape191-453" transform="translate(264.655,-67.4272)">
+		<title>Sheet.191</title>
+		<desc>Start bit</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="21.13" height="10.8938" cx="10.5622" cy="348.885"></v:textRect>
+		<rect x="0" y="343.441" fill="none" width="21.129" height="10.89"/>
+		<text transform="matrix(1 0 0 1 4.2298 347.0903)" font-family="'ArialMT'" font-size="5.9999">Start</text>
+		<text transform="matrix(1 0 0 1 7.3899 354.2895)" font-family="'ArialMT'" font-size="5.9999">bit</text>
+		<v:paragraph  v:horizAlign="1"></v:paragraph>
+		<v:tabList></v:tabList>
+		<v:newlineChar></v:newlineChar>
+	</g>
+	<g id="group192-457" transform="translate(41.3992,-64.3924)">
+		<title>Sheet.192</title>
+		<g id="shape193-458">
+			<title>Sheet.193</title>
+			<path fill="none" d="M0,354.33h18.57v-16.96h204.26v16.96H241.4v-16.96h24.761L0,354.33z"/>
+		</g>
+		<g id="shape194-460">
+			<title>Sheet.194</title>
+			<path fill="none" d="M0,354.33h18.57v-16.96h204.26v16.96H241.4v-16.96h24.761L0,354.33z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,354.33l18.445,0.063v-16.96l203.76-0.063v16.96H241.4v-16.96h24.761"/>
+		</g>
+	</g>
+	<g id="group195-463" transform="translate(39.5076,-81.3498)">
+		<title>Sheet.195</title>
+		<g id="shape196-464">
+			<title>Sheet.196</title>
+			<path fill="none" d="M0,354.329h20.35H0z"/>
+		</g>
+		<g id="shape197-466">
+			<title>Sheet.197</title>
+			<path fill="none" d="M0,354.329h20.35H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,354.329h20.35"/>
+		</g>
+	</g>
+	<g id="group198-469" transform="translate(286.355,-64.3924)">
+		<title>Sheet.198</title>
+		<g id="shape199-470">
+			<title>Sheet.199</title>
+			<path fill="none" d="M0,354.33H25.15H0z"/>
+		</g>
+		<g id="shape200-472">
+			<title>Sheet.200</title>
+			<path fill="none" d="M0,354.33H25.15H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M-4,354.33H25.15"/>
+		</g>
+	</g>
+	<g id="group201-475" transform="translate(39.5076,-38.9563)">
+		<title>Sheet.201</title>
+		<g id="shape202-476">
+			<title>Sheet.202</title>
+			<path fill="none" d="M0,354.329h20.35H0z"/>
+		</g>
+		<g id="shape203-478">
+			<title>Sheet.203</title>
+			<path fill="none" d="M0,354.329h20.35H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,354.329h20.35"/>
+		</g>
+	</g>
+	<g id="group204-481" transform="translate(41.1024,-38.9563)">
+		<title>Sheet.204</title>
+		<g id="shape205-482">
+			<title>Sheet.205</title>
+			<path fill="none" d="M0,337.369h18.56v16.96h204.121v-16.96h18.56v16.96h18.55v-16.96h6.19H0z"/>
+		</g>
+		<g id="shape206-484">
+			<title>Sheet.206</title>
+			<path fill="none" d="M0,337.369h18.56v16.96h204.121v-16.96h18.56v16.96h18.55v-16.96h6.19H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,337.369h18.748v16.96h203.933v-16.96h18.56v16.96h18.55v-16.96h6.19"/>
+		</g>
+	</g>
+	<g id="shape207-487" transform="translate(280.63,-41.9911)">
+		<title>Sheet.207</title>
+		<desc>Start bit</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="22.79" height="10.8938" cx="11.3926" cy="348.885"></v:textRect>
+		<rect x="0.001" y="343.44" fill="none" width="22.789" height="10.891"/>
+		<text transform="matrix(1 0 0 1 5.0604 347.0897)" font-family="'ArialMT'" font-size="5.9999">Start</text>
+		<text transform="matrix(1 0 0 1 8.2196 354.2899)" font-family="'ArialMT'" font-size="5.9999">bit</text>
+		<v:paragraph  v:horizAlign="1"></v:paragraph>
+		<v:tabList></v:tabList>
+		<v:newlineChar></v:newlineChar>
+	</g>
+	<g id="shape208-491" transform="translate(263.622,-41.9911)">
+		<title>Sheet.208</title>
+		<desc>Stop bit</desc>
+		<v:userDefs></v:userDefs>
+		<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+		<v:textRect  width="21.65" height="10.8938" cx="10.8195" cy="348.885"></v:textRect>
+		<rect x="0" y="343.44" fill="none" width="21.64" height="10.891"/>
+		<text transform="matrix(1 0 0 1 4.6505 347.0897)" font-family="'ArialMT'" font-size="5.9999">Stop</text>
+		<text transform="matrix(1 0 0 1 7.6505 354.2899)" font-family="'ArialMT'" font-size="5.9999">bit</text>
+		<v:paragraph  v:horizAlign="1"></v:paragraph>
+		<v:tabList></v:tabList>
+		<v:newlineChar></v:newlineChar>
+	</g>
+	<g id="group209-495" transform="translate(285.79,-38.9563)">
+		<title>Sheet.209</title>
+		<g id="shape210-496">
+			<title>Sheet.210</title>
+			<path fill="none" d="M0.001,354.329h20.35H0.001z"/>
+		</g>
+		<g id="shape211-498">
+			<title>Sheet.211</title>
+			<path fill="none" d="M0.001,354.329h20.35H0.001z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0.001,354.329h20.35"/>
+		</g>
+	</g>
+	<g id="group212-501" transform="translate(283.11,-113.384)">
+		<title>Sheet.212</title>
+		<g id="shape213-502">
+			<title>Sheet.213</title>
+			<path fill="none" d="M0,354.329h40.04H0z"/>
+		</g>
+		<g id="shape214-504">
+			<title>Sheet.214</title>
+			<path fill="none" d="M0,354.329h40.04H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,354.329h40.04"/>
+		</g>
+	</g>
+	<g id="group215-507" transform="translate(242.025,-89.3394)">
+		<title>Sheet.215</title>
+		<g id="shape216-508">
+			<title>Sheet.216</title>
+			<path fill="none" d="M0,354.33H58.45H0z"/>
+		</g>
+		<g id="shape217-510">
+			<title>Sheet.217</title>
+			<path fill="none" d="M0,354.33H58.45H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,354.33H58.45"/>
+		</g>
+	</g>
+	<g id="group218-513" transform="translate(39.6852,-87.163)">
+		<title>Sheet.218</title>
+		<g id="shape219-514">
+			<title>Sheet.219</title>
+			<path fill="none" d="M192.151,352.149H182.05V335.2h-10.67v17.359h-10.67V335.2h-10.67v17.359h-10.67V335.2H128.7v17.71h-10.67
+				V335.2h-10.67v18.42H96.69V335.2H86.03v19.13H75.36V335.2H64.69v19.13H54.02V335.2H43.35v18.779H11.34H0L192.151,352.149z"/>
+		</g>
+		<g id="shape220-516">
+			<title>Sheet.220</title>
+			<path fill="none" d="M192.151,352.149H182.05V335.2h-10.67v17.359h-10.67V335.2h-10.67v17.359h-10.67V335.2H128.7v17.71h-10.67
+				V335.2h-10.67v18.42H96.69V335.2H86.03v19.13H75.36V335.2H64.69v19.13H54.02V335.2H43.35v18.779H11.34H0L192.151,352.149z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M192.151,352.149H182.05V335.2h-10.67v17.359h-10.67V335.2h-10.67v17.359h-10.67V335.2H128.7v17.71h-10.67V335.2h-10.67v18.42
+				H96.69V335.2H86.03v19.13H75.36V335.2H64.69v19.13H54.02V335.2H43.35v18.779H11.34H0"/>
+		</g>
+	</g>
+	<g id="group221-519" transform="translate(300.472,-89.3394)">
+		<title>Sheet.221</title>
+		<g id="shape222-520">
+			<title>Sheet.222</title>
+			<path fill="none" d="M0.001,354.33h22.68H0.001z"/>
+		</g>
+		<g id="shape223-522">
+			<title>Sheet.223</title>
+			<path fill="none" d="M0.001,354.33h22.68H0.001z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0.001,354.33h22.68"/>
+		</g>
+	</g>
+	<g id="group224-525" transform="translate(319.747,-129.825)">
+		<title>Sheet.224</title>
+		<g id="shape225-526">
+			<title>Sheet.225</title>
+			<path fill="none" d="M0,354.33h5.17H0z"/>
+		</g>
+		<g id="shape226-528">
+			<title>Sheet.226</title>
+			<path fill="none" d="M0,354.33h5.17H0z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,354.33h5.17"/>
+		</g>
+	</g>
+	<g id="shape227-531" transform="translate(328.819,452.126) rotate(180)">
+		<title>Sheet.227</title>
+		<path fill="none" d="M0,354.33h65.78H0z"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+			M0,354.33h65.78"/>
+	</g>
+</g>
+</svg>

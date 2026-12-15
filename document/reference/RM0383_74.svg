@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 13.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg version="1.0" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="258.928px" height="104.861px" viewBox="0 0 258.928 104.861" enable-background="new 0 0 258.928 104.861"
+	 xml:space="preserve">
+<rect x="144.319" y="0.875" fill="none" stroke="#000000" stroke-width="1.75" width="70.5" height="97.875"/>
+<polygon fill="none" stroke="#000000" stroke-width="1.75" points="103.819,93.946 95.194,99.5 95.194,58.25 103.819,65.245 "/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="145.099" y1="71.623" x2="103.642" y2="71.623"/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="95.67" y1="64.05" x2="84.106" y2="64.05"/>
+<line fill="none" stroke="#000000" stroke-width="0.75" x1="95.67" y1="90.757" x2="81.408" y2="90.757"/>
+<polyline fill="none" stroke="#000000" stroke-width="0.75" points="119.587,57.272 100.453,57.272 100.453,62.057 "/>
+<text transform="matrix(1 0 0 1 176.9875 11.032)" font-family="'Helvetica'" font-size="7.5">TIM11</text>
+<text transform="matrix(1 0 0 1 148.2874 74.8113)" font-family="'Helvetica'" font-size="7.5">TI1</text>
+<text transform="matrix(1 0 0 1 87.6965 54.0828)" font-family="'Helvetica'" font-size="7.5">TI1_RMP[1:0]</text>
+<text transform="matrix(1 0 0 1 57.0002 66.8386)" font-family="'Helvetica'" font-size="7.5">GPIO</text>
+<text transform="matrix(1 0 0 1 16.7278 93.946)" font-family="'Helvetica'" font-size="7.5">HSE_RTC(1 MHz)</text>
+<rect x="79.323" y="61.658" fill="none" stroke="#000000" stroke-width="0.75" width="4.781" height="4.783"/>
+<text transform="matrix(1 0 0 1 237.5793 103.5125)" font-family="'Helvetica'" font-size="6">ai18433</text>
+</svg>

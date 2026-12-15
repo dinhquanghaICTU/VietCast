@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 13.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="460.629px" height="255.118px" viewBox="0 0 460.629 255.118" enable-background="new 0 0 460.629 255.118"
+	 xml:space="preserve">
+<g>
+	<text transform="matrix(1 0 0 1 357.3625 101.6807)" fill="#010101" font-family="'ArialMT'" font-size="8">External clock</text>
+	<text transform="matrix(1 0 0 1 357.3625 111.2793)" fill="#010101" font-family="'ArialMT'" font-size="8">mode 1</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 378.7639 114.3516)" fill="#010101" font-family="'ArialMT'" font-size="8"> </text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 357.3625 146.0356)" fill="#010101" font-family="'ArialMT'" font-size="8">Internal clock</text>
+	<text transform="matrix(1 0 0 1 357.3625 155.6353)" fill="#010101" font-family="'ArialMT'" font-size="8">mode</text>
+</g>
+<g>
+	<g>
+		<text transform="matrix(1 0 0 1 303.5051 101.6807)" fill="#010101" font-family="'ArialMT'" font-size="8">TRGI</text>
+	</g>
+</g>
+<g>
+	<g>
+		<text transform="matrix(1 0 0 1 296.3313 145.5298)" fill="#010101" font-family="'ArialMT'" font-size="8">CK_INT</text>
+	</g>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 420.0715 108.5786)" fill="#010101" font-family="'ArialMT'" font-size="8">CK_PSC</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 355.2336 202.7173)" fill="#010101" font-family="'ArialMT'" font-size="8">TIMx_SMCR</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 383.1174 188.8696)" fill="#010101" font-family="'ArialMT'" font-size="8">SMS[2:0]</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 229.2678 79.6152)" fill="#010101" font-family="'ArialMT'" font-size="8">ITRx</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 229.2781 93.085)" fill="#010101" font-family="'ArialMT'" font-size="8">TI1_ED</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 229.2781 108.1182)" fill="#010101" font-family="'ArialMT'" font-size="8">TI1FP1</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 229.2781 122.3975)" fill="#010101" font-family="'ArialMT'" font-size="8">TI2FP2</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 251.259 23.5391)" fill="#010101" font-family="'ArialMT'" font-size="8">TIMx_SMCR</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 261.052 38.1992)" fill="#010101" font-family="'ArialMT'" font-size="8">TS[2:0]</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 29.9148 123.1992)" fill="#010101" font-family="'ArialMT'" font-size="8">TI2</text>
+</g>
+<text id="SVGID_18_" transform="matrix(1 0 0 1 200.3479 121.3516)" fill="#010101" font-family="'ArialMT'" font-size="8">0</text>
+<text id="SVGID_19_" transform="matrix(1 0 0 1 200.3479 133.7114)" fill="#010101" font-family="'ArialMT'" font-size="8">1</text>
+<g>
+	<text transform="matrix(1 0 0 1 182.5271 175.2993)" fill="#010101" font-family="'ArialMT'" font-size="8">TIMx_CCER</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 193.1824 161.5161)" fill="#010101" font-family="'ArialMT'" font-size="8">CC2P</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 64.9573 127.4961)" fill="#010101" font-family="'ArialMT'" font-size="8">Filter</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 59.8923 160.5161)" fill="#010101" font-family="'ArialMT'" font-size="8">ICF[3:0]</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 49.1106 176.1606)" fill="#010101" font-family="'ArialMT'" font-size="8">TIMx_CCMR1</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 116.1995 122.5664)" fill="#010101" font-family="'ArialMT'" font-size="8">Edge</text>
+	<text transform="matrix(1 0 0 1 111.0891 132.1665)" fill="#010101" font-family="'ArialMT'" font-size="8">detector</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 149.7766 115.8086)" fill="#010101" font-family="'ArialMT'" font-size="8">TI2F_Rising</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 148.5906 138.0825)" fill="#010101" font-family="'ArialMT'" font-size="8">TI2F_Falling</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 265.3313 127.0264)" fill="#010101" font-family="'ArialMT'" font-size="8">110</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 265.7922 84.2139)" fill="#010101" font-family="'ArialMT'" font-size="8">0xx</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 265.3313 98.8477)" fill="#010101" font-family="'ArialMT'" font-size="8">100</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 265.3313 112.3975)" fill="#010101" font-family="'ArialMT'" font-size="8">101</text>
+</g>
+<text id="SVGID_33_" transform="matrix(1 0 0 1 424.0803 250.9019)" fill="#010101" font-family="'ArialMT'" font-size="6">MS31196V1</text>
+<rect x="53.56" y="113.908" fill="none" stroke="#231F20" stroke-width="0.5" width="40.233" height="22.606"/>
+<rect x="53.943" y="149.924" fill="none" stroke="#231F20" stroke-width="0.5" width="40.233" height="14.561"/>
+<rect x="105.287" y="113.907" fill="none" stroke="#231F20" stroke-width="0.5" width="40.231" height="22.607"/>
+<rect x="183.836" y="150.69" fill="none" stroke="#231F20" stroke-width="0.5" width="40.23" height="14.563"/>
+<rect x="254.607" y="27.562" fill="none" stroke="#231F20" stroke-width="0.5" width="40.23" height="14.561"/>
+<rect x="379.142" y="179.057" fill="none" stroke="#231F20" stroke-width="0.5" width="40.231" height="14.561"/>
+<polygon fill="none" stroke="#231F20" stroke-width="0.5" points="198.623,104.516 198.623,144.202 208.127,135.696 208.127,113.02 
+	"/>
+<polygon fill="none" stroke="#231F20" stroke-width="0.5" points="263.468,60.39 263.468,162.438 283.311,139.76 283.311,83.067 "/>
+<polygon fill="none" stroke="#231F20" stroke-width="0.5" points="351.692,48.831 351.692,173.69 414.056,145.208 414.056,77.177 
+	"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="226.969" y1="81.839" x2="263.819" y2="81.839"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="226.969" y1="96.012" x2="263.819" y2="96.012"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="226.969" y1="110.185" x2="263.819" y2="110.185"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="208.127" y1="124.359" x2="263.819" y2="124.359"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="283.662" y1="104.516" x2="351.692" y2="104.516"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="292.166" y1="149.872" x2="351.692" y2="149.872"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="275.157" y1="42.154" x2="275.157" y2="73.335"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="399.32" y1="152.06" x2="399.32" y2="178.84"/>
+<g>
+	<g>
+		<line fill="none" stroke="#231F20" stroke-width="0.5" x1="414.056" y1="111.487" x2="454.072" y2="111.487"/>
+		<polygon fill="#231F20" points="453.634,112.988 456.224,111.492 453.634,109.996 		"/>
+	</g>
+</g>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="145.765" y1="118.689" x2="198.623" y2="118.689"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="198.544" y1="130.09" x2="145.544" y2="130.09"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="203.044" y1="139.84" x2="203.044" y2="150.34"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="105.294" y1="125.84" x2="93.544" y2="125.84"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="53.294" y1="125.34" x2="18.044" y2="125.34"/>
+<rect x="10.544" y="120.59" fill="none" stroke="#231F20" stroke-width="0.5" width="7.75" height="8.75"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="73.544" y1="136.34" x2="73.544" y2="149.59"/>
+<g>
+	<g>
+		<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="329.042,144.34 333.042,144.34 333.042,141.59 		"/>
+		<polygon fill="#231F20" points="334.542,142.028 333.048,139.436 331.552,142.028 		"/>
+	</g>
+</g>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="333.042,140.34 333.042,137.59 336.542,137.59 "/>
+<g>
+	<g>
+		<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="329.042,101.34 333.042,101.34 333.042,98.59 		"/>
+		<polygon fill="#231F20" points="334.542,99.028 333.048,96.437 331.552,99.028 		"/>
+	</g>
+</g>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="333.042,97.34 333.042,94.59 336.542,94.59 "/>
+<text transform="matrix(1 0 0 1 292.6643 159.7856)" fill="#010101" font-family="'ArialMT'" font-size="8">(internal clock)</text>
+<g>
+	<g>
+		<g>
+			<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="315.109,71.326 319.109,71.326 319.109,68.576 			"/>
+			<polygon fill="#231F20" points="320.609,69.014 319.114,66.423 317.616,69.014 			"/>
+		</g>
+	</g>
+	<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="319.109,67.326 319.109,64.576 322.609,64.576 	"/>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 297.0051 70.085)" fill="#010101" font-family="'ArialMT'" font-size="8">TI1F</text>
+	<g>
+		<text transform="matrix(1 0 0 1 327.0051 70.085)" fill="#010101" font-family="'ArialMT'" font-size="8">or</text>
+	</g>
+</g>
+<g>
+	<g>
+		<g>
+			<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="340.109,67.326 340.109,64.576 336.109,64.576 			"/>
+			<polygon fill="#231F20" points="338.616,66.888 340.114,69.479 341.609,66.888 			"/>
+		</g>
+	</g>
+	<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="343.609,71.326 340.109,71.326 340.109,68.576 	"/>
+</g>
+<g>
+	<g>
+		<g>
+			<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="314.609,61.326 318.609,61.326 318.609,58.576 			"/>
+			<polygon fill="#231F20" points="320.109,59.014 318.614,56.423 317.116,59.014 			"/>
+		</g>
+	</g>
+	<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="318.609,57.326 318.609,54.576 322.109,54.576 	"/>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 296.5051 60.085)" fill="#010101" font-family="'ArialMT'" font-size="8">TI2F</text>
+	<g>
+		<text transform="matrix(1 0 0 1 326.5051 60.085)" fill="#010101" font-family="'ArialMT'" font-size="8">or</text>
+	</g>
+	<g>
+		<text transform="matrix(1 0 0 1 287.2551 63.585)" fill="#010101" font-family="'ArialMT'" font-size="8">or</text>
+	</g>
+</g>
+<g>
+	<g>
+		<g>
+			<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="339.609,57.326 339.609,54.576 335.609,54.576 			"/>
+			<polygon fill="#231F20" points="338.116,56.888 339.614,59.479 341.109,56.888 			"/>
+		</g>
+	</g>
+	<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="343.109,61.326 339.609,61.326 339.609,58.576 	"/>
+</g>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="297.609" y1="73.516" x2="351.442" y2="73.516"/>
+<g>
+	<text transform="matrix(1 0 0 1 357.344 71.8125)" fill="#010101" font-family="'ArialMT'" font-size="8">Encoder</text>
+	<text transform="matrix(1 0 0 1 357.344 81.4121)" fill="#010101" font-family="'ArialMT'" font-size="8">mode </text>
+</g>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="226.969" y1="135.684" x2="263.819" y2="135.684"/>
+<g>
+	<text transform="matrix(1 0 0 1 230.7781 133.397)" fill="#010101" font-family="'ArialMT'" font-size="8">ETRF</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 266.303 136.9263)" fill="#010101" font-family="'ArialMT'" font-size="8">111</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 357.012 122.7524)" fill="#010101" font-family="'ArialMT'" font-size="8">External clock</text>
+	<text transform="matrix(1 0 0 1 357.012 132.3511)" fill="#010101" font-family="'ArialMT'" font-size="8">mode 2</text>
+</g>
+<g>
+	<text transform="matrix(1 0 0 1 378.4143 135.4233)" fill="#010101" font-family="'ArialMT'" font-size="8"> </text>
+</g>
+<g>
+	<g>
+		<text transform="matrix(1 0 0 1 303.1545 123.6807)" fill="#010101" font-family="'ArialMT'" font-size="8">ETRF</text>
+	</g>
+</g>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="297.484" y1="126.516" x2="351.342" y2="126.516"/>
+<g>
+	<g>
+		<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="328.692,123.34 332.692,123.34 332.692,120.59 		"/>
+		<polygon fill="#231F20" points="334.192,121.028 332.698,118.437 331.201,121.028 		"/>
+	</g>
+</g>
+<polyline fill="none" stroke="#231F20" stroke-width="0.5" points="332.692,119.34 332.692,116.59 336.192,116.59 "/>
+<g>
+	<text transform="matrix(1 0 0 1 355.3176 188.8696)" fill="#010101" font-family="'ArialMT'" font-size="8">ECE</text>
+</g>
+<rect x="351.342" y="179.057" fill="none" stroke="#231F20" stroke-width="0.5" width="23.224" height="14.561"/>
+<line fill="none" stroke="#231F20" stroke-width="0.5" x1="365.516" y1="167.56" x2="365.516" y2="178.84"/>
+</svg>
