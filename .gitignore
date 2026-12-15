@@ -1,0 +1,3 @@
+build/
+agent/logs/*.log
+*.lst
