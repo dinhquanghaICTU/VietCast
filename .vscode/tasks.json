@@ -7,7 +7,7 @@
             "command": "./scripts/run.sh",
             "args": ["build"],
             "options": {
-                "cwd": "${workspaceFolder}"
+                "cwd": "${workspaceFolder}/firmware/HANDLE_AUDIO"
             },
             "group": {
                 "kind": "build",
@@ -21,7 +21,7 @@
             "command": "./scripts/run.sh",
             "args": ["rebuild"],
             "options": {
-                "cwd": "${workspaceFolder}"
+                "cwd": "${workspaceFolder}/firmware/HANDLE_AUDIO"
             },
             "problemMatcher": ["$gcc"]
         }

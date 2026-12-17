@@ -27,3 +27,9 @@ Base firmware template: STM32F4xx StdPeriph + FreeRTOS running two demo tasks (L
 (`RM0383_<n>_<name>.md`, index in `index.md`; the .zip is the original). Chapters are large (0.2–0.7 MB):
 use `grep -n` to find the register/section, then read only that range. Prefer these docs over memory for
 register, clock-tree, DMA-mapping, and peripheral-bus questions.
+
+## Product Spec (VietCast AI)
+- Full system spec: `document/notes/t_i_li_u_ng_c_nh_d_n_cho_ai_coding_agent.md`
+- Role of STM32F411CEU6: Hard Real-Time Audio Core (USB Audio Class 2-way, I2S DMA double-buffer 48 kHz, DSP Mixer/EQ/Echo/Noise Gate/Limiter, ADC potentiometers + buttons, UART binary protocol `[0xAA][CMD][PARAM][VAL_2B][CRC8][0x55]` + ACK/NACK with ESP32-S3).
+- Hard rules: Never call printf/blocking/delay inside I2S/USB audio ISRs; clamp 16-bit PCM to `[-32768, 32767]`; linear-ramp gain changes; 200–300 ms anti-pop mute on boot.
+- Clock note: When enabling USB Audio, switch PLL to `M=25, N=192, P=2, Q=4` (SYSCLK 96 MHz, exact 48 MHz USB) and use PLLI2S for 48 kHz I2S.

@@ -1,11 +1,9 @@
 {
     "cmake.configureOnOpen": false,
-    "C_Cpp.default.compileCommands": "${workspaceFolder}/compile_commands.json",
     "C_Cpp.intelliSenseEngine": "default",
-    "clangd.arguments": [
-        "--compile-commands-dir=${workspaceFolder}",
-        "--query-driver=/usr/bin/arm-none-eabi-gcc"
-    ],
+    "C_Cpp.autocomplete": "default",
+    "C_Cpp.errorSquiggles": "enabled",
     "cortex-debug.gdbPath": "/usr/bin/gdb-multiarch",
-    "cortex-debug.openocdPath": "/usr/bin/openocd"
+    "cortex-debug.openocdPath": "/usr/bin/openocd",
+    "cmake.sourceDirectory": "/home/quanghaictu/DATN_KS/firmware/AI_AGENT"
 }

@@ -1,0 +1,19 @@
+{
+    "configurations": [
+        {
+            "name": "ESP32-S3 (AI_AGENT)",
+            "includePath": [
+                "${workspaceFolder}/main",
+                "${workspaceFolder}/components/**",
+                "${workspaceFolder}/build/config",
+                "/home/quanghaictu/esp/esp-idf/components/**"
+            ],
+            "compilerPath": "/home/quanghaictu/.espressif/tools/xtensa-esp-elf/esp-13.2.0_20250707/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc",
+            "cStandard": "c17",
+            "cppStandard": "c++20",
+            "intelliSenseMode": "gcc-x64",
+            "compileCommands": "${workspaceFolder}/build/compile_commands.json"
+        }
+    ],
+    "version": 4
+}
