@@ -12,6 +12,7 @@
                 "${workspaceFolder}/firmware/AI_AGENT/components/**",
                 "${workspaceFolder}/firmware/AI_AGENT/middle/**",
                 "${workspaceFolder}/firmware/AI_AGENT/hardware/**",
+                "${workspaceFolder}/firmware/AI_AGENT/managed_components/**",
                 "${workspaceFolder}/firmware/AI_AGENT/build/config",
                 "/home/quanghaictu/esp/esp-idf/components/**"
             ],
