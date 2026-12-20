@@ -1,11 +1,9 @@
 
 #include "stdbool.h"
 
+#include "config.h"
 #include "led_status.h"
 #include "led_strip.h"
-
-
-#define LED_RGB_GPIO  48  
 
 void led_status_init();
 

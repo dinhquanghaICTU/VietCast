@@ -26,3 +26,8 @@
 - Replaced `CMakeLists.txt` with `Makefile` (auto-discovers `.c` and `inc/` under `Core/Src`, `hardware/`, `middle/`, `application/`).
 - Restored `scripts/run.sh` to build via `make` and regenerate `compile_commands.json`.
 - Added missing `#include <stdint.h>` to `middle/delay/inc/delay.h`.
+
+## 2026-12-17 – Relocate project to `firmware/HANDLE_AUDIO`
+- Moved STM32F411 project one level down into `firmware/HANDLE_AUDIO/` alongside `firmware/AI_AGENT/` (ESP32-S3).
+- Synced root `.vscode/` (`c_cpp_properties.json`, `tasks.json`, `launch.json`, `settings.json`) to support both `HANDLE_AUDIO` (STM32F411 + OpenOCD debug) and `AI_AGENT` (ESP32-S3) from workspace root.
+- Verified clean rebuild (`./scripts/run.sh rebuild`): Flash 4004 bytes (0.76%), SRAM 1824 bytes (1.39%), 0 warnings.

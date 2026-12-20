@@ -4,3 +4,4 @@ sdkconfig.old
 compile_commands.json
 agent/logs/*.log
 document/esp_idf_components
+main/config.h

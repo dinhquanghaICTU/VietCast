@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>VietCast AI — Thu thập dữ liệu giọng nói</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface2: #273549;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #3b82f6;
+      --primary-hover: #2563eb;
+      --success: #22c55e;
+      --danger: #ef4444;
+      --warning: #f59e0b;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+    .container { max-width: 780px; margin: 0 auto; padding: 14px 14px 48px; }
+    header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+      padding-bottom: 12px; border-bottom: 1px solid var(--border); margin-bottom: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-icon {
+      width: 40px; height: 40px; border-radius: 11px;
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      display: flex; align-items: center; justify-content: center; font-size: 20px;
+    }
+    .brand h1 { margin: 0; font-size: 18px; line-height: 1.2; }
+    .brand p { margin: 0; font-size: 12px; color: var(--muted); }
+    .tabs { display: flex; gap: 6px; background: var(--surface); padding: 4px; border-radius: 10px; border: 1px solid var(--border); }
+    .tab-btn {
+      border: none; background: transparent; color: var(--muted); font-size: 13px; font-weight: 600;
+      padding: 7px 14px; border-radius: 8px; cursor: pointer; transition: 0.15s;
+    }
+    .tab-btn.active { background: var(--primary); color: #fff; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 16px; margin-bottom: 14px;
+    }
+    .card h2 { margin: 0 0 10px; font-size: 15px; display: flex; align-items: center; gap: 8px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    @media (min-width: 540px) { .grid-3 { grid-template-columns: 2fr 1fr 1fr; } }
+    label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; font-weight: 500; }
+    input, select {
+      width: 100%; padding: 10px 12px; border-radius: 9px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--text); font-size: 14px; outline: none;
+    }
+    input:focus, select:focus { border-color: var(--primary); }
+
+    /* Step Pills */
+    .steps-bar {
+      display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 12px;
+      scrollbar-width: none;
+    }
+    .steps-bar::-webkit-scrollbar { display: none; }
+    .step-pill {
+      flex: 0 0 auto; border: 1px solid var(--border); background: var(--surface2);
+      color: var(--muted); border-radius: 999px; padding: 7px 13px; font-size: 12px; font-weight: 600;
+      cursor: pointer; display: flex; align-items: center; gap: 5px; transition: 0.15s;
+    }
+    .step-pill.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .step-pill.done { border-color: var(--success); color: var(--success); }
+    .step-pill.active.done { background: var(--success); color: #052e16; }
+
+    /* Guide box with animated SVG */
+    .guide-wrap {
+      display: grid; grid-template-columns: 1fr; gap: 14px; align-items: center;
+      background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px;
+      margin-bottom: 14px;
+    }
+    @media (min-width: 560px) { .guide-wrap { grid-template-columns: 165px 1fr; } }
+    .guide-svg-box {
+      display: flex; align-items: center; justify-content: center;
+      background: var(--surface); border-radius: 10px; padding: 10px; min-height: 125px;
+    }
+    .badge {
+      display: inline-block; font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px;
+      background: rgba(59,130,246,0.18); color: #93c5fd; margin-bottom: 6px;
+    }
+    .badge.unknown { background: rgba(245,158,11,0.18); color: #fcd34d; }
+    .badge.noise { background: rgba(168,85,247,0.18); color: #d8b4fe; }
+    .guide-title { font-size: 16px; font-weight: 700; margin: 0 0 6px; }
+    .guide-desc { font-size: 13px; color: var(--muted); margin: 0 0 8px; }
+    .phrase-box {
+      background: rgba(34,197,94,0.1); border: 1px dashed rgba(34,197,94,0.45);
+      border-radius: 9px; padding: 9px 12px; font-size: 14px; color: #86efac; font-weight: 600;
+    }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+    .chip {
+      background: var(--surface2); border: 1px solid var(--border); color: var(--text);
+      padding: 4px 9px; border-radius: 999px; font-size: 12px;
+    }
+
+    /* Recorder panel */
+    .rec-panel { text-align: center; padding: 10px 0 4px; }
+    canvas#wave {
+      width: 100%; height: 74px; background: var(--bg); border: 1px solid var(--border);
+      border-radius: 10px; display: block; margin-bottom: 12px;
+    }
+    .timer { font-size: 28px; font-weight: 700; font-variant-numeric: tabular-nums; margin-bottom: 4px; }
+    .rec-hint { font-size: 12px; color: var(--muted); margin-bottom: 14px; min-height: 18px; }
+    .btn-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .btn {
+      border: none; border-radius: 11px; padding: 12px 20px; font-size: 14px; font-weight: 700;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 8px; transition: 0.15s;
+    }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-rec { background: var(--danger); color: #fff; min-width: 170px; justify-content: center; }
+    .btn-rec.recording { animation: pulse 1.2s infinite; }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover:not(:disabled) { background: var(--primary-hover); }
+    .btn-success { background: var(--success); color: #052e16; }
+    .btn-ghost { background: var(--surface2); color: var(--text); border: 1px solid var(--border); }
+    .btn-sm { padding: 6px 11px; font-size: 12px; border-radius: 8px; }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(239,68,68,0.65); }
+      50% { box-shadow: 0 0 0 12px rgba(239,68,68,0); }
+    }
+    .preview-box {
+      margin-top: 14px; padding: 12px; background: var(--bg); border: 1px solid var(--border);
+      border-radius: 10px; display: none;
+    }
+    .preview-box.show { display: block; }
+    audio { width: 100%; margin-bottom: 10px; height: 40px; }
+
+    /* Toast */
+    .toast {
+      position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%);
+      background: #052e16; border: 1px solid var(--success); color: #bbf7d0;
+      padding: 10px 18px; border-radius: 10px; font-size: 13px; font-weight: 600;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.45); display: none; z-index: 99; max-width: 92vw; text-align: center;
+    }
+    .toast.err { background: #450a0a; border-color: var(--danger); color: #fecaca; }
+    .toast.show { display: block; }
+
+    /* Stats & Admin */
+    .stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 14px; }
+    @media (min-width: 560px) { .stat-grid { grid-template-columns: repeat(4, 1fr); } }
+    .stat-box { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
+    .stat-box .num { font-size: 22px; font-weight: 800; }
+    .stat-box .lbl { font-size: 12px; color: var(--muted); }
+    .prog-row { margin-bottom: 10px; }
+    .prog-top { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 4px; }
+    .prog-bar { height: 8px; background: var(--bg); border-radius: 999px; overflow: hidden; }
+    .prog-fill { height: 100%; background: var(--primary); transition: width 0.3s; }
+    .rec-list { display: flex; flex-direction: column; gap: 8px; }
+    .rec-item {
+      background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px;
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    .rec-item-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; font-size: 13px; }
+    .rec-meta { font-size: 11px; color: var(--muted); }
+    .hidden { display: none !important; }
+
+    /* SVG Guide Animations */
+    @keyframes wavePulse { 0%, 100% { opacity: 0.25; transform: scale(0.92); } 50% { opacity: 1; transform: scale(1.06); } }
+    .anim-wave { transform-box: fill-box; transform-origin: center; animation: wavePulse 1.6s ease-in-out infinite; }
+    .anim-wave-2 { transform-box: fill-box; transform-origin: center; animation: wavePulse 1.6s ease-in-out 0.35s infinite; }
+    .anim-wave-3 { transform-box: fill-box; transform-origin: center; animation: wavePulse 1.6s ease-in-out 0.7s infinite; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="brand-icon">🎙️</div>
+        <div>
+          <h1>VietCast AI — Thu Data</h1>
+          <p>Chuẩn WAV 16 kHz Mono cho TinyML (Edge Impulse)</p>
+        </div>
+      </div>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="collect">Thu mẫu</button>
+        <button class="tab-btn" data-tab="admin">Kho dữ liệu</button>
+      </div>
+    </header>
+
+    <!-- ==================== TAB 1: COLLECT ==================== -->
+    <section id="tab-collect">
+      <!-- Speaker Info -->
+      <div class="card">
+        <h2>👤 Thông tin người đọc (chỉ nhập 1 lần)</h2>
+        <div class="grid-3">
+          <div>
+            <label for="speaker">Tên của bạn *</label>
+            <input id="speaker" type="text" placeholder="VD: Hai, Minh, Lan..." autocomplete="name" />
+          </div>
+          <div>
+            <label for="gender">Giới tính</label>
+            <select id="gender">
+              <option value="nam">Nam</option>
+              <option value="nu">Nữ</option>
+            </select>
+          </div>
+          <div>
+            <label for="region">Giọng vùng miền</label>
+            <select id="region">
+              <option value="bac">Miền Bắc</option>
+              <option value="trung">Miền Trung</option>
+              <option value="nam">Miền Nam</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step Wizard -->
+      <div class="card">
+        <div class="steps-bar" id="steps-bar"></div>
+
+        <!-- Visual Guide -->
+        <div class="guide-wrap">
+          <div class="guide-svg-box" id="guide-svg"></div>
+          <div>
+            <span class="badge" id="guide-badge"></span>
+            <h3 class="guide-title" id="guide-title"></h3>
+            <p class="guide-desc" id="guide-desc"></p>
+            <div class="phrase-box" id="guide-phrase"></div>
+            <div class="chips" id="guide-chips"></div>
+          </div>
+        </div>
+
+        <!-- Recorder -->
+        <div class="rec-panel">
+          <canvas id="wave" width="700" height="74"></canvas>
+          <div class="timer" id="timer">00:00</div>
+          <div class="rec-hint" id="rec-hint">Bấm "Bắt đầu ghi âm", đọc đúng hướng dẫn rồi bấm "Dừng"</div>
+
+          <div class="btn-row">
+            <button id="btn-rec" class="btn btn-rec">⏺️ Bắt đầu ghi âm</button>
+            <button id="btn-next" class="btn btn-ghost">Bước tiếp theo →</button>
+          </div>
+
+          <div id="preview-box" class="preview-box">
+            <audio id="preview-audio" controls playsinline></audio>
+            <div class="btn-row">
+              <button id="btn-upload" class="btn btn-success">☁️ Gửi lên Server</button>
+              <button id="btn-retry" class="btn btn-ghost">🔄 Ghi lại</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: ADMIN / DATASET ==================== -->
+    <section id="tab-admin" class="hidden">
+      <div class="card">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;">
+          <h2 style="margin:0;">📊 Tiến độ Dataset trên Server</h2>
+          <div style="display:flex;gap:8px;">
+            <button id="btn-refresh" class="btn btn-ghost btn-sm">🔄 Làm mới</button>
+            <a href="/api/export.zip" class="btn btn-primary btn-sm" style="text-decoration:none;">📦 Tải tất cả (.ZIP)</a>
+          </div>
+        </div>
+
+        <div class="stat-grid">
+          <div class="stat-box"><div class="num" id="st-total">0</div><div class="lbl">Tổng file WAV</div></div>
+          <div class="stat-box"><div class="num" id="st-speakers">0</div><div class="lbl">Người tham gia</div></div>
+          <div class="stat-box"><div class="num" id="st-wake">0</div><div class="lbl">File hey_vietcast</div></div>
+          <div class="stat-box"><div class="num" id="st-unk">0</div><div class="lbl">File unknown + noise</div></div>
+        </div>
+
+        <div id="prog-bars"></div>
+      </div>
+
+      <div class="card">
+        <h2>🎧 Danh sách bản ghi gần nhất</h2>
+        <div id="rec-list" class="rec-list"></div>
+      </div>
+    </section>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

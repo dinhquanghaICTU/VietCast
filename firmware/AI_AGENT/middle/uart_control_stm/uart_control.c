@@ -1,16 +1,11 @@
 #include "driver/uart.h"
-
 #include "driver/gpio.h"
 #include <string.h>
-
-#define STM_UART_PORT   UART_NUM_1
-#define STM_UART_TX     GPIO_NUM_17
-#define STM_UART_RX     GPIO_NUM_18
-
+#include "config.h"
 
 void uart_control_init(){
     uart_config_t cfg ={
-        .baud_rate = 115200,
+        .baud_rate = STM_UART_BAUD,
         .data_bits = UART_DATA_8_BITS, 
         .parity = UART_PARITY_DISABLE, 
         .stop_bits = UART_STOP_BITS_1,

@@ -4,11 +4,7 @@
 #include <stddef.h>
 #include <stdint.h>
 #include "esp_err.h"
-
-#define INMP441_SAMPLE_RATE     16000
-#define INMP441_SCK_PIN         4   /* BCLK */
-#define INMP441_WS_PIN          5   /* LRCK */
-#define INMP441_SD_PIN          6   /* DOUT -> ESP32 DIN */
+#include "config.h"
 
 esp_err_t inmp441_init(void);
 int inmp441_read(int16_t *out_pcm16, size_t sample_count);
