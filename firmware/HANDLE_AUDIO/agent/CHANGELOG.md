@@ -61,3 +61,17 @@
 - Added S command: handshake at 115200 then switch USART1 to 460800 and stream processed mono PCM16/16 kHz through a 4096-sample SPSC ring; audio ISR does not transmit UART. Text statistics are suppressed in streaming mode. Reset board to return to 115200 after playback.
 - Added scripts/stream_wm8978.py for live computer playback via paplay/aplay, timeout detection and Ctrl+C cleanup. RX ring overflow increments stream_dropped (inspect with debugger).
 - Firmware build and Python syntax checks passed; live physical playback not verified. Build log /tmp/wm_stream_build.log.
+
+## 2026-12-22 – Software Noise Gate + Echo Low-Pass Damping
+- Added smooth software Noise Gate (`apply_noise_gate`) before `apply_echo` in `Core/Src/main.c`: envelope follower, hysteresis (`open=650`, `close=350`), `150 ms` hold, smooth attack/release gain ramping down to `-34 dB` floor (`0.02f`) when silent.
+- Added first-order Low-Pass damping filter (`ECHO_LPF_K = 0.55f`, ~3.2 kHz @ 16 kHz) inside `apply_echo` to warm up echo repeats and suppress recurring hiss.
+- Build passed via `./scripts/run.sh build` (0 warnings): Flash 14656 B (2.80%), SRAM 117372 B (89.55%).
+
+## 2026-12-22 – Clean `main.c` base with production `SystemClock_Init()`
+- Cleaned out temporary WM8978 test code from `Core/Src/main.c` for modular rebuild (`hardware/WM8978`).
+- Added `SystemClock_Init()` (HSE 25 MHz -> Main PLL M=25/N=192/P=2/Q=4: SYSCLK 96 MHz, APB1 48 MHz, APB2 96 MHz, exact USB 48 MHz; PLLI2S M=25/N=258/R=3 = 86 MHz for accurate 48 kHz & 16 kHz I2S, 0.018% error).
+- Build passed via `./scripts/run.sh build` (0 warnings): Flash 8020 B (1.53%), SRAM 1944 B (1.48%).
+
+## 2026-12-22 – Modular `middle/DMA` (`dma_manager`)
+- Created `middle/DMA/inc/dma_manager.h` and `middle/DMA/src/dma_manager.c` covering I2S3 Full-Duplex Double-Buffer (`DMA1_Stream0 Ch3` RX IRQ prio 4 + `DMA1_Stream7 Ch0` TX, callback-based) and `ADC1` potentiometer circular scan (`DMA2_Stream0 Ch0`).
+- Build passed via `./scripts/run.sh build` (0 warnings): Flash 4624 B (0.88%), SRAM 1848 B (1.41%).

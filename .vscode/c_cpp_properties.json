@@ -1,29 +1,19 @@
 {
     "configurations": [
         {
-            "name": "ESP32-S3 (AI_AGENT)",
-            "compileCommands": "${workspaceFolder}/firmware/AI_AGENT/build/compile_commands.json",
-            "compilerPath": "/home/quanghaictu/.espressif/tools/xtensa-esp-elf/esp-13.2.0_20250707/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc",
+            "name": "DATN_KS (Auto: STM32 + ESP32)",
+            "compileCommands": [
+                "${workspaceFolder}/firmware/HANDLE_AUDIO/compile_commands.json",
+                "${workspaceFolder}/firmware/AI_AGENT/build/compile_commands.json"
+            ],
             "cStandard": "gnu17",
             "cppStandard": "gnu++20",
-            "intelliSenseMode": "linux-gcc-x64",
-            "includePath": [
-                "${workspaceFolder}/firmware/AI_AGENT/main",
-                "${workspaceFolder}/firmware/AI_AGENT/components/**",
-                "${workspaceFolder}/firmware/AI_AGENT/middle/**",
-                "${workspaceFolder}/firmware/AI_AGENT/hardware/**",
-                "${workspaceFolder}/firmware/AI_AGENT/managed_components/**",
-                "${workspaceFolder}/firmware/AI_AGENT/build/config",
-                "/home/quanghaictu/esp/esp-idf/components/**"
-            ],
             "browse": {
                 "path": [
-                    "${workspaceFolder}/firmware/AI_AGENT/main",
-                    "${workspaceFolder}/firmware/AI_AGENT/components",
-                    "${workspaceFolder}/firmware/AI_AGENT/build/config",
-                    "/home/quanghaictu/esp/esp-idf/components"
+                    "${workspaceFolder}/firmware/HANDLE_AUDIO",
+                    "${workspaceFolder}/firmware/AI_AGENT"
                 ],
-                "limitSymbolsToIncludedHeaders": false
+                "limitSymbolsToIncludedHeaders": true
             }
         },
         {
@@ -54,6 +44,35 @@
                     "${workspaceFolder}/firmware/HANDLE_AUDIO"
                 ],
                 "limitSymbolsToIncludedHeaders": true
+            }
+        },
+        {
+            "name": "ESP32-S3 (AI_AGENT)",
+            "compileCommands": "${workspaceFolder}/firmware/AI_AGENT/build/compile_commands.json",
+            "compilerPath": "/home/quanghaictu/.espressif/tools/xtensa-esp-elf/esp-13.2.0_20250707/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc",
+            "cStandard": "gnu17",
+            "cppStandard": "gnu++20",
+            "intelliSenseMode": "linux-gcc-x64",
+            "includePath": [
+                "${workspaceFolder}/firmware/AI_AGENT/main",
+                "${workspaceFolder}/firmware/AI_AGENT/app/**",
+                "${workspaceFolder}/firmware/AI_AGENT/components/**",
+                "${workspaceFolder}/firmware/AI_AGENT/middle/**",
+                "${workspaceFolder}/firmware/AI_AGENT/hardware/**",
+                "${workspaceFolder}/firmware/AI_AGENT/third_paty/**",
+                "${workspaceFolder}/firmware/AI_AGENT/managed_components/**",
+                "${workspaceFolder}/firmware/AI_AGENT/build/config",
+                "/home/quanghaictu/esp/esp-idf/components/**"
+            ],
+            "browse": {
+                "path": [
+                    "${workspaceFolder}/firmware/AI_AGENT/main",
+                    "${workspaceFolder}/firmware/AI_AGENT/app",
+                    "${workspaceFolder}/firmware/AI_AGENT/components",
+                    "${workspaceFolder}/firmware/AI_AGENT/build/config",
+                    "/home/quanghaictu/esp/esp-idf/components"
+                ],
+                "limitSymbolsToIncludedHeaders": false
             }
         }
     ],

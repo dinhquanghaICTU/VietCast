@@ -32,16 +32,20 @@ show_memory_usage() {
 
 update_compile_commands() {
     python3 - <<'PY' 2>/dev/null || true
-import json, subprocess, os, shlex
+import json, subprocess, os, shlex, shutil
 cwd = os.getcwd()
+cc_full = shutil.which('arm-none-eabi-gcc') or '/usr/bin/arm-none-eabi-gcc'
 out = subprocess.run(['make', '-n', '-B'], capture_output=True, text=True).stdout
 e = []
 for l in out.splitlines():
     l = l.strip()
     if 'arm-none-eabi-gcc' in l and ' -c ' in l:
-        f = [p for p in shlex.split(l) if p.endswith(('.c', '.s'))]
+        parts = shlex.split(l)
+        if parts and parts[0] == 'arm-none-eabi-gcc':
+            parts[0] = cc_full
+        f = [p for p in parts if p.endswith(('.c', '.s'))]
         if f:
-            e.append({'directory': cwd, 'command': l, 'file': os.path.abspath(f[0])})
+            e.append({'directory': cwd, 'command': ' '.join(shlex.quote(p) for p in parts), 'file': os.path.abspath(f[0])})
 if e:
     with open('compile_commands.json', 'w') as fp:
         json.dump(e, fp, indent=2)
