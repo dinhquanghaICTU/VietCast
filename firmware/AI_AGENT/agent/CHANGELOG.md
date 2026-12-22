@@ -17,3 +17,14 @@
 - Added `espressif/led_strip^2.5.0` dependency (`main/idf_component.yml`, downloaded to `managed_components/espressif__led_strip`) and added `managed_components/**` to `.vscode/c_cpp_properties.json`.
 - Completed `hardware/led_status/` (`led_status_init`, `led_status_set`, `led_set_status_state`, `led_get_status_state`) on GPIO48 with `m_led_t` states (`ONLINE`, `MQTT_ERR`, `BLE_DIS`, `WIFI_CONNETING`, `default` off).
 - Verified clean build (`vietcast_ai_agent.bin` 0x3e040 bytes, 76% app partition free, 0 errors).
+
+## 2026-12-21 – Button test entry point
+- Replaced the local WM8978 test entry point with a standalone button test using existing button_init, button_register_cb, and button_start_task APIs; hardware/button is unchanged.
+- Logs short presses on release and long presses after the configured 3000 ms on GPIO0.
+- Build passed via ./scripts/run.sh build; no hardware flash performed. Build log: /tmp/DATN_KS_button_test_build.log.
+- Previous local WM8978 main saved at /tmp/DATN_KS_main_wm8978_before_button_test.c.
+
+## 2026-12-22 – INMP441 microphone test
+- main/main.c now uses the existing INMP441 driver to continuously capture PCM and report average absolute amplitude, peak, and saturated sample count about every 500 ms.
+- Prints configured wiring at boot; no changes to the microphone driver.
+- Verified ./scripts/run.sh build passed; not flashed or tested on hardware. Build log: /tmp/DATN_KS_inmp441_test_build.log.

@@ -31,3 +31,33 @@
 - Moved STM32F411 project one level down into `firmware/HANDLE_AUDIO/` alongside `firmware/AI_AGENT/` (ESP32-S3).
 - Synced root `.vscode/` (`c_cpp_properties.json`, `tasks.json`, `launch.json`, `settings.json`) to support both `HANDLE_AUDIO` (STM32F411 + OpenOCD debug) and `AI_AGENT` (ESP32-S3) from workspace root.
 - Verified clean rebuild (`./scripts/run.sh rebuild`): Flash 4004 bytes (0.76%), SRAM 1824 bytes (1.39%), 0 warnings.
+
+## 2026-12-22 – Standalone WM8978 test in main.c
+- Added I2C1 control on PB6/PB7 (0x1A, bounded waits, checked ACKs) and I2S3 full-duplex audio: MCK PB10, BCLK PB3, WS PA4, DACDAT PB5, ADCDAT PB4 (AF7).
+- Uses PLLI2S (N=213, R=2, M=25), approximately 16000.6 Hz stereo PCM16, DMA1 RX stream0/channel3 and TX stream5/channel0. RX half/full IRQ processes only the completed half; no logging or blocking in the audio ISR.
+- Default mode averages ADC L/R and plays mono to both headphone outputs, with 300 ms startup silence and a gradual fade. Moderate mic PGA/headphone levels; optional WM_TEST_TONE=1 generates a ~1 kHz DAC test tone.
+- UART1 PA9/PA10 at 115200 reports input avg/peak, saturated sample count, and frame count each second. PC13 heartbeat indicates normal progress; rapid blink indicates I2C/clock/audio failure. USB CDC/audio is not part of this test.
+- Build passed via ./scripts/run.sh build with no compiler warnings: Flash 13200 B, static SRAM 6088 B. Verified strong DMA RX IRQ symbol and clock/PCM edge arithmetic; hardware operation is not yet verified and no flash performed.
+- Build log: agent/logs/20261222_wm8978_test_build.log. Previous main saved at /tmp/DATN_KS_stm32_main_before_wm8978.c.
+
+## 2026-12-22 – Record WM8978 audio to WAV over UART
+- USART1 command R captures 3 seconds of raw ADC mono PCM16 at 16 kHz into a static 96 KB SRAM buffer after startup warmup. The audio ISR only captures samples; main sends a bounded-length binary payload with byte-sum checksum and end marker while DMA loopback continues.
+- Added scripts/record_wm8978.py: sends R over a 115200 USB-UART adapter (PA9->RX, PA10<-TX, shared GND), validates header, length, checksum and trailer, saves WAV, and optionally plays it. --gain saves a separate amplified copy while preserving raw WAV; --no-play skips playback. Close serial monitor before capture.
+- Build passed: Flash 13656 B, static SRAM 102096 B (77.89%); log agent/logs/20261222_wm8978_record_build.log. No hardware flash performed.
+- Host validation passed using a pseudo-terminal and fragmented binary data: exact PCM/WAV round trip (48000 samples), amplified copy, saturation limits, checksum rejection without writing a corrupt WAV, and timeout handling. Physical microphone/adapter capture still requires hardware verification.
+
+## 2026-12-22 – Strong echo for WM8978 listening test
+- Added a 220 ms mono delay, 100% wet level alongside dry audio, and 85% feedback with PCM16 saturation in the DMA audio path. Echo RAM adds 7040 bytes; feedback remains below unity so repeats decay.
+- Recorded WAV now contains the processed headphone signal with echo, after startup fade. Raw input avg/peak/clip diagnostics remain, with a separate fxclip counter for echo mix saturation. Codec PGA and headphone gains are unchanged.
+- Build passed via ./scripts/run.sh build: Flash 13884 B, static SRAM 109144 B (83.27%). Log: agent/logs/20261222_wm8978_echo_build.log. Not flashed.
+- Host-tested actual C echo functions with address/undefined-behavior sanitizers: impulse spacing, repeat amplitudes (1000, 1000, 850, 722), and sustained full-scale positive/negative saturation passed. Hardware listening remains to be verified.
+
+## 2026-12-22 – Inspect quiet WM8978 recording
+- Measured echo.wav peak 659 (-33.9 dBFS), RMS 133; echo_gain20.wav peak 13180 (-7.9 dBFS), RMS 2660.9, no saturated samples. Default computer audio sink was at 100% and unmuted; settings were not changed.
+- Created echo_loud.wav from echo.wav with peak normalization to 90% full scale (44.75x gain), preserving the original recording, 48000 frames and PCM16 format. Firmware gain settings are unchanged.
+
+## 2026-12-22 – Maximum microphone gain and live UART playback
+- Set microphone PGA to 63 (+35.25 dB) and enabled +20 dB input boost on both channels. Existing echo and PCM saturation remain.
+- Added S command: handshake at 115200 then switch USART1 to 460800 and stream processed mono PCM16/16 kHz through a 4096-sample SPSC ring; audio ISR does not transmit UART. Text statistics are suppressed in streaming mode. Reset board to return to 115200 after playback.
+- Added scripts/stream_wm8978.py for live computer playback via paplay/aplay, timeout detection and Ctrl+C cleanup. RX ring overflow increments stream_dropped (inspect with debugger).
+- Firmware build and Python syntax checks passed; live physical playback not verified. Build log /tmp/wm_stream_build.log.
