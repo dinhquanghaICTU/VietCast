@@ -75,3 +75,37 @@
 ## 2026-12-22 – Modular `middle/DMA` (`dma_manager`)
 - Created `middle/DMA/inc/dma_manager.h` and `middle/DMA/src/dma_manager.c` covering I2S3 Full-Duplex Double-Buffer (`DMA1_Stream0 Ch3` RX IRQ prio 4 + `DMA1_Stream7 Ch0` TX, callback-based) and `ADC1` potentiometer circular scan (`DMA2_Stream0 Ch0`).
 - Build passed via `./scripts/run.sh build` (0 warnings): Flash 4624 B (0.88%), SRAM 1848 B (1.41%).
+
+## 2026-12-23 – Modular `hardware/WM8978` codec driver
+- Created `hardware/WM8978/inc/WM8978.h` and `hardware/WM8978/src/WM8978.c` (I2C1 PB6/PB7 @ 0x1A with TIM2 bounded timeouts, I2S3 Full-Duplex PB10/PB3/PA4/PB5/PB4-AF7, supports 48 kHz & 16 kHz).
+- Exposed clean runtime control APIs: `wm8978_init`, `wm8978_audio_start/stop`, `wm8978_set_mic_gain`, `wm8978_set_hp_volume`, `wm8978_set_mute`, `wm8978_set_aux_mix`.
+- Build passed via `./scripts/run.sh build` (0 warnings): Flash 4624 B (0.88%), SRAM 1848 B (1.41%).
+
+## 2026-12-23 – Studio Vocal Clarity DSP (`application/dsp`) @ 48 kHz
+- Created `application/dsp/inc/vocal_dsp.h` and `application/dsp/src/vocal_dsp.c` (Cortex-M4F float32 Biquad Audio EQ Cookbook chain): HPF 100 Hz, Smooth Noise Gate, De-Mud 300 Hz (-2.5 dB), Bass/Presence 3.2 kHz (+3.5 dB)/Air 8 kHz (+2.0 dB), Hiss LPF 13.5 kHz, Soft Compressor + Limiter, and subtle room echo (12% wet, 18% feedback, 140 ms).
+- Wired into `Core/Src/main.c` at 48 kHz (`256` samples = 1.33 ms/half); built (0 warnings: Flash 24724 B / 4.72%, SRAM 16704 B / 12.74%) and flashed cleanly via `./scripts/run.sh`.
+
+## 2026-12-23 – Bolero / Nhạc Vàng Karaoke DSP (Echo 215ms + Freeverb Reverb) & Line-In
+- Added `wm8978_set_linein()` in `hardware/WM8978` and enabled AUX + Line-In music mixing in `Core/Src/main.c`.
+- Added 4-Comb + 2-AllPass Schroeder/Freeverb Reverb + 215 ms warm LPF Echo + preset switcher (`VOCAL_PRESET_BOLERO` / `VOCAL_PRESET_CLEAR`) in `application/dsp/src/vocal_dsp.c`.
+- Built (0 warnings: Flash 26548 B / 5.06%, SRAM 39728 B / 30.31%) and flashed cleanly via `./scripts/run.sh`.
+
+## 2026-12-23 – Refactored `HANDLE_AUDIO` to State Machine (`application/app`)
+- Created `application/app/inc/audio_app.h` and `application/app/src/audio_app.c` with states: `INIT -> WARMUP -> KARAOKE / MEETING / MUTE / ERROR` (auto-recovery after 3s on fault, PA0 KEY button cycles `KARAOKE -> MEETING -> MUTE`).
+- Simplified `Core/Src/main.c` to clock/peripherals init + `audio_app_init()` / `audio_app_process()`.
+- Built (0 warnings: Flash 27060 B / 5.16%, SRAM 39768 B / 30.34%) and flashed cleanly via `./scripts/run.sh`.
+
+## 2026-12-23 – Integrated FreeRTOS Multi-Task Architecture (`HANDLE_AUDIO`)
+- Tuned `configTOTAL_HEAP_SIZE` to `20 KB` in `Core/Inc/FreeRTOSConfig.h`.
+- Upgraded `application/app` (`audio_app.h/.c`) to 3 FreeRTOS tasks communicating via `QueueHandle_t s_cmd_queue` (`audio_cmd_t`):
+  - `audio_sm` (Prio 4, 2 KB stack): State Machine + sole owner of WM8978 I2C & DSP parameter updates.
+  - `control` (Prio 3, 1.5 KB stack): debounced `PA0` KEY button + hook for future ADC knobs / ESP32 UART commands.
+  - `monitor` (Prio 1, 2 KB stack): DMA fault watchdog, 1s telemetry (`avg/peak/fps/free_heap`), LED status heartbeat.
+  - Audio DSP remains in `DMA1_Stream0_IRQHandler` (IRQ Priority 4 > `configLIBRARY_MAX_SYSCALL_INTERRUPT_PRIORITY = 5`) for zero-jitter real-time audio.
+- Updated `Core/Src/main.c` to launch tasks via `audio_app_start_tasks()` and `vTaskStartScheduler()`.
+- Built (0 warnings: Flash 33984 B / 6.48%, SRAM 60520 B / 46.17%) and flashed cleanly via `./scripts/run.sh`.
+
+## 2026-12-23 – 8 XOX K10-Style Vocal Reverb/Echo Modes in `middle/dsp`
+- Updated `middle/dsp/inc/vocal_dsp.h` and `middle/dsp/src/vocal_dsp.c` with 8 selectable modes (`DRY`, `STUDIO`, `POP`, `BOLERO`, `KTV`, `HALL`, `ECHO+`, `MC LIVE`) + `vocal_dsp_set_mode`, `vocal_dsp_next_mode`, `vocal_dsp_get_mode_name`.
+- Wired `PA0` KEY button in `application/app/src/audio_app.c` to cycle through all 8 modes live via `AUDIO_CMD_CYCLE_MODE` and added `AUDIO_CMD_SET_DSP_MODE` for ESP32-S3 control.
+- Clean rebuild (0 warnings: Flash 34620 B / 6.60%, SRAM 60536 B / 46.19%) and flashed cleanly via `./scripts/run.sh`.
